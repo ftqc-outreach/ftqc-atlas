@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Codes",
+    "question": "What mathematical structure carries the logical information?",
+    "axis": "The role of time in the specification.",
+    "branches": [
+      {
+        "id": "static",
+        "label": "Static codes",
+        "scope": "A subspace, subsystem or algebra is defined at one time slice. Repeated recovery alone does not make this a dynamical code."
+      },
+      {
+        "id": "dynamical",
+        "label": "Dynamical codes",
+        "scope": "An ordered schedule helps define the protected information or its evolution. Periodicity is optional."
+      },
+      {
+        "id": "spacetime",
+        "label": "Spacetime codes",
+        "scope": "Constraints relate fault locations, outcomes or degrees of freedom across a history. A static code can represent this history."
+      }
+    ]
+  },
+  {
+    "name": "Protocols",
+    "question": "What task does the implementation accomplish under faults?",
+    "axis": "The intended output of a task.",
+    "branches": [
+      {
+        "id": "prepare",
+        "label": "Prepare",
+        "scope": "Produce a specified encoded state, ancilla or non-Clifford resource, including conditional preparation."
+      },
+      {
+        "id": "preserve",
+        "label": "Preserve",
+        "scope": "Maintain recoverable information during storage or correction. Includes syndrome extraction for recovery."
+      },
+      {
+        "id": "transform",
+        "label": "Transform",
+        "scope": "Change the logical content by a specified gate or operation."
+      },
+      {
+        "id": "transfer",
+        "label": "Transfer",
+        "scope": "Carry an unknown logical state into another block, location or representation."
+      },
+      {
+        "id": "measure",
+        "label": "Measure",
+        "scope": "Return an intended logical observable or a joint outcome. A syndrome alone has a different purpose."
+      },
+      {
+        "id": "decode",
+        "label": "Decode",
+        "scope": "Infer a recovery, frame, logical value or error class from observed data."
+      }
+    ]
+  },
+  {
+    "name": "Systems",
+    "question": "Which larger object does the result characterise?",
+    "axis": "The object being evaluated.",
+    "branches": [
+      {
+        "id": "schemes",
+        "label": "Schemes",
+        "scope": "Composition rules, reliability theorems and overhead for families of computations."
+      },
+      {
+        "id": "architectures",
+        "label": "Architectures",
+        "scope": "Machines, layouts, links and classical control needed to run operations together."
+      },
+      {
+        "id": "programs",
+        "label": "Programs",
+        "scope": "Compiled workloads, synthesis, scheduling and end-to-end resource accounting."
+      }
+    ]
+  }
+]
