@@ -63,8 +63,9 @@ def search_payload():
     data = []
     for row in sorted(results, key=lambda x: priority.get(x['id'],3)):
         branch = row['primary']
-        terms = ' '.join((catalogue['aliases'].get(row['id'],''), row['title'],
-                          reference(row)[1], row['kind'], branch, *row['secondary']))
+        # Field boundaries let search recognise a complete title without duplicating it.
+        terms = '\t'.join((catalogue['aliases'].get(row['id'],''), row['title'],
+                           reference(row)[1], row['kind'], branch, *row['secondary']))
         caption = f"{topics[branch][1]} · {row['authors']} · {row['year']}"
         data.append([destination(row),row['heading'],caption,terms,row['arxiv']])
     return json.dumps(data, ensure_ascii=False, separators=(',',':')).replace('<',r'\u003c')

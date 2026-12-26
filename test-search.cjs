@@ -36,6 +36,8 @@ assert.deepEqual(find(index,''),[])
 assert.deepEqual(find(index,'unmatched-phrase-001'),[])
 const ids = new Set(records.map(r=>r[4]))
 for (const id of ids) assert.equal(find(index,id)[0]?.id,id)
+for (const {title, arxiv} of require('./content/results.json'))
+  assert.equal(find(index, title)[0]?.id, arxiv, title)
 const samples = []
 for(let i=0;i<60;i++) for(const q of Object.keys(tests)){
   const start = performance.now()
