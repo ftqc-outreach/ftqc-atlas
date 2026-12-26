@@ -33,6 +33,11 @@ h3 {font-size:clamp(1.85rem,2.7vw,3rem)}
   font-size:clamp(1.03rem,1.38vw,2.1rem);letter-spacing:.002em;
 }
 :root,[data-blue="ink"] {--night:12 28 51;--sky:60 87 126;--navy:#10263e}
+/* Keep the title in ink blue. The Prussian wash fades above the sunrise. */
+:root:not([data-blue]),[data-blue="blend"] {
+  --sky:54 96 126;
+  --wash:radial-gradient(ellipse 75% 27% at 79% 12%,rgb(7 55 72/.48),rgb(43 111 126/.16) 56%,transparent);
+}
 [data-blue="prussian"] {--night:5 33 46;--sky:43 111 126;--navy:#073748}
 [data-blue="iris"] {--night:29 24 61;--sky:92 85 147;--navy:#2d295a}
 [data-blue="slate"] {--night:36 53 73;--sky:121 148 169;--navy:#415a72}
@@ -67,7 +72,8 @@ summary::-webkit-details-marker {display:none}
 .vista {object-fit:cover;object-position:53% 52%;z-index:-3;filter:saturate(.88)}
 .hero:before {
   content:"";z-index:-2;
-  background:linear-gradient(180deg,rgb(var(--night)/.91),rgb(var(--sky)/.58) 23%,transparent 42%),
+  background:var(--wash,none),
+    linear-gradient(180deg,rgb(var(--night)/.91),rgb(var(--sky)/.58) 23%,transparent 42%),
     radial-gradient(ellipse 42% 63% at 2% 16%,rgb(var(--night)/.96),transparent 91%);
 }
 .hero:after {
@@ -178,7 +184,7 @@ dialog li button {color:var(--copper);width:100%;padding:.9rem}
 
 @media(max-aspect-ratio:6/5) {
   .vista {object-position:50% 62%}
-  .hero:before {background:linear-gradient(180deg,rgb(var(--night)/.9),rgb(var(--sky)/.68) 27%,transparent 55%)}
+  .hero:before {background:var(--wash,none),linear-gradient(180deg,rgb(var(--night)/.9),rgb(var(--sky)/.68) 27%,transparent 55%)}
   .hero h1 {font-size:clamp(2.4rem,min(13.5vw,10dvh),7.5rem)}
   .hero p {font-size:clamp(1rem,min(4.5vw,3.55dvh),1.85rem)}
   .hero-copy {top:max(var(--head) + 1.8rem,17%)}
@@ -214,7 +220,7 @@ dialog li button {color:var(--copper);width:100%;padding:.9rem}
 }
 @media(max-width:660px) {
   .repo span {display:none}
-  .palette button {flex-direction:column;gap:2px;flex:auto;padding:.35em .6em}
+  .palette button {flex-direction:column;gap:2px;flex:auto;padding:.35em .28em;min-width:0}
   .palette {width:min(96vw,23rem);bottom:max(11%,3.6rem)}
   dialog a {display:block}
   dialog small {display:block;max-width:none;text-align:left}

@@ -53,7 +53,7 @@ if (location.hash === '#atlas' && document.querySelector('.enter')) location.rep
 // The optional blue comparison is available only through the preview URL.
 const preview = new URLSearchParams(location.search)
 if (preview.has('blues') && document.querySelector('.hero')) {
-  const choices = {ink:'墨蓝', prussian:'普鲁士蓝', iris:'靛蓝', slate:'雾蓝灰', original:'宝蓝'}
+  const choices = {blend:'渐变', ink:'墨蓝', prussian:'普鲁士蓝', iris:'靛蓝', slate:'雾蓝灰', original:'宝蓝'}
   const picker = document.createElement('div')
   picker.className = 'palette'
   picker.setAttribute('role','group')
@@ -72,5 +72,5 @@ if (preview.has('blues') && document.querySelector('.hero')) {
     picker.append(b)
   }
   document.querySelector('.hero').append(picker)
-  select(Object.hasOwn(choices,preview.get('blues')) ? preview.get('blues') : 'ink')
+  select(Object.hasOwn(choices,preview.get('blues')) ? preview.get('blues') : 'blend')
 }
