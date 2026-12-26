@@ -37,8 +37,12 @@ for row in results:
     for topic in row['secondary']:
         related[topic].append(row)
 
-feature = 'From Codes to Circuits and Back'
-comparison = 'Teleportation, three ways'
+# One illustrated comparison per layer. Its three sources also link back to it.
+features = {
+    'codes': ('connections', 'From Codes to Circuits and Back', 'Plaquette checks and measurement records'),
+    'protocols': ('teleportation', 'Teleportation, three ways', 'Bell measurements, Knill correction and teleported gates'),
+    'systems': ('scale', 'Surface codes at scale', 'Code distance, decoder windows and resource estimates'),
+}
 figures = json.loads((ROOT/'content/figures.json').read_text(encoding='utf-8'))
 findings = {row['id']: row for row in results}
 
@@ -61,10 +65,10 @@ branch_terms = {'prepare':'state preparation','preserve':'quantum error correcti
 index = [(s['id']+'.html',s['name'],'Research areas',s['summary'],s['id']) for s in sections]
 for key, (url, label, name, scope) in topics.items():
     index.append((url,label,name,branch_terms.get(key,'')+' '+scope,key))
-index += [('explore.html','Research areas','Atlas','Overview','explore'),
-          ('connections.html',feature,'Connections','','connections'),
-          ('teleportation.html',comparison,'Connections','Bell measurements, Knill correction and teleported gates','teleportation'),
-          ('papers.html','Papers','Index','Bibliography','papers')]
+index.append(('explore.html','Research areas','Atlas','Overview','explore'))
+index.extend((slug+'.html', title, 'Connections', terms, slug)
+             for slug, title, terms in features.values())
+index.append(('papers.html','Papers','Index','Bibliography','papers'))
 
 
 def reference(row):
@@ -143,12 +147,12 @@ page('index', 'FTQC Atlas', 'Fault-tolerant quantum computing research across co
   </section>''')
 
 
+essays = ''.join(f'<a href="{slug}.html">{h(title)}</a>' for slug, title, _ in features.values())
 page('explore', 'Research areas', 'Browse the three layers of FTQC Atlas.',
      mast('Research areas', 'Codes, protocols and systems in fault-tolerant quantum computing.') + f'''
   <div class="wrap contents">
     <div class="columns">{''.join(map(column, sections))}</div>
-    <aside class="essays"><a href="connections.html">{feature}</a>
-      <a href="teleportation.html">{comparison}</a></aside>
+    <aside class="essays">{essays}</aside>
     <a class="text-link" href="papers.html">Paper index</a>
   </div>''')
 
@@ -158,8 +162,9 @@ def reading_links(rid):
     for theme, others in neighbours.get(rid, {}).items():
         links = ' · '.join(f'<a href="{destination(r)}">{h(r["heading"])}</a>' for r in others)
         lines.append(f'<div><b>{h(theme)}</b> {links}</div>')
-    if rid in ('logical-teleportation-fidelity', 'error-correcting-teleportation', 'gate-teleportation'):
-        lines.append(f'<a href="teleportation.html">{comparison} →</a>')
+    if rid in featured_in:
+        slug, title = featured_in[rid]
+        lines.append(f'<a href="{slug}.html">{h(title)} →</a>')
     return '<div class="continue">' + ''.join(lines) + '</div>' if lines else ''
 
 
@@ -175,6 +180,84 @@ def illustration(key):
     return (f'<figure class="example"><a href="#result-{source["id"]}">{diagram(key)}'
             f'<span>{h(item["label"])} <i aria-hidden="true">→</i></span></a>'
             f'<figcaption>{h(item["caption"])}</figcaption></figure>')
+
+
+featured_in = {}
+
+
+def comparison(layer, description, question, panels, note, bridge):
+    slug, title, _ = features[layer]
+    cards = []
+    for drawing, rid, heading, text in panels:
+        row = findings[rid]
+        featured_in[rid] = (slug, title)
+        url, topic, _, _ = topics[row['primary']]
+        cards.append(f'<section><a class="role" href="{url}">{h(topic)}</a>'
+                     f'<h2>{h(heading)}</h2>{diagram(drawing)}<p>{text}</p>'
+                     f'<a class="source" href="{destination(row)}">{h(row["authors"])} · {row["year"]} →</a></section>')
+    page(slug, title, description, mast(title, question) +
+         f'<div class="wrap comparison"><div class="roles">{"".join(cards)}</div>'
+         f'<div class="comparison-note">{note}</div><p class="bridge">{bridge}</p>'
+         f'<a class="text-link" href="{layer}.html">All {layer}</a></div>')
+
+
+comparison('codes', 'A toric-code plaquette, a syndrome circuit and a check across two rounds.',
+    'How does one square on a lattice become a constraint across time?', [
+     ('plaquette', 'toric-code', 'One plaquette',
+          'Each edge of the square carries a data qubit. The toric code fixes the product '
+          'of their Z operators to +1. No individual Z outcome is fixed.'),
+     ('preserve', 'verified-cat-state-checks', 'One readout',
+          'Each data qubit controls a CNOT into a separate qubit of a verified, rotated cat state. '
+          'The parity of the four ancilla readouts gives the plaquette outcome.'),
+     ('spacetime', 'outcome-constraints', 'Two rounds',
+          'Two ideal readouts with no intervening operation satisfy '
+          '<i>m</i>₁ ⊕ <i>m</i>₂ = 0. A single X fault on a data wire between rounds flips this parity.'),
+    ], 'The parity equation checks a classical record. In the corresponding spacetime code for these two '
+       'ideal check measurements, the associated stabiliser acts as ZZZZ on the intermediate slice. '
+       '<a class="text-link" href="codes.html#result-circuit-fault-decoding">Circuit fault decoding →</a>',
+    'Repeating a fixed check leaves the code static. In the '
+    '<a href="codes.html#result-honeycomb-floquet-memory">honeycomb code</a>, the order of the measurements '
+    'helps define which logical information survives. This makes it a '
+    '<a href="codes.html#dynamical">dynamical code</a>.')
+
+
+comparison('protocols', 'Logical transfer, Knill error correction and gate teleportation.',
+    'What changes when the same Bell measurement serves three different tasks?', [
+     ('logical', 'logical-teleportation-fidelity', 'Move the state',
+          'A Bell measurement consumes the input and half of a Bell pair. The two logical outcome bits '
+          '<i>m</i> identify a Pauli byproduct <i>P</i><sub>m</sub> on the other half. '
+          'Undoing it, or tracking it in software, recovers the logical state.'),
+     ('knill', 'error-correcting-teleportation', 'Read the syndrome',
+          'With an encoded Bell pair, the physical record <i>r</i> reveals both the logical outcomes '
+          '<i>m</i> and a syndrome <i>s</i>. For correctable errors on the measured blocks, the decoder '
+          'can update the Pauli frame. Errors on the output block may remain.'),
+     ('transform', 'gate-teleportation', 'Apply a gate',
+          'Preparing the pair with <i>U</i> on its output half gives <i>UP</i><sub>m</sub>|ψ⟩ before correction. '
+          'The correction <i>C</i><sub>m</sub> = <i>UP</i><sub>m</sub><sup>†</sup><i>U</i><sup>†</sup> '
+          'can be a Clifford operation even when <i>U</i> is non-Clifford.'),
+    ], 'Solid lines carry quantum states. Dashed lines carry classical outcomes. '
+       'Each diagram shows the logical operation or block structure, omitting resource verification.',
+    'In their trapped-ion experiment, Ryan-Anderson et al. showed how these roles overlap. '
+    'Their <a href="https://arxiv.org/pdf/2404.16728#page=6">0QEC variant</a> transfers the state and '
+    'performs Knill error correction in the same teleportation step.')
+
+
+comparison('systems', 'Three studies of surface-code reliability, parallel decoding and circuit cost.',
+    'How do distance, decoding and layout affect the cost of a computation?', [
+     ('distance', 'matching-threshold-bound', 'Code distance',
+          'The shortest path between the gold boundaries has three edges above and five below. '
+          'For sufficiently low noise in Fowler’s matching model, increasing this distance suppresses '
+          'logical failure exponentially.'),
+     ('windows', 'parallel-lattice-surgery-decoding', 'Decoder windows',
+          'Window A uses the buffer but commits corrections only on the left. It passes boundary defects '
+          'to B, which decodes the overlap and the region on the right.'),
+     ('programs', 'patch-based-time-trade-offs', 'Circuit cost',
+          'With one distillation block, a 100-logical-qubit program takes an estimated four hours. '
+          'Eleven blocks feeding a faster data layout cut that estimate to 22 minutes.'),
+    ], 'The graphs and windows are schematic. The bars show rounded estimates from Litinski’s Fig. 3 for 100 logical qubits, '
+       '10⁸ T gates, T-depth 10⁶, physical error rate 10⁻⁴ and a 1 μs cycle. Each column starts at zero.',
+    'These studies use different models. To trace the operation that connects patches and creates work '
+    'for the decoder, see <a href="protocols.html#result-patch-parity-by-surgery">lattice surgery</a>.')
 
 
 def result(row):
@@ -217,9 +300,8 @@ def topic_row(key, title, text):
 for layer in sections:
     title, summary = layer['name'], layer['summary']
     rows = ''.join(topic_row(*t) for t in layer['topics'])
-    extra = ''
-    if layer['id'] == 'protocols':
-        extra = f'<a class="feature-link" href="teleportation.html">{comparison} →</a>'
+    slug, name, _ = features[layer['id']]
+    extra = f'<a class="feature-link" href="{slug}.html">{h(name)} →</a>'
     page(layer['id'], title, summary, mast(title, summary, extra) +
          f'<div class="wrap topics">{rows}</div>')
 
@@ -244,55 +326,6 @@ page('papers', 'Papers', 'A bibliography of fault-tolerant quantum computing res
      mast('Papers', f'{len(papers)} papers from 1996 onwards.' if papers else 'Literature from 1996 onwards.') +
      '<div class="wrap papers">' + (bibliography or f'<p>{note}</p>') +
      '<a class="text-link" href="explore.html">Browse research areas</a></div>')
-
-page('connections', feature, 'How the role of time links codes and circuits.',
-     mast(feature, 'Three perspectives on the same error-correction experiment.') + '''
-     <div class="wrap reading">
-       <h2>From a code to a circuit</h2>
-       <p>A <a href="codes.html#static">static code</a> specifies what information a device protects.
-       A <a href="protocols.html#preserve">syndrome extraction protocol</a> specifies which checks the device measures,
-       in what order and how often. The same code can admit several measurement schedules.</p>
-       <h2>When the schedule defines the code</h2>
-       <p>In a <a href="codes.html#dynamical">dynamical code</a>, the measurement sequence itself
-       can determine which logical information survives from one step to the next.</p>
-       <h2>From a circuit to a code</h2>
-       <p>Checks across multiple rounds can impose constraints on the measurement record.
-       A <a href="codes.html#spacetime">spacetime description</a> treats time as a coordinate,
-       connecting circuit faults with the information available to a <a href="protocols.html#decode">decoder</a>.</p>
-     </div>''')
-
-
-def role(key, drawing, result_id, title, text):
-    row = findings[result_id]
-    if row['primary'] != key:
-        raise ValueError(f'Check topic for {result_id}')
-    return (f'<section><a class="role" href="{topics[key][0]}">{topics[key][1]}</a>'
-            f'<h2>{h(title)}</h2>{diagram(drawing)}<p>{text}</p>'
-            f'<a class="source" href="{destination(row)}">{h(row["authors"])} · {row["year"]} →</a></section>')
-
-
-page('teleportation', comparison, 'Logical transfer, Knill error correction and gate teleportation.',
-     mast(comparison, 'What changes when the same Bell measurement serves three different tasks?') +
-     '<div class="wrap comparison"><div class="roles">' +
-     role('transfer', 'logical', 'logical-teleportation-fidelity', 'Move the state',
-          'A Bell measurement consumes the input and half of a Bell pair. The two logical outcome bits '
-          '<i>m</i> identify a Pauli byproduct <i>P</i><sub>m</sub> on the other half. '
-          'Undoing it, or tracking it in software, recovers the logical state.') +
-     role('preserve', 'knill', 'error-correcting-teleportation', 'Read the syndrome',
-          'With an encoded Bell pair, the physical record <i>r</i> reveals both the logical outcomes '
-          '<i>m</i> and a syndrome <i>s</i>. For correctable errors on the measured blocks, the decoder '
-          'can update the Pauli frame. Errors on the output block may remain.') +
-     role('transform', 'transform', 'gate-teleportation', 'Apply a gate',
-          'Preparing the pair with <i>U</i> on its output half gives <i>UP</i><sub>m</sub>|ψ⟩ before correction. '
-          'The correction <i>C</i><sub>m</sub> = <i>UP</i><sub>m</sub><sup>†</sup><i>U</i><sup>†</sup> '
-          'can be a Clifford operation even when <i>U</i> is non-Clifford.') +
-     '</div><div class="comparison-note">Solid lines carry quantum states. Dashed lines carry classical outcomes.'
-     ' Each diagram shows the logical operation or block structure, omitting resource verification.</div>'
-     '<p class="bridge">In their trapped-ion experiment, Ryan-Anderson et al. showed how these roles overlap. '
-     'Their <a href="https://arxiv.org/pdf/2404.16728#page=6">0QEC variant</a> transfers the state and '
-     'performs Knill error correction in the same teleportation step.</p>'
-     '<a class="text-link" href="protocols.html">All protocols</a></div>')
-
 
 page('about', 'About', 'The scope and organisation of FTQC Atlas.',
      mast('About the atlas', 'A catalogue of research in fault-tolerant quantum computing.') + '''

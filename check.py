@@ -65,14 +65,24 @@ def check_illustrations(root):
     data = root / "content"
     figures = json.loads((data / "figures.json").read_text(encoding="utf-8"))
     topics = json.loads((data / "taxonomy.json").read_text(encoding="utf-8"))
-    protocols = next(t for t in topics if t["name"] == "Protocols")
-    assert set(figures) == {b["id"] for b in protocols["branches"]}
+    assert set(figures) == {b["id"] for layer in topics for b in layer["branches"]}
+    routes = json.loads((data / "reading.json").read_text(encoding="utf-8"))
+    pairs = [frozenset((a, b)) for ids in routes.values() for a, b in zip(ids, ids[1:])]
+    assert len(set(pairs)) == len(pairs), "Duplicate reading link"
     for file in (data / "figures").glob("*.svg"):
         svg = ElementTree.parse(file).getroot()
         assert svg.get("role") == "img" and svg.get("aria-label") and svg.get("viewBox"), file
-    page = (root / "docs/protocols.html").read_text(encoding="utf-8")
-    for item in figures.values():
-        assert f'href="#result-{item["result"]}"><svg' in page, item
+    for layer in topics:
+        page = (root / "docs" / (layer["name"].lower() + ".html")).read_text(encoding="utf-8")
+        for branch in layer["branches"]:
+            key = branch["id"]
+            item = figures[key]
+            drawing = (data / "figures" / (key + ".svg")).read_text(encoding="utf-8")
+            assert f'href="#result-{item["result"]}">{drawing}' in page, item
+        assert page.count('class="feature-link"') == 1
+    for slug in ("connections", "teleportation", "scale"):
+        page = (root / "docs" / (slug + ".html")).read_text(encoding="utf-8")
+        assert page.count('class="source"') == page.count('<svg xmlns=') == 3, slug
     home = (root / "docs/index.html").read_text(encoding="utf-8")
     assert 'Inspired by <a href="https://qc-outreach.github.io/rewrite-zoo/">Quantum Circuit Rewrite Zoo</a>.' in home
 

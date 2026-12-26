@@ -9,6 +9,10 @@ const data = fs.readFileSync('docs/lookup.js', 'utf8')
 const records = JSON.parse(data.slice('ftqcLookup('.length,-1))
 const index = prepare([...head, ...records])
 const tests = {
+  'From Codes to Circuits and Back':'connections',
+  'Teleportation, three ways':'teleportation',
+  'Surface codes at scale':'scale',
+  'decoder windows':'scale',
   'Knill EC':'quant-ph/0410199', 'Shor':'quant-ph/9605011',
   'Steane':'quant-ph/9601029','Eastin–Knill':'0811.4262',
   'cat state':'2603.05391', 'SpiderCat':'2603.05391', 'SpiderCSS':'2610.03714',

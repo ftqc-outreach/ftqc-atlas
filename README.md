@@ -18,9 +18,9 @@ GitHub Pages serves the static files in `docs/` on `main`. Open `docs/index.html
 
 ## Illustrations and further reading
 
-- The six examples in `content/figures.json` pair a topic with one result, a caption and a labelled SVG from `content/figures/`. The builder embeds each drawing only where it appears. Keep the SVGs self-contained, free of scripts and external references, and give them a viewBox and an accessible name.
+- Each branch in Codes, Protocols and Systems has one example in `content/figures.json`. Its key selects a labelled SVG in `content/figures/` and its result ID must belong to that branch. Keep drawings self-contained, with a viewBox and an accessible name. The builder embeds them only on pages that use them.
 - `content/reading.json` lists result IDs under short research themes. Each adjacent pair links in both directions inside the expanded entries. The links group related work without implying a citation, priority or identical experimental conditions. New papers can enter the catalogue before a curator places them on a reading list.
-- The comparison in `build.py` reuses these result IDs and the gate teleportation diagram. The single-file edition includes all diagrams. Run the build from a full checkout, including both content subdirectories and files.
+- The three comparisons in `build.py` use the same illustrations and results. Each panel links directly to the result and the result links back. Run the build from a full checkout, including both content subdirectories and files. The single-file edition includes all diagrams.
 
 ## Build and check
 
