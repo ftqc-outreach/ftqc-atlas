@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 158" role="img" aria-label="A dashed extended rectangle contains a logical CNOT and two rounds of error correction, one before and one after the gate on each of its two encoded blocks." fill="#163851" text-anchor="middle" font-family="DM Sans, Helvetica Neue, Arial, sans-serif" font-size="16">
+  <text x="77" y="20" fill="#086b70" font-size="16">Leading EC</text>
+  <text x="180" y="20" fill="#163851" font-size="16">CNOT</text>
+  <text x="283" y="20" fill="#086b70" font-size="16">Trailing EC</text>
+  <path d="M24 33H336V151H24Z" fill="none" stroke="#965112" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+  <path d="M6 63H354" fill="none" stroke="#163851" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="49" y="45" width="56" height="36" rx="4" fill="#e5f4f1" stroke="#086b70" stroke-width="1.6"/>
+  <text x="77" y="69" fill="#086b70" font-size="17">EC</text>
+  <rect x="255" y="45" width="56" height="36" rx="4" fill="#e5f4f1" stroke="#086b70" stroke-width="1.6"/>
+  <text x="283" y="69" fill="#086b70" font-size="17">EC</text>
+  <path d="M6 120H354" fill="none" stroke="#163851" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="49" y="102" width="56" height="36" rx="4" fill="#e5f4f1" stroke="#086b70" stroke-width="1.6"/>
+  <text x="77" y="126" fill="#086b70" font-size="17">EC</text>
+  <rect x="255" y="102" width="56" height="36" rx="4" fill="#e5f4f1" stroke="#086b70" stroke-width="1.6"/>
+  <text x="283" y="126" fill="#086b70" font-size="17">EC</text>
+  <path d="M180 63V120" fill="none" stroke="#163851" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="180" cy="63" r="6" fill="#163851"/>
+  <circle cx="180" cy="120" r="14" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <path d="M169 120h22m-11 -11v22" fill="none" stroke="#163851" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

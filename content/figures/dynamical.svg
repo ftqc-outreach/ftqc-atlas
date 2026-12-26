@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 158" role="img" aria-label="One honeycomb face across three rounds. In round zero all six vertices pair outwards. In rounds one and two, alternate sets of three edges around the face are measured." fill="#163851" text-anchor="middle" font-family="DM Sans, Helvetica Neue, Arial, sans-serif" font-size="16">
+  <text x="55" y="18" fill="#163851" font-size="16">Round 0</text>
+  <path d="M55 54L55 33M83.58 70.5L101.77 60M83.58 103.5L101.77 114M55 120L55 141M26.42 103.5L8.23 114M26.42 70.5L8.23 60M55 54L83.58 70.5M83.58 70.5L83.58 103.5M83.58 103.5L55 120M55 120L26.42 103.5M26.42 103.5L26.42 70.5M26.42 70.5L55 54" fill="none" stroke="#b8cbd3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M55 54L55 33M83.58 70.5L101.77 60M83.58 103.5L101.77 114M55 120L55 141M26.42 103.5L8.23 114M26.42 70.5L8.23 60" fill="none" stroke="#086b70" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="55" cy="33" r="3.8" fill="#086b70"/>
+  <circle cx="101.77000000000001" cy="60" r="3.8" fill="#086b70"/>
+  <circle cx="101.77000000000001" cy="114" r="3.8" fill="#086b70"/>
+  <circle cx="55" cy="141" r="3.8" fill="#086b70"/>
+  <circle cx="8.229999999999997" cy="114" r="3.8" fill="#086b70"/>
+  <circle cx="8.229999999999997" cy="60" r="3.8" fill="#086b70"/>
+  <circle cx="55" cy="54" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="83.58" cy="70.5" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="83.58" cy="103.5" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="55" cy="120" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="26.42" cy="103.5" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="26.42" cy="70.5" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <path d="M107 87h20l-5 -5m5 5-5 5" fill="none" stroke="#965112" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="180" y="18" fill="#163851" font-size="16">Round 1</text>
+  <path d="M180 54L180 33M208.58 70.5L226.77 60M208.58 103.5L226.77 114M180 120L180 141M151.42 103.5L133.23 114M151.42 70.5L133.23 60M180 54L208.58 70.5M208.58 70.5L208.58 103.5M208.58 103.5L180 120M180 120L151.42 103.5M151.42 103.5L151.42 70.5M151.42 70.5L180 54" fill="none" stroke="#b8cbd3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M180 54L208.58 70.5M208.58 103.5L180 120M151.42 103.5L151.42 70.5" fill="none" stroke="#086b70" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="180" cy="33" r="3.8" fill="#b8cbd3"/>
+  <circle cx="226.77" cy="60" r="3.8" fill="#b8cbd3"/>
+  <circle cx="226.77" cy="114" r="3.8" fill="#b8cbd3"/>
+  <circle cx="180" cy="141" r="3.8" fill="#b8cbd3"/>
+  <circle cx="133.23" cy="114" r="3.8" fill="#b8cbd3"/>
+  <circle cx="133.23" cy="60" r="3.8" fill="#b8cbd3"/>
+  <circle cx="180" cy="54" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="208.57999999999998" cy="70.5" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="208.57999999999998" cy="103.5" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="180" cy="120" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="151.42000000000002" cy="103.5" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="151.42000000000002" cy="70.5" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <path d="M232 87h20l-5 -5m5 5-5 5" fill="none" stroke="#965112" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="305" y="18" fill="#163851" font-size="16">Round 2</text>
+  <path d="M305 54L305 33M333.58 70.5L351.77 60M333.58 103.5L351.77 114M305 120L305 141M276.42 103.5L258.23 114M276.42 70.5L258.23 60M305 54L333.58 70.5M333.58 70.5L333.58 103.5M333.58 103.5L305 120M305 120L276.42 103.5M276.42 103.5L276.42 70.5M276.42 70.5L305 54" fill="none" stroke="#b8cbd3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M333.58 70.5L333.58 103.5M305 120L276.42 103.5M276.42 70.5L305 54" fill="none" stroke="#086b70" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="305" cy="33" r="3.8" fill="#b8cbd3"/>
+  <circle cx="351.77" cy="60" r="3.8" fill="#b8cbd3"/>
+  <circle cx="351.77" cy="114" r="3.8" fill="#b8cbd3"/>
+  <circle cx="305" cy="141" r="3.8" fill="#b8cbd3"/>
+  <circle cx="258.23" cy="114" r="3.8" fill="#b8cbd3"/>
+  <circle cx="258.23" cy="60" r="3.8" fill="#b8cbd3"/>
+  <circle cx="305" cy="54" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="333.58" cy="70.5" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="333.58" cy="103.5" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="305" cy="120" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="276.42" cy="103.5" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="276.42" cy="70.5" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 158" role="img" aria-label="Two six-qubit ring graph states. The highlighted Bell measurement consumes one qubit from each ring. An ideal fusion returns the joint XX and ZZ outcomes." fill="#163851" text-anchor="middle" font-family="DM Sans, Helvetica Neue, Arial, sans-serif" font-size="16">
+  <text x="58" y="21" fill="#163851" font-size="16">6-ring A</text>
+  <text x="302" y="21" fill="#163851" font-size="16">6-ring B</text>
+  <text x="180" y="49" fill="#965112" font-size="16">Bell fusion</text>
+  <rect x="87" y="58" width="186" height="48" rx="22" fill="#fff2da" stroke="#965112" stroke-width="1.6"/>
+  <text x="180" y="88" fill="#965112" font-size="18">XX, ZZ</text>
+  <path d="M104 82L81 122L35 122L12 82L35 42L81 42Z" fill="none" stroke="#163851" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="104" cy="82" r="7.9" fill="white" stroke="#965112" stroke-width="1.7"/>
+  <circle cx="81" cy="122" r="6.6" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <circle cx="35" cy="122" r="6.6" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <circle cx="12" cy="82" r="6.6" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <circle cx="35" cy="42" r="6.6" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <circle cx="81" cy="42" r="6.6" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <path d="M348 82L325 122L279 122L256 82L279 42L325 42Z" fill="none" stroke="#163851" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="348" cy="82" r="6.6" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <circle cx="325" cy="122" r="6.6" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <circle cx="279" cy="122" r="6.6" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <circle cx="256" cy="82" r="7.9" fill="white" stroke="#965112" stroke-width="1.7"/>
+  <circle cx="279" cy="42" r="6.6" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <circle cx="325" cy="42" r="6.6" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <path d="M104 121v9h152v-9" fill="none" stroke="#965112" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="180" y="150" fill="#965112" font-size="15">Two qubits consumed</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 158" role="img" aria-label="Resource estimates for the same circuit. Compact layout, 55,000 physical qubits and 4 hours. Fast layout, 120,000 physical qubits and 22 minutes. Bars start at zero and use a separate scale in each column." fill="#163851" text-anchor="middle" font-family="DM Sans, Helvetica Neue, Arial, sans-serif" font-size="16">
+  <text x="158" y="19" fill="#163851" font-size="16">Physical qubits</text>
+  <text x="294" y="19" fill="#163851" font-size="16">Runtime</text>
+  <path d="M3 32H355M3 94H355" fill="none" stroke="#d8dfe7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="4" y="68" text-anchor="start">Compact</text>
+  <text x="101" y="58" text-anchor="start" fill="#086b70" font-size="17">55,000</text>
+  <rect x="101" y="67" width="114" height="10" rx="1" fill="#e5f4f1"/>
+  <rect x="101" y="67" width="52.25" height="10" rx="1" fill="#086b70"/>
+  <text x="237" y="58" text-anchor="start" fill="#965112" font-size="17">4 h</text>
+  <rect x="237" y="67" width="114" height="10" rx="1" fill="#fff2da"/>
+  <rect x="237" y="67" width="114.00" height="10" rx="1" fill="#965112"/>
+  <text x="4" y="129" text-anchor="start">Fast</text>
+  <text x="101" y="119" text-anchor="start" fill="#086b70" font-size="17">120,000</text>
+  <rect x="101" y="128" width="114" height="10" rx="1" fill="#e5f4f1"/>
+  <rect x="101" y="128" width="114.00" height="10" rx="1" fill="#086b70"/>
+  <text x="237" y="119" text-anchor="start" fill="#965112" font-size="17">22 min</text>
+  <rect x="237" y="128" width="114" height="10" rx="1" fill="#fff2da"/>
+  <rect x="237" y="128" width="10.45" height="10" rx="1" fill="#965112"/>
+</svg>

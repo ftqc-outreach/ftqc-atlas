@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 158" role="img" aria-label="Window A uses an overlap as context while committing corrections to the region on the left. Window B then resolves that buffer together with the region on the right." fill="#163851" text-anchor="middle" font-family="DM Sans, Helvetica Neue, Arial, sans-serif" font-size="16">
+  <text x="110" y="19" fill="#086b70" font-size="16">Window A</text>
+  <text x="253" y="149" fill="#163851" font-size="16">Window B</text>
+  <path d="M14 37V29H212V37" fill="none" stroke="#086b70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M148 121V129H346V121" fill="none" stroke="#163851" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="14" y="47" width="134" height="64" rx="0" fill="#e5f4f1" stroke="#086b70" stroke-width="1.6"/>
+  <rect x="212" y="47" width="134" height="64" rx="0" fill="#edf4f8" stroke="#163851" stroke-width="1.6"/>
+  <rect x="148" y="47" width="64" height="64" rx="0" fill="#fff2da" stroke="#965112" stroke-width="1.6"/>
+  <text x="81" y="85" fill="#086b70" font-size="16">A commits</text>
+  <text x="180" y="85" fill="#965112" font-size="16">Buffer</text>
+  <text x="279" y="85" fill="#163851" font-size="16">B only</text>
+</svg>

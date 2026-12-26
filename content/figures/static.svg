@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 158" role="img" aria-label="Two local checks of the toric code. X acts on four edges incident to one vertex. Z acts on the four edges around a face." fill="#163851" text-anchor="middle" font-family="DM Sans, Helvetica Neue, Arial, sans-serif" font-size="16">
+  <text x="84" y="19" fill="#086b70" font-size="16">X star</text>
+  <text x="276" y="19" fill="#965112" font-size="16">Z plaquette</text>
+  <path d="M180 11V147" fill="none" stroke="#d8dfe7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M24 33v116M12 31h144M84 33v116M12 91h144M144 33v116M12 151h144" fill="none" stroke="#b8cbd3" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M24 91h120M84 31v120" fill="none" stroke="#086b70" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="84" cy="61" r="11.3" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <text x="84" y="66.25" fill="#086b70" font-size="15">X</text>
+  <circle cx="114" cy="91" r="11.3" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <text x="114" y="96.25" fill="#086b70" font-size="15">X</text>
+  <circle cx="84" cy="121" r="11.3" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <text x="84" y="126.25" fill="#086b70" font-size="15">X</text>
+  <circle cx="54" cy="91" r="11.3" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <text x="54" y="96.25" fill="#086b70" font-size="15">X</text>
+  <path d="M246 31v120M306 31v120M204 61h144M204 121h144" fill="none" stroke="#b8cbd3" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M246 61h60v60h-60Z" fill="none" stroke="#965112" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="276" cy="61" r="11.3" fill="#fff2da" stroke="#965112" stroke-width="1.7"/>
+  <text x="276" y="66.25" fill="#965112" font-size="15">Z</text>
+  <circle cx="306" cy="91" r="11.3" fill="#fff2da" stroke="#965112" stroke-width="1.7"/>
+  <text x="306" y="96.25" fill="#965112" font-size="15">Z</text>
+  <circle cx="276" cy="121" r="11.3" fill="#fff2da" stroke="#965112" stroke-width="1.7"/>
+  <text x="276" y="126.25" fill="#965112" font-size="15">Z</text>
+  <circle cx="246" cy="91" r="11.3" fill="#fff2da" stroke="#965112" stroke-width="1.7"/>
+  <text x="246" y="96.25" fill="#965112" font-size="15">Z</text>
+</svg>

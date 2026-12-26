@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 207" role="img" aria-label="One plaquette of a square lattice, with data qubits d1, d2, d3, d4 in clockwise order at the centres of its edges. Z acts on each." fill="#163851" text-anchor="middle" font-family="DM Sans, Helvetica Neue, Arial, sans-serif" font-size="16">
+  <path d="M65 47H295M65 159H295M124 9V197M236 9V197" fill="none" stroke="#b8cbd3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="124" y="47" width="112" height="112" rx="0" fill="#fff2da" stroke="#965112" stroke-width="1.6"/>
+  <text x="180" y="108" fill="#965112" font-size="17">Face</text>
+  <circle cx="180" cy="47" r="14" fill="white" stroke="#965112" stroke-width="1.7"/>
+  <text x="180" y="53" fill="#965112" font-size="18">Z</text>
+  <text x="180" y="24" fill="#163851" font-size="20" font-family="Times New Roman, serif" font-style="italic">d₁</text>
+  <circle cx="236" cy="103" r="14" fill="white" stroke="#965112" stroke-width="1.7"/>
+  <text x="236" y="109" fill="#965112" font-size="18">Z</text>
+  <text x="270" y="109" fill="#163851" font-size="20" font-family="Times New Roman, serif" font-style="italic">d₂</text>
+  <circle cx="180" cy="159" r="14" fill="white" stroke="#965112" stroke-width="1.7"/>
+  <text x="180" y="165" fill="#965112" font-size="18">Z</text>
+  <text x="180" y="193" fill="#163851" font-size="20" font-family="Times New Roman, serif" font-style="italic">d₃</text>
+  <circle cx="124" cy="103" r="14" fill="white" stroke="#965112" stroke-width="1.7"/>
+  <text x="124" y="109" fill="#965112" font-size="18">Z</text>
+  <text x="90" y="109" fill="#163851" font-size="20" font-family="Times New Roman, serif" font-style="italic">d₄</text>
+</svg>

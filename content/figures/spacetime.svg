@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 207" role="img" aria-label="Two consecutive ideal measurements of ZZZZ on the same four wires. Their outcome bits have even parity. The highlighted time slice lies between measurements." fill="#163851" text-anchor="middle" font-family="DM Sans, Helvetica Neue, Arial, sans-serif" font-size="16">
+  <text x="97" y="19" fill="#163851" font-size="16">Round 1</text>
+  <text x="263" y="19" fill="#163851" font-size="16">Round 2</text>
+  <text x="180" y="19" fill="#086b70" font-size="15">Slice</text>
+  <rect x="163" y="32" width="34" height="101" rx="5" fill="#e5f4f1" stroke="#aacfc8" stroke-width="1.6"/>
+  <text x="16" y="50" fill="#163851" font-size="17" font-family="Times New Roman, serif" font-style="italic">d₁</text>
+  <path d="M34 45H338" fill="none" stroke="#163851" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="180" cy="45" r="4.6" fill="white" stroke="#086b70" stroke-width="1.7"/>
+  <text x="16" y="75" fill="#163851" font-size="17" font-family="Times New Roman, serif" font-style="italic">d₂</text>
+  <path d="M34 70H338" fill="none" stroke="#163851" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="180" cy="70" r="4.6" fill="white" stroke="#086b70" stroke-width="1.7"/>
+  <text x="16" y="100" fill="#163851" font-size="17" font-family="Times New Roman, serif" font-style="italic">d₃</text>
+  <path d="M34 95H338" fill="none" stroke="#163851" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="180" cy="95" r="4.6" fill="white" stroke="#086b70" stroke-width="1.7"/>
+  <text x="16" y="125" fill="#163851" font-size="17" font-family="Times New Roman, serif" font-style="italic">d₄</text>
+  <path d="M34 120H338" fill="none" stroke="#163851" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="180" cy="120" r="4.6" fill="white" stroke="#086b70" stroke-width="1.7"/>
+  <rect x="62" y="31" width="70" height="103" rx="4" fill="#edf4f8" stroke="#163851" stroke-width="1.6"/>
+  <text x="97" y="88" fill="#163851" font-size="18">ZZZZ</text>
+  <path d="M97 134V169H169" fill="none" stroke="#965112" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+  <text x="119" y="159" fill="#965112" font-size="20" font-family="Times New Roman, serif" font-style="italic">m₁</text>
+  <rect x="228" y="31" width="70" height="103" rx="4" fill="#edf4f8" stroke="#163851" stroke-width="1.6"/>
+  <text x="263" y="88" fill="#163851" font-size="18">ZZZZ</text>
+  <path d="M263 134V169H191" fill="none" stroke="#965112" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+  <text x="241" y="159" fill="#965112" font-size="20" font-family="Times New Roman, serif" font-style="italic">m₂</text>
+  <circle cx="180" cy="169" r="11" fill="#fff2da" stroke="#965112" stroke-width="1.7"/>
+  <path d="M173 169h14m-7 -7v14" fill="none" stroke="#965112" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="180" y="201" fill="#965112" font-size="16">0 in the ideal circuit</text>
+</svg>
