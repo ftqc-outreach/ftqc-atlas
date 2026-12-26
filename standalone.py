@@ -37,7 +37,12 @@ function markPage() {
 addEventListener('hashchange', markPage)
 markPage()
 """
-home = home.replace('<link rel="stylesheet" href="atlas.css?v=3">', '<style>' + styles + '</style>')
+font = b64encode((dist / 'dm-sans.woff2').read_bytes()).decode()
+license_text = (dist / 'dm-sans-OFL.txt').read_text(encoding='utf-8')
+styles = styles.replace('url("dm-sans.woff2")', f'url("data:font/woff2;base64,{font}")')
+home = re.sub(r'<link rel="preload" href="dm-sans\.woff2"[^>]*>', '', home)
+home = re.sub(r'<link rel="stylesheet" href="atlas\.css(?:\?[^"]*)?">',
+              lambda _: f'<style>/* {license_text} */\n{styles}</style>', home)
 home = home.replace('<script defer src="search.js?v=4"></script>', '').replace('</body>', '<script>'+script+'</script></body>')
 home = re.sub(r'<picture>.+?</picture>', '<picture><source media="(max-aspect-ratio: 6/5)" srcset="morning-portrait.webp">'
               '<img class="vista" alt="" src="valley-1672.webp"></picture>', home, flags=re.S)
