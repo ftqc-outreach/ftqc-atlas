@@ -1,9 +1,16 @@
+/* Same variable font as the Quantum Circuit Rewrite Zoo. See dm-sans-OFL.txt. */
+@font-face {
+  font-family:"DM Sans";
+  src:url("dm-sans.woff2") format("woff2");
+  font-weight:100 1000;
+  font-display:swap;
+}
 :root {
   --ink:#142c4a; --cream:#fffaed; --gold:#f2d39b;
   --copper:#885816; --rule:#d8dfe7; --muted:#415773;
   --edge:clamp(1.25rem,6vw,12rem); --head:clamp(4.5rem,5vw,7.5rem);
-  --book:Baskerville,"Baskerville Old Face","Times New Roman",serif;
-  font:100%/1.58 "Avenir Next","Segoe UI",system-ui,sans-serif;
+  --sans:"DM Sans","Helvetica Neue",Helvetica,Arial,sans-serif;
+  font:100%/1.55 var(--sans);
   color:var(--ink); background:white;
 }
 * {box-sizing:border-box}
@@ -15,7 +22,7 @@ a:hover {text-decoration:underline}
 ul {padding:0;list-style:none}
 :focus-visible {outline:3px solid #3475cd;outline-offset:5px}
 .masthead :focus-visible,.hero :focus-visible,footer :focus-visible {outline-color:var(--gold)}
-h1,h2,h3,.wordmark,aside a {font-family:var(--book);font-weight:400;line-height:1.08;letter-spacing:-.025em}
+h1,h2,h3,.wordmark,aside a {font-weight:550;line-height:1.1;letter-spacing:-.015em;text-wrap:balance}
 h2 {font-size:clamp(2rem,3.8vw,4.2rem)}
 h3 {font-size:clamp(1.85rem,2.7vw,3rem)}
 .wrap {width:min(100% - var(--edge) * 2,81rem);margin-inline:auto}
@@ -30,7 +37,7 @@ h3 {font-size:clamp(1.85rem,2.7vw,3rem)}
 .masthead nav {
   height:var(--head);flex:1;display:flex;align-items:center;
   gap:clamp(1.35rem,3.1vw,5.5rem);padding:0 .9vw;border-bottom:1px solid #f6d79d82;
-  font-size:clamp(1.03rem,1.38vw,2.1rem);letter-spacing:.002em;
+  font-size:clamp(1.03rem,1.38vw,2.1rem);font-weight:510;letter-spacing:-.012em;
 }
 :root,[data-blue="ink"] {--night:12 28 51;--sky:60 87 126;--navy:#10263e}
 /* Keep the title in ink blue. The Prussian wash fades above the sunrise. */
@@ -86,12 +93,15 @@ summary::-webkit-details-marker {display:none}
   position:absolute;left:var(--edge);top:max(var(--head) + 2.4rem,16%);
   text-shadow:0 2px 9px #00142b55;
 }
-.hero h1 {font-size:clamp(3.2rem,min(6.6vw,12dvh),11rem);line-height:1.02;letter-spacing:-.034em}
-.hero i {letter-spacing:-.025em}
-.hero p {font-size:clamp(1.13rem,min(1.83vw,3.7dvh),3rem);margin-top:.22em;line-height:1.3}
+.hero h1 {
+  font-family:"Avenir Next","Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif;
+  font-size:clamp(3.2rem,min(6.6vw,12dvh),11rem);font-weight:500;line-height:1.04;letter-spacing:-.043em;
+}
+.hero h1 i,.wordmark i {font-style:normal}
+.hero p {font-size:clamp(1.13rem,min(1.83vw,3.7dvh),3rem);margin-top:.22em;line-height:1.3;letter-spacing:-.01em}
 .enter {
   display:inline-flex;align-items:center;margin-top:clamp(1.15rem,1.85vw,4rem);padding:.5em 1.32em;
-  font-size:clamp(1rem,1.34vw,2.1rem);line-height:1.22;min-height:44px;
+  font-size:clamp(1rem,1.34vw,2.1rem);font-weight:550;letter-spacing:-.01em;line-height:1.22;min-height:44px;
   color:var(--cream);border:1px solid var(--gold);border-radius:.32em;
   background:rgb(var(--night)/.87);box-shadow:0 3px 12px #0515271c;transition:background .18s;
 }
@@ -276,7 +286,7 @@ dialog li button {color:var(--copper);width:100%;padding:.9rem}
 /* The illustrated examples share the existing topic grid. */
 .example {margin:1.55rem 0 0;max-width:25rem}
 .example a {display:block}
-.example svg,.roles svg {width:100%;height:auto;display:block;margin:0 auto 1.12rem}
+.example svg,.roles svg {width:100%;height:auto;display:block;margin:0 auto 1.12rem;font-family:var(--sans)}
 .example span {display:inline;color:var(--ink);font-weight:600;line-height:1.38;font-size:1.08rem}
 .example i {font-style:normal;color:var(--copper)}
 .example a:hover span,.comparison a:hover {color:var(--copper)}
