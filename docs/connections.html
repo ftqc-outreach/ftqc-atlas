@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#091e40">
+  <meta name="description" content="How the role of time links codes and circuits.">
+  <title>From Codes to Circuits and Back · FTQC Atlas</title>
+  <link rel="icon" href="compass.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="atlas.css">
+  <script defer src="search.js"></script>
+</head>
+<body class="inside">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <a class="brand" href="index.html" aria-label="FTQC Atlas home"><img src="compass.svg" alt="" width="58" height="66"></a>
+    <nav aria-label="Main"><a href="codes.html">Codes</a><a href="protocols.html">Protocols</a><a href="systems.html">Systems</a><a href="about.html">About</a>
+      <button id="find" aria-label="Search the atlas" aria-keyshortcuts="/" title="Search the atlas (/)">
+        <svg width="26" height="26" viewBox="0 0 28 28" stroke="currentColor" fill="none" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><circle cx="11.5" cy="11.5" r="9.5"/><path d="m18.7 18.7 7 7"/></svg>
+      </button>
+    </nav>
+  </header>
+  <main id="main"><div class="pagehead"><div class="wrap">
+      <a class="wordmark" href="index.html">FTQC <i>Atlas</i></a>
+      <h1>From Codes to Circuits and Back</h1><p>Three perspectives on the same error-correction experiment.</p></div></div>
+     <div class="wrap reading">
+       <h2>From a code to a circuit</h2>
+       <p>A <a href="codes.html#static">static code</a> specifies what information a device protects.
+       A <a href="protocols.html#preserve">syndrome extraction protocol</a> specifies which checks the device measures,
+       in what order and how often. The same code can admit several measurement schedules.</p>
+       <h2>When the schedule defines the code</h2>
+       <p>In a <a href="codes.html#dynamical">dynamical code</a>, the measurement sequence itself
+       can determine which logical information survives from one step to the next.</p>
+       <h2>From a circuit to a code</h2>
+       <p>Checks across multiple rounds can impose constraints on the measurement record.
+       A <a href="codes.html#spacetime">spacetime description</a> treats time as a coordinate,
+       connecting circuit faults with the information available to a <a href="protocols.html#decode">decoder</a>.</p>
+     </div></main>
+  <footer>
+    <div class="wrap"><a class="wordmark" href="index.html">FTQC <i>Atlas</i></a>
+      <nav aria-label="Footer"><a href="index.html#atlas">Research areas</a><a href="papers.html">Papers</a><a href="about.html">About</a></nav>
+    </div>
+  </footer>
+  <dialog id="search" aria-label="Search the atlas">
+    <div class="panel">
+      <div class="search-bar">
+        <input type="search" autocomplete="off" aria-label="Search topics and papers" placeholder="Search the atlas" autofocus>
+        <button aria-label="Close search"><svg width="21" height="21" viewBox="0 0 21 21" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 3 18 18M3 18 18 3"/></svg></button>
+      </div>
+      <p role="status"></p><ul></ul>
+    </div>
+  </dialog>
+  <script type="application/json" id="catalogue">[["codes.html#static", "Static codes", "Codes", "A subspace, subsystem or algebra is defined at one time slice. Repeated recovery alone does not make this a dynamical code."], ["codes.html#dynamical", "Dynamical codes", "Codes", "An ordered schedule helps define the protected information or its evolution. Periodicity is optional."], ["codes.html#spacetime", "Spacetime codes", "Codes", "Constraints relate fault locations, outcomes or degrees of freedom across a history. A static code can represent this history."], ["protocols.html#prepare", "Prepare", "Protocols", "Produce a specified encoded state, ancilla or non-Clifford resource, including conditional preparation."], ["protocols.html#preserve", "Preserve", "Protocols", "Maintain recoverable information during storage or correction. Includes syndrome extraction for recovery."], ["protocols.html#transform", "Transform", "Protocols", "Change the logical content by a specified gate or operation."], ["protocols.html#transfer", "Transfer", "Protocols", "Carry an unknown logical state into another block, location or representation."], ["protocols.html#measure", "Measure", "Protocols", "Return an intended logical observable or a joint outcome. A syndrome alone has a different purpose."], ["protocols.html#decode", "Decode", "Protocols", "Infer a recovery, frame, logical value or error class from observed data."], ["systems.html#schemes", "Schemes", "Systems", "Composition rules, reliability theorems and overhead for families of computations."], ["systems.html#architectures", "Architectures", "Systems", "Machines, layouts, links and classical control needed to run operations together."], ["systems.html#programs", "Programs", "Systems", "Compiled workloads, synthesis, scheduling and end-to-end resource accounting."], ["connections.html", "From Codes to Circuits and Back", "Connections"], ["papers.html", "Papers", "Index"], ["codes.html", "Codes", "Research areas", "What mathematical structure carries the logical information?"], ["protocols.html", "Protocols", "Research areas", "What task does the implementation accomplish under faults?"], ["systems.html", "Systems", "Research areas", "Which larger object does the result characterise?"]]</script>
+</body>
+</html>
