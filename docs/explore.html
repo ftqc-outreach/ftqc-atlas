@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10263e">
+  <meta name="description" content="Browse the three layers of FTQC Atlas.">
+  <title>Research areas · FTQC Atlas</title>
+  <link rel="icon" href="compass.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="atlas.css?v=2">
+  <script defer src="navigation.js"></script>
+  <script defer src="search.js?v=2"></script>
+</head>
+<body class="inside">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <a class="brand" href="index.html" aria-label="FTQC Atlas home"><img src="compass.svg" alt="" width="58" height="66"></a>
+    <nav aria-label="Main">
+      <details><summary>Codes</summary><div class="dropdown"><a href="codes.html">All codes</a><a href="codes.html#static">Static codes</a><a href="codes.html#dynamical">Dynamical codes</a><a href="codes.html#spacetime">Spacetime codes</a></div></details><details><summary>Protocols</summary><div class="dropdown"><a href="protocols.html">All protocols</a><a href="protocols.html#prepare">Prepare</a><a href="protocols.html#preserve">Preserve</a><a href="protocols.html#transform">Transform</a><a href="protocols.html#transfer">Transfer</a><a href="protocols.html#measure">Measure</a><a href="protocols.html#decode">Decode</a></div></details><details><summary>Systems</summary><div class="dropdown"><a href="systems.html">All systems</a><a href="systems.html#schemes">Schemes</a><a href="systems.html#architectures">Architectures</a><a href="systems.html#programs">Programs</a></div></details>
+      <a class="about" href="about.html">About</a>
+      <a class="repo" href="https://github.com/ftqc-outreach/ftqc-atlas" target="_blank" rel="noopener noreferrer" aria-label="FTQC Atlas on GitHub (opens in a new tab)" title="GitHub · ftqc-outreach/ftqc-atlas">
+        <svg width="22" height="22" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.23.41-2.81-.54-2.99-1.03-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 3.77c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        <span>GitHub ↗</span>
+      </a>
+      <button id="find" aria-label="Search the atlas" aria-keyshortcuts="/" title="Search the atlas (/)">
+        <svg width="23" height="23" viewBox="0 0 28 28" stroke="currentColor" fill="none" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><circle cx="11.5" cy="11.5" r="9.5"/><path d="m18.7 18.7 7 7"/></svg>
+      </button>
+    </nav>
+  </header>
+  <main id="main"><div class="pagehead"><div class="wrap">
+      <a class="wordmark" href="index.html">FTQC <i>Atlas</i></a>
+      <h1>Research areas</h1><p>Codes, protocols and systems in fault-tolerant quantum computing.</p></div></div>
+  <div class="wrap contents">
+    <div class="columns"><section><h2><a href="codes.html">Codes</a></h2>
+        <p>What mathematical structure carries the logical information?</p><ul><li><a href="codes.html#static">Static codes</a></li><li><a href="codes.html#dynamical">Dynamical codes</a></li><li><a href="codes.html#spacetime">Spacetime codes</a></li></ul></section><section><h2><a href="protocols.html">Protocols</a></h2>
+        <p>What task does the implementation accomplish under faults?</p><ul><li><a href="protocols.html#prepare">Prepare</a></li><li><a href="protocols.html#preserve">Preserve</a></li><li><a href="protocols.html#transform">Transform</a></li><li><a href="protocols.html#transfer">Transfer</a></li><li><a href="protocols.html#measure">Measure</a></li><li><a href="protocols.html#decode">Decode</a></li></ul></section><section><h2><a href="systems.html">Systems</a></h2>
+        <p>Which larger object does the result characterise?</p><ul><li><a href="systems.html#schemes">Schemes</a></li><li><a href="systems.html#architectures">Architectures</a></li><li><a href="systems.html#programs">Programs</a></li></ul></section></div>
+    <aside><a href="papers.html">Paper index</a><a href="connections.html">From Codes to Circuits and Back</a></aside>
+  </div></main>
+  <footer>
+    <div class="wrap">
+      <p class="credit">Curated by <a href="https://sarahmengli.com/" target="_blank" rel="noopener noreferrer">Sarah Meng Li</a> and <span>ChatGPT Astra 6.3</span></p>
+      <nav aria-label="Footer"><a href="explore.html">Research areas</a><a href="papers.html">Papers</a><a href="about.html">About</a></nav>
+    </div>
+  </footer>
+  <dialog id="search" aria-label="Search the atlas">
+    <div class="panel">
+      <div class="search-bar">
+        <input type="search" autocomplete="off" aria-label="Search topics and papers" placeholder="Search the atlas" autofocus>
+        <button aria-label="Close search"><svg width="21" height="21" viewBox="0 0 21 21" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 3 18 18M3 18 18 3"/></svg></button>
+      </div>
+      <p role="status"></p><ul></ul>
+    </div>
+  </dialog>
+  <script type="application/json" id="catalogue">[["codes.html", "Codes", "Research areas", "What mathematical structure carries the logical information?", "codes"], ["protocols.html", "Protocols", "Research areas", "What task does the implementation accomplish under faults?", "protocols"], ["systems.html", "Systems", "Research areas", "Which larger object does the result characterise?", "systems"], ["codes.html#static", "Static codes", "Codes", " A subspace, subsystem or algebra is defined at one time slice. Repeated recovery alone does not make this a dynamical code.", "static"], ["codes.html#dynamical", "Dynamical codes", "Codes", " An ordered schedule helps define the protected information or its evolution. Periodicity is optional.", "dynamical"], ["codes.html#spacetime", "Spacetime codes", "Codes", " Constraints relate fault locations, outcomes or degrees of freedom across a history. A static code can represent this history.", "spacetime"], ["protocols.html#prepare", "Prepare", "Protocols", "state preparation Produce a specified encoded state, ancilla or non-Clifford resource, including conditional preparation.", "prepare"], ["protocols.html#preserve", "Preserve", "Protocols", "quantum error correction QEC memory Maintain recoverable information during storage or correction. Includes syndrome extraction for recovery.", "preserve"], ["protocols.html#transform", "Transform", "Protocols", "logical gates Change the logical content by a specified gate or operation.", "transform"], ["protocols.html#transfer", "Transfer", "Protocols", "teleportation Carry an unknown logical state into another block, location or representation.", "transfer"], ["protocols.html#measure", "Measure", "Protocols", "logical measurement Return an intended logical observable or a joint outcome. A syndrome alone has a different purpose.", "measure"], ["protocols.html#decode", "Decode", "Protocols", "decoding decoder Infer a recovery, frame, logical value or error class from observed data.", "decode"], ["systems.html#schemes", "Schemes", "Systems", " Composition rules, reliability theorems and overhead for families of computations.", "schemes"], ["systems.html#architectures", "Architectures", "Systems", " Machines, layouts, links and classical control needed to run operations together.", "architectures"], ["systems.html#programs", "Programs", "Systems", "compilation resource estimation Compiled workloads, synthesis, scheduling and end-to-end resource accounting.", "programs"], ["explore.html", "Research areas", "Atlas", "Overview", "explore"], ["connections.html", "From Codes to Circuits and Back", "Connections", "", "connections"], ["papers.html", "Papers", "Index", "Bibliography", "papers"]]</script>
+</body>
+</html>
