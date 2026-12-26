@@ -38,6 +38,20 @@ for row in results:
         related[topic].append(row)
 
 feature = 'From Codes to Circuits and Back'
+comparison = 'Teleportation, three ways'
+figures = json.loads((ROOT/'content/figures.json').read_text(encoding='utf-8'))
+findings = {row['id']: row for row in results}
+
+# Adjacent results in a curated sequence link to each other in both directions.
+routes = json.loads((ROOT/'content/reading.json').read_text(encoding='utf-8'))
+neighbours = defaultdict(lambda: defaultdict(list))
+for heading, ids in routes.items():
+    if len(set(ids)) != len(ids) or len(ids) < 2:
+        raise ValueError(f'Check reading list: {heading}')
+    for a, b in zip(ids, ids[1:]):
+        neighbours[a][heading].append(findings[b])
+        neighbours[b][heading].append(findings[a])
+
 # Small navigation index only. The paper index is fetched on first search.
 catalogue = json.loads((ROOT/'content/catalogue.json').read_text(encoding='utf-8'))
 leads = catalogue['highlights']
@@ -49,6 +63,7 @@ for key, (url, label, name, scope) in topics.items():
     index.append((url,label,name,branch_terms.get(key,'')+' '+scope,key))
 index += [('explore.html','Research areas','Atlas','Overview','explore'),
           ('connections.html',feature,'Connections','','connections'),
+          ('teleportation.html',comparison,'Connections','Bell measurements, Knill correction and teleported gates','teleportation'),
           ('papers.html','Papers','Index','Bibliography','papers')]
 
 
@@ -85,18 +100,21 @@ def page(slug, title, description, body):
                      f'<a href="{key}.html">All {name.lower()}</a>{items}</div></details>')
     footer = ('<nav aria-label="Footer"><a href="explore.html">Research areas</a>'
               '<a href="papers.html">Papers</a><a href="about.html">About</a></nav>')
+    if home:
+        footer = ('<p class="credit origin">Inspired by '
+                  '<a href="https://qc-outreach.github.io/rewrite-zoo/">Quantum Circuit Rewrite Zoo</a>.</p>')
     html = layout.substitute(
         title=h(title if home else title+' · FTQC Atlas'), description=h(description),
         layout='cover' if home else 'inside', navigation=''.join(links), body=body,
-        footer='' if home else footer,
+        footer=footer,
         index=json.dumps(index, ensure_ascii=False).replace('<', r'\u003c'))
     (SITE / (slug+'.html')).write_text(html, encoding='utf-8')
 
 
-def mast(title, lead):
+def mast(title, lead, extra=''):
     return f'''<div class="pagehead"><div class="wrap">
       <a class="wordmark" href="index.html">FTQC <i>Atlas</i></a>
-      <h1>{h(title)}</h1><p>{h(lead)}</p></div></div>'''
+      <h1>{h(title)}</h1><p>{h(lead)}</p>{extra}</div></div>'''
 
 
 def column(section):
@@ -129,21 +147,48 @@ page('explore', 'Research areas', 'Browse the three layers of FTQC Atlas.',
      mast('Research areas', 'Codes, protocols and systems in fault-tolerant quantum computing.') + f'''
   <div class="wrap contents">
     <div class="columns">{''.join(map(column, sections))}</div>
-    <aside><a href="papers.html">Paper index</a><a href="connections.html">{feature}</a></aside>
+    <aside class="essays"><a href="connections.html">{feature}</a>
+      <a href="teleportation.html">{comparison}</a></aside>
+    <a class="text-link" href="papers.html">Paper index</a>
   </div>''')
+
+
+def reading_links(rid):
+    lines = []
+    for theme, others in neighbours.get(rid, {}).items():
+        links = ' · '.join(f'<a href="{destination(r)}">{h(r["heading"])}</a>' for r in others)
+        lines.append(f'<div><b>{h(theme)}</b> {links}</div>')
+    if rid in ('logical-teleportation-fidelity', 'error-correcting-teleportation', 'gate-teleportation'):
+        lines.append(f'<a href="teleportation.html">{comparison} →</a>')
+    return '<div class="continue">' + ''.join(lines) + '</div>' if lines else ''
+
+
+def diagram(name):
+    return (ROOT/'content/figures'/f'{name}.svg').read_text(encoding='utf-8')
+
+
+def illustration(key):
+    item = figures[key]
+    source = findings[item['result']]
+    if source['primary'] != key:
+        raise ValueError(f'Figure and research area disagree: {key}')
+    return (f'<figure class="example"><a href="#result-{source["id"]}">{diagram(key)}'
+            f'<span>{h(item["label"])} <i aria-hidden="true">→</i></span></a>'
+            f'<figcaption>{h(item["caption"])}</figcaption></figure>')
 
 
 def result(row):
     aid = row['arxiv']
     version, _ = reference(row)
-    same = [result_link(other) for other in papers[aid] if other['id'] != row['id']]
+    linked = {r['id'] for group in neighbours.get(row['id'], {}).values() for r in group}
+    same = [result_link(other) for other in papers[aid] if other['id'] not in linked | {row['id']}]
     links = '<p>Same paper</p><ul>'+''.join(same)+'</ul>' if same else ''
     return f'''<article class="finding" id="result-{row['id']}">
       <details><summary><strong>{h(row["heading"])}</strong> · {row["year"]}</summary>
        <span>{h(row['kind'])}</span>
        <p>{h(row['statement'])}</p><p>{h(row['scope'])}</p>
        <a href="https://arxiv.org/abs/{h(aid+version)}">{h(row['authors'])}, {h(row['title'])}</a>
-       <small>{h(row['locator'])}</small>{links}
+       <small>{h(row['locator'])}</small>{links}{reading_links(row['id'])}
       </details></article>'''
 
 
@@ -161,15 +206,21 @@ def topic_row(key, title, text):
     if related[key]:
         entries += ('<details class="related"><summary>Related results</summary><ul>'
                     + ''.join(map(result_link,related[key])) + '</ul></details>')
+    name = f'<h2><a href="#{key}">{h(title)}</a></h2>'
+    if key in figures:
+        name = f'<div class="illustrated">{name}{illustration(key)}</div>'
     return f'''<section id="{key}" class="topic">
-      <h2><a href="#{key}">{h(title)}</a></h2>
+      {name}
       <div><p>{h(text)}</p>{entries}</div></section>'''
 
 
 for layer in sections:
     title, summary = layer['name'], layer['summary']
     rows = ''.join(topic_row(*t) for t in layer['topics'])
-    page(layer['id'], title, summary, mast(title, summary) +
+    extra = ''
+    if layer['id'] == 'protocols':
+        extra = f'<a class="feature-link" href="teleportation.html">{comparison} →</a>'
+    page(layer['id'], title, summary, mast(title, summary, extra) +
          f'<div class="wrap topics">{rows}</div>')
 
 
@@ -209,6 +260,40 @@ page('connections', feature, 'How the role of time links codes and circuits.',
        A <a href="codes.html#spacetime">spacetime description</a> treats time as a coordinate,
        connecting circuit faults with the information available to a <a href="protocols.html#decode">decoder</a>.</p>
      </div>''')
+
+
+def role(key, drawing, result_id, title, text):
+    row = findings[result_id]
+    if row['primary'] != key:
+        raise ValueError(f'Check topic for {result_id}')
+    return (f'<section><a class="role" href="{topics[key][0]}">{topics[key][1]}</a>'
+            f'<h2>{h(title)}</h2>{diagram(drawing)}<p>{text}</p>'
+            f'<a class="source" href="{destination(row)}">{h(row["authors"])} · {row["year"]} →</a></section>')
+
+
+page('teleportation', comparison, 'Logical transfer, Knill error correction and gate teleportation.',
+     mast(comparison, 'What changes when the same Bell measurement serves three different tasks?') +
+     '<div class="wrap comparison"><div class="roles">' +
+     role('transfer', 'logical', 'logical-teleportation-fidelity', 'Move the state',
+          'A Bell measurement consumes the input and half of a Bell pair. The two logical outcome bits '
+          '<i>m</i> identify a Pauli byproduct <i>P</i><sub>m</sub> on the other half. '
+          'Undoing it, or tracking it in software, recovers the logical state.') +
+     role('preserve', 'knill', 'error-correcting-teleportation', 'Read the syndrome',
+          'With an encoded Bell pair, the physical record <i>r</i> reveals both the logical outcomes '
+          '<i>m</i> and a syndrome <i>s</i>. For correctable errors on the measured blocks, the decoder '
+          'can update the Pauli frame. Errors on the output block may remain.') +
+     role('transform', 'transform', 'gate-teleportation', 'Apply a gate',
+          'Preparing the pair with <i>U</i> on its output half gives <i>UP</i><sub>m</sub>|ψ⟩ before correction. '
+          'The correction <i>C</i><sub>m</sub> = <i>UP</i><sub>m</sub><sup>†</sup><i>U</i><sup>†</sup> '
+          'can be a Clifford operation even when <i>U</i> is non-Clifford.') +
+     '</div><div class="comparison-note">Solid lines carry quantum states. Dashed lines carry classical outcomes.'
+     ' Each diagram shows the logical operation or block structure, omitting resource verification.</div>'
+     '<p class="bridge">In their trapped-ion experiment, Ryan-Anderson et al. showed how these roles overlap. '
+     'Their <a href="https://arxiv.org/pdf/2404.16728#page=6">0QEC variant</a> transfers the state and '
+     'performs Knill error correction in the same teleportation step.</p>'
+     '<a class="text-link" href="protocols.html">All protocols</a></div>')
+
+
 page('about', 'About', 'The scope and organisation of FTQC Atlas.',
      mast('About the atlas', 'A catalogue of research in fault-tolerant quantum computing.') + '''
      <div class="wrap reading">

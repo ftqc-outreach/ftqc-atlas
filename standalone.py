@@ -37,8 +37,8 @@ function markPage() {
 addEventListener('hashchange', markPage)
 markPage()
 """
-home = home.replace('<link rel="stylesheet" href="atlas.css?v=2">', '<style>' + styles + '</style>')
-home = home.replace('<script defer src="search.js?v=3"></script>', '').replace('</body>', '<script>'+script+'</script></body>')
+home = home.replace('<link rel="stylesheet" href="atlas.css?v=3">', '<style>' + styles + '</style>')
+home = home.replace('<script defer src="search.js?v=4"></script>', '').replace('</body>', '<script>'+script+'</script></body>')
 home = re.sub(r'<picture>.+?</picture>', '<picture><source media="(max-aspect-ratio: 6/5)" srcset="morning-portrait.webp">'
               '<img class="vista" alt="" src="valley-1672.webp"></picture>', home, flags=re.S)
 for file in dist.iterdir():

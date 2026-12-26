@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 import sys
 from urllib.parse import urlsplit
+from xml.etree import ElementTree
 
 
 class Audit(HTMLParser):
@@ -45,7 +46,8 @@ def check(files):
         for url in doc.urls:
             if url.startswith(("data:", "https://arxiv.org/abs/")):
                 continue
-            if url in ('https://github.com/ftqc-outreach/ftqc-atlas', 'https://sarahmengli.com/'):
+            if url in ('https://arxiv.org/pdf/2404.16728#page=6', 'https://qc-outreach.github.io/rewrite-zoo/',
+                       'https://github.com/ftqc-outreach/ftqc-atlas', 'https://sarahmengli.com/'):
                 continue
             link = urlsplit(url)
             assert not link.scheme and not link.netloc, url
@@ -59,6 +61,23 @@ def check(files):
     print(f"Verified {count} local references across {len(pages)} file(s)")
 
 
+def check_illustrations(root):
+    data = root / "content"
+    figures = json.loads((data / "figures.json").read_text(encoding="utf-8"))
+    topics = json.loads((data / "taxonomy.json").read_text(encoding="utf-8"))
+    protocols = next(t for t in topics if t["name"] == "Protocols")
+    assert set(figures) == {b["id"] for b in protocols["branches"]}
+    for file in (data / "figures").glob("*.svg"):
+        svg = ElementTree.parse(file).getroot()
+        assert svg.get("role") == "img" and svg.get("aria-label") and svg.get("viewBox"), file
+    page = (root / "docs/protocols.html").read_text(encoding="utf-8")
+    for item in figures.values():
+        assert f'href="#result-{item["result"]}"><svg' in page, item
+    home = (root / "docs/index.html").read_text(encoding="utf-8")
+    assert 'Inspired by <a href="https://qc-outreach.github.io/rewrite-zoo/">Quantum Circuit Rewrite Zoo</a>.' in home
+
+
+check_illustrations(Path(__file__).parent)
 check(Path(__file__).parent.joinpath("docs").glob("*.html"))
 if len(sys.argv) > 1:
     check([Path(sys.argv[1])])

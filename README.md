@@ -16,6 +16,12 @@ GitHub Pages serves the static files in `docs/` on `main`. Open `docs/index.html
 - `content/catalogue.json` holds the featured results, aliases and version references. The search tests use the current edition as a baseline.
 - Edit `content/taxonomy.json` to revise categories. Keep branch IDs stable so bookmarks still work.
 
+## Illustrations and further reading
+
+- The six examples in `content/figures.json` pair a topic with one result, a caption and a labelled SVG from `content/figures/`. The builder embeds each drawing only where it appears. Keep the SVGs self-contained, free of scripts and external references, and give them a viewBox and an accessible name.
+- `content/reading.json` lists result IDs under short research themes. Each adjacent pair links in both directions inside the expanded entries. The links group related work without implying a citation, priority or identical experimental conditions. New papers can enter the catalogue before a curator places them on a reading list.
+- The comparison in `build.py` reuses these result IDs and the gate teleportation diagram. The single-file edition includes all diagrams. Run the build from a full checkout, including both content subdirectories and files.
+
 ## Build and check
 
 Run with Python 3.10 or later, using only the standard library. The single-file edition is optional.
