@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 158" role="img" aria-label="The input and one half of a Bell pair are measured together. U acts on the other half as part of resource preparation. The outcome m selects correction C(m)." fill="#163851" text-anchor="middle" font-family="Avenir Next, Segoe UI, sans-serif" font-size="16">
+  <text x="30" y="34" fill="#163851" font-size="22" font-family="Times New Roman, serif" font-style="italic">|ψ⟩</text>
+  <path d="M55 27H103M60 76H103M60 132H88M128 132H212M268 132H301" fill="none" stroke="#163851" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="58" width="43" height="92" rx="3" fill="#e5f4f1" stroke="#086b70" stroke-width="1.6"/>
+  <text x="39" y="112" fill="#086b70" font-size="21" font-family="Times New Roman, serif" font-style="italic">Φ⁺</text>
+  <rect x="103" y="9" width="83" height="83" rx="3" fill="white" stroke="#163851" stroke-width="1.6"/>
+  <text x="144" y="46" fill="#163851" font-size="16">Bell</text>
+  <text x="144" y="65" fill="#163851" font-size="16">basis</text>
+  <path d="M186 51H240V112" fill="none" stroke="#965112" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+  <text x="214" y="40" fill="#965112" font-size="19" font-family="Times New Roman, serif" font-style="italic">m</text>
+  <rect x="88" y="113" width="40" height="38" rx="3" fill="#e5f4f1" stroke="#086b70" stroke-width="1.6"/>
+  <text x="108" y="139" fill="#086b70" font-size="22" font-family="Times New Roman, serif" font-style="italic">U</text>
+  <rect x="212" y="113" width="56" height="38" rx="3" fill="#fff2da" stroke="#965112" stroke-width="1.6"/>
+  <text x="240" y="139" fill="#965112" font-size="22" font-family="Times New Roman, serif" font-style="italic">C<tspan dy="5" font-size="15">m</tspan></text>
+  <text x="329" y="139" fill="#163851" font-size="22" font-family="Times New Roman, serif" font-style="italic">U|ψ⟩</text>
+</svg>

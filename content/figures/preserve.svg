@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 207" role="img" aria-label="Four data wires d and four verified cat wires a. Each ancilla undergoes H, a CNOT from the corresponding data qubit and Z readout. The four results are added modulo two." fill="#163851" text-anchor="middle" font-family="Avenir Next, Segoe UI, sans-serif" font-size="16">
+  <text x="100" y="16" fill="#086b70" font-size="15">Cat rotation</text>
+  <text x="193" y="16" fill="#163851" font-size="15">CNOT</text>
+  <text x="304" y="16" fill="#965112" font-size="15">Parity</text>
+  <text x="24" y="39" fill="#163851" font-size="17" font-family="Times New Roman, serif" font-style="italic">d₁</text>
+  <text x="24" y="61" fill="#086b70" font-size="17" font-family="Times New Roman, serif" font-style="italic">a₁</text>
+  <path d="M41 34h228M41 56H241M192 34v22" fill="none" stroke="#163851" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="192" cy="34" r="3.8" fill="#163851"/>
+  <rect x="88" y="46" width="24" height="20" rx="1" fill="white" stroke="#086b70" stroke-width="1.6"/>
+  <text x="100" y="61" fill="#086b70" font-size="14">H</text>
+  <circle cx="192" cy="56" r="8" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <path d="M184 56h16m-8 -8v16" fill="none" stroke="#163851" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="241" y="46" width="28" height="20" rx="2" fill="#fff2da" stroke="#965112" stroke-width="1.6"/>
+  <text x="255" y="61" fill="#965112" font-size="14">Z</text>
+  <path d="M269 56h44" fill="none" stroke="#965112" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+  <text x="24" y="84" fill="#163851" font-size="17" font-family="Times New Roman, serif" font-style="italic">d₂</text>
+  <text x="24" y="106" fill="#086b70" font-size="17" font-family="Times New Roman, serif" font-style="italic">a₂</text>
+  <path d="M41 79h228M41 101H241M192 79v22" fill="none" stroke="#163851" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="192" cy="79" r="3.8" fill="#163851"/>
+  <rect x="88" y="91" width="24" height="20" rx="1" fill="white" stroke="#086b70" stroke-width="1.6"/>
+  <text x="100" y="106" fill="#086b70" font-size="14">H</text>
+  <circle cx="192" cy="101" r="8" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <path d="M184 101h16m-8 -8v16" fill="none" stroke="#163851" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="241" y="91" width="28" height="20" rx="2" fill="#fff2da" stroke="#965112" stroke-width="1.6"/>
+  <text x="255" y="106" fill="#965112" font-size="14">Z</text>
+  <path d="M269 101h44" fill="none" stroke="#965112" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+  <text x="24" y="129" fill="#163851" font-size="17" font-family="Times New Roman, serif" font-style="italic">d₃</text>
+  <text x="24" y="151" fill="#086b70" font-size="17" font-family="Times New Roman, serif" font-style="italic">a₃</text>
+  <path d="M41 124h228M41 146H241M192 124v22" fill="none" stroke="#163851" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="192" cy="124" r="3.8" fill="#163851"/>
+  <rect x="88" y="136" width="24" height="20" rx="1" fill="white" stroke="#086b70" stroke-width="1.6"/>
+  <text x="100" y="151" fill="#086b70" font-size="14">H</text>
+  <circle cx="192" cy="146" r="8" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <path d="M184 146h16m-8 -8v16" fill="none" stroke="#163851" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="241" y="136" width="28" height="20" rx="2" fill="#fff2da" stroke="#965112" stroke-width="1.6"/>
+  <text x="255" y="151" fill="#965112" font-size="14">Z</text>
+  <path d="M269 146h44" fill="none" stroke="#965112" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+  <text x="24" y="174" fill="#163851" font-size="17" font-family="Times New Roman, serif" font-style="italic">d₄</text>
+  <text x="24" y="196" fill="#086b70" font-size="17" font-family="Times New Roman, serif" font-style="italic">a₄</text>
+  <path d="M41 169h228M41 191H241M192 169v22" fill="none" stroke="#163851" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="192" cy="169" r="3.8" fill="#163851"/>
+  <rect x="88" y="181" width="24" height="20" rx="1" fill="white" stroke="#086b70" stroke-width="1.6"/>
+  <text x="100" y="196" fill="#086b70" font-size="14">H</text>
+  <circle cx="192" cy="191" r="8" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <path d="M184 191h16m-8 -8v16" fill="none" stroke="#163851" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="241" y="181" width="28" height="20" rx="2" fill="#fff2da" stroke="#965112" stroke-width="1.6"/>
+  <text x="255" y="196" fill="#965112" font-size="14">Z</text>
+  <path d="M269 191h44" fill="none" stroke="#965112" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+  <path d="M313 56V191M323 123H351" fill="none" stroke="#965112" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="313" cy="123" r="10" fill="white" stroke="#965112" stroke-width="1.7"/>
+  <path d="M307 123h12m-6 -6v12" fill="none" stroke="#965112" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

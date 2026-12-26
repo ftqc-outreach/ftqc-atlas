@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 158" role="img" aria-label="Five noisy inputs. The five-qubit checks XZZXI, IXZZX, XIXZZ and ZXIXZ must all return +1 for acceptance." fill="#163851" text-anchor="middle" font-family="Avenir Next, Segoe UI, sans-serif" font-size="16">
+  <text x="45" y="19" fill="#163851" font-size="16">Inputs</text>
+  <text x="164" y="19" fill="#163851" font-size="16">Checks</text>
+  <text x="302" y="19" fill="#086b70" font-size="16">Accepted</text>
+  <path d="M81 86H97m-6 -5 6 5-6 5M235 86h18m-6 -5 6 5-6 5" fill="none" stroke="#163851" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="101" y="32" width="129" height="109" rx="5" fill="white" stroke="#163851" stroke-width="1.6"/>
+  <circle cx="45" cy="40" r="10" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <text x="45" y="44" fill="#086b70" font-size="18" font-family="Times New Roman, serif" font-style="italic">ρ</text>
+  <circle cx="45" cy="63" r="10" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <text x="45" y="67" fill="#086b70" font-size="18" font-family="Times New Roman, serif" font-style="italic">ρ</text>
+  <circle cx="45" cy="86" r="10" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <text x="45" y="90" fill="#086b70" font-size="18" font-family="Times New Roman, serif" font-style="italic">ρ</text>
+  <circle cx="45" cy="109" r="10" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <text x="45" y="113" fill="#086b70" font-size="18" font-family="Times New Roman, serif" font-style="italic">ρ</text>
+  <circle cx="45" cy="132" r="10" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <text x="45" y="136" fill="#086b70" font-size="18" font-family="Times New Roman, serif" font-style="italic">ρ</text>
+  <text x="166" y="58" font-family="Menlo, monospace" font-size="17"><tspan x="122" fill="#086b70">X</tspan><tspan x="144" fill="#965112">Z</tspan><tspan x="166" fill="#965112">Z</tspan><tspan x="188" fill="#086b70">X</tspan><tspan x="210" fill="#62768a">I</tspan></text>
+  <text x="166" y="81" font-family="Menlo, monospace" font-size="17"><tspan x="122" fill="#62768a">I</tspan><tspan x="144" fill="#086b70">X</tspan><tspan x="166" fill="#965112">Z</tspan><tspan x="188" fill="#965112">Z</tspan><tspan x="210" fill="#086b70">X</tspan></text>
+  <text x="166" y="104" font-family="Menlo, monospace" font-size="17"><tspan x="122" fill="#086b70">X</tspan><tspan x="144" fill="#62768a">I</tspan><tspan x="166" fill="#086b70">X</tspan><tspan x="188" fill="#965112">Z</tspan><tspan x="210" fill="#965112">Z</tspan></text>
+  <text x="166" y="127" font-family="Menlo, monospace" font-size="17"><tspan x="122" fill="#965112">Z</tspan><tspan x="144" fill="#086b70">X</tspan><tspan x="166" fill="#62768a">I</tspan><tspan x="188" fill="#086b70">X</tspan><tspan x="210" fill="#965112">Z</tspan></text>
+  <text x="302" y="58" fill="#965112" font-size="19">+ + + +</text>
+  <circle cx="302" cy="87" r="18" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <text x="303" y="93" fill="#086b70" font-size="24" font-family="Times New Roman, serif" font-style="italic">ρ′</text>
+  <text x="302" y="133" fill="#163851" font-size="16">1 state</text>
+</svg>

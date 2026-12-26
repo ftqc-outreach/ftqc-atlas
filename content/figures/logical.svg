@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 158" role="img" aria-label="The input and one half of a Bell pair are measured. Outcome bits determine the inverse Pauli acting on the other half." fill="#163851" text-anchor="middle" font-family="Avenir Next, Segoe UI, sans-serif" font-size="16">
+  <text x="33" y="34" fill="#163851" font-size="16">Input</text>
+  <rect x="6" y="61" width="72" height="86" rx="3" fill="#e5f4f1" stroke="#086b70" stroke-width="1.6"/>
+  <text x="42" y="95" fill="#086b70" font-size="16">Bell</text>
+  <text x="42" y="117" fill="#086b70" font-size="16">pair</text>
+  <path d="M60 28H109M78 77H109M78 132H208M290 132H344" fill="none" stroke="#163851" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="109" y="9" width="92" height="86" rx="3" fill="white" stroke="#163851" stroke-width="1.6"/>
+  <text x="155" y="43" fill="#163851" font-size="16">Bell</text>
+  <text x="155" y="65" fill="#163851" font-size="16">basis</text>
+  <path d="M201 52H249V112" fill="none" stroke="#965112" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+  <text x="223" y="40" fill="#965112" font-size="19" font-family="Times New Roman, serif" font-style="italic">m</text>
+  <rect x="208" y="113" width="82" height="38" rx="3" fill="#fff2da" stroke="#965112" stroke-width="1.6"/>
+  <text x="249" y="138" fill="#965112" font-size="22" font-family="Times New Roman, serif" font-style="italic">P<tspan dy="5" font-size="15">m</tspan><tspan dy="-10" font-size="17">†</tspan></text>
+  <text x="317" y="115" fill="#163851" font-size="15">Out</text>
+</svg>

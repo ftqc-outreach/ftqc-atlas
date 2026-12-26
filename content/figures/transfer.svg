@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 158" role="img" aria-label="Steane and Reed–Muller blocks of seven and fifteen physical qubits encode the same logical qubit. Dots show counts only." fill="#163851" text-anchor="middle" font-family="Avenir Next, Segoe UI, sans-serif" font-size="16">
+  <text x="69" y="22" fill="#163851" font-size="16">Steane</text>
+  <text x="284" y="22" fill="#163851" font-size="16">Reed–Muller</text>
+  <text x="179" y="57" fill="#163851" font-size="22" font-family="Times New Roman, serif" font-style="italic">|ψ⟩</text>
+  <path d="M133 75H225l-8 -7m8 7-8 7M225 93H133l8 -7m-8 7 8 7" fill="none" stroke="#965112" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="58" cy="57" r="6.8" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <circle cx="80" cy="57" r="6.8" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <circle cx="47" cy="82" r="6.8" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <circle cx="69" cy="82" r="6.8" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <circle cx="91" cy="82" r="6.8" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <circle cx="58" cy="107" r="6.8" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <circle cx="80" cy="107" r="6.8" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <circle cx="240" cy="57" r="6.8" fill="#edf4f8" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="262" cy="57" r="6.8" fill="#edf4f8" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="284" cy="57" r="6.8" fill="#edf4f8" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="306" cy="57" r="6.8" fill="#edf4f8" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="328" cy="57" r="6.8" fill="#edf4f8" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="240" cy="82" r="6.8" fill="#edf4f8" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="262" cy="82" r="6.8" fill="#edf4f8" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="284" cy="82" r="6.8" fill="#edf4f8" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="306" cy="82" r="6.8" fill="#edf4f8" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="328" cy="82" r="6.8" fill="#edf4f8" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="240" cy="107" r="6.8" fill="#edf4f8" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="262" cy="107" r="6.8" fill="#edf4f8" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="284" cy="107" r="6.8" fill="#edf4f8" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="306" cy="107" r="6.8" fill="#edf4f8" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="328" cy="107" r="6.8" fill="#edf4f8" stroke="#163851" stroke-width="1.7"/>
+  <text x="69" y="143" fill="#086b70" font-size="16">7 qubits</text>
+  <text x="284" y="143" fill="#163851" font-size="16">15 qubits</text>
+</svg>

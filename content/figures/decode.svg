@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 158" role="img" aria-label="Four events on a uniform grid. The upper pair is two edges apart and the lower pair three. Matching them separately has weight five." fill="#163851" text-anchor="middle" font-family="Avenir Next, Segoe UI, sans-serif" font-size="16">
+  <path d="M27 10v100M52 10v100M77 10v100M102 10v100M127 10v100M152 10v100M177 10v100M202 10v100M227 10v100M252 10v100M277 10v100M302 10v100M327 10v100M27 10h300M27 35h300M27 60h300M27 85h300M27 110h300" fill="none" stroke="#b8cbd3" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M52 35H102M227 85H302" fill="none" stroke="#086b70" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="52" cy="35" r="6" fill="#fff2da" stroke="#965112" stroke-width="1.7"/>
+  <circle cx="102" cy="35" r="6" fill="#fff2da" stroke="#965112" stroke-width="1.7"/>
+  <circle cx="227" cy="85" r="6" fill="#fff2da" stroke="#965112" stroke-width="1.7"/>
+  <circle cx="302" cy="85" r="6" fill="#fff2da" stroke="#965112" stroke-width="1.7"/>
+  <circle cx="29" cy="139" r="5.5" fill="#fff2da" stroke="#965112" stroke-width="1.7"/>
+  <text x="105" y="145" fill="#163851" font-size="16">Detection event</text>
+  <path d="M200 139h24" fill="none" stroke="#086b70" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="282" y="145" fill="#163851" font-size="16">Match path</text>
+</svg>

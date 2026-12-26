@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 158" role="img" aria-label="A smooth merge joins two planar patches along a shared strip and returns the product of their logical Z observables." fill="#163851" text-anchor="middle" font-family="Avenir Next, Segoe UI, sans-serif" font-size="16">
+  <text x="77" y="23" fill="#163851" font-size="16">Two patches</text>
+  <text x="279" y="23" fill="#163851" font-size="16">Merged patch</text>
+  <rect x="8" y="43" width="63" height="63" rx="0" fill="#e5f4f1" stroke="#086b70" stroke-width="1.6"/>
+  <path d="M8 43v63M29 43v63M50 43v63M71 43v63M8 43h63M8 64h63M8 85h63M8 106h63" fill="none" stroke="#b8cbd3" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M8 43h63v63h-63z" fill="none" stroke="#086b70" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="86" y="43" width="63" height="63" rx="0" fill="#e5f4f1" stroke="#086b70" stroke-width="1.6"/>
+  <path d="M86 43v63M107 43v63M128 43v63M149 43v63M86 43h63M86 64h63M86 85h63M86 106h63" fill="none" stroke="#b8cbd3" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M86 43h63v63h-63z" fill="none" stroke="#086b70" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="207" y="43" width="63" height="63" rx="0" fill="#e5f4f1" stroke="#086b70" stroke-width="1.6"/>
+  <path d="M207 43v63M228 43v63M249 43v63M270 43v63M207 43h63M207 64h63M207 85h63M207 106h63" fill="none" stroke="#b8cbd3" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M207 43h63v63h-63z" fill="none" stroke="#086b70" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="285" y="43" width="63" height="63" rx="0" fill="#e5f4f1" stroke="#086b70" stroke-width="1.6"/>
+  <path d="M285 43v63M306 43v63M327 43v63M348 43v63M285 43h63M285 64h63M285 85h63M285 106h63" fill="none" stroke="#b8cbd3" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M285 43h63v63h-63z" fill="none" stroke="#086b70" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="39" y="82" fill="#086b70" font-size="22" font-family="Times New Roman, serif" font-style="italic">A</text>
+  <text x="117" y="82" fill="#086b70" font-size="22" font-family="Times New Roman, serif" font-style="italic">B</text>
+  <path d="M162 75H192l-7 -6m7 6-7 6" fill="none" stroke="#163851" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="270" y="43" width="15" height="63" rx="0" fill="#fff2da" stroke="#965112" stroke-width="1.6"/>
+  <path d="M270 58h15M270 74h15M270 90h15" fill="none" stroke="#965112" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M71 43V106M86 43V106" fill="none" stroke="#965112" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="278" y="143" fill="#965112" font-size="21" font-family="Times New Roman, serif" font-style="italic">Z<tspan dy="4" font-size="14">L</tspan><tspan dy="-4"> ⊗ Z</tspan><tspan dy="4" font-size="14">L</tspan><tspan dy="-4" font-style="normal"> = ±1</tspan></text>
+</svg>
