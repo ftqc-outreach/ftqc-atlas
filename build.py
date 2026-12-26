@@ -38,26 +38,56 @@ for row in results:
         related[topic].append(row)
 
 feature = 'From Codes to Circuits and Back'
-index = [*topics.values(), ('connections.html', feature, 'Connections'), ('papers.html', 'Papers', 'Index')]
-index += [(s['id']+'.html', s['name'], 'Research areas', s['summary']) for s in sections]
-for aid, rows in papers.items():
-    for row in rows:
-        index.append((destination(row), row['heading'], topics[row['primary']][1], row['authors']))
-    paper = rows[0]
-    index.append(('papers.html#'+aid, paper['title'], f"{paper['authors']} · {paper['year']}",
-                  ' '.join(row['heading'] for row in rows)))
+# Small navigation index only. The paper index is fetched on first search.
+catalogue = json.loads((ROOT/'content/catalogue.json').read_text(encoding='utf-8'))
+leads = catalogue['highlights']
+branch_terms = {'prepare':'state preparation','preserve':'quantum error correction QEC memory',
+                'decode':'decoding decoder','transfer':'teleportation','transform':'logical gates',
+                'programs':'compilation resource estimation','measure':'logical measurement'}
+index = [(s['id']+'.html',s['name'],'Research areas',s['summary'],s['id']) for s in sections]
+for key, (url, label, name, scope) in topics.items():
+    index.append((url,label,name,branch_terms.get(key,'')+' '+scope,key))
+index += [('explore.html','Research areas','Atlas','Overview','explore'),
+          ('connections.html',feature,'Connections','','connections'),
+          ('papers.html','Papers','Index','Bibliography','papers')]
+
+
+def reference(row):
+    version, doi = catalogue['references'].get(row['arxiv'], ('',''))
+    return ('v1' if 'arXiv v1' in row['locator'] else version), doi
+
+
+def search_payload():
+    priority = {rid: i for group in leads.values() for i, rid in enumerate(group)}
+    priority['css-preparation-by-rewriting'] = 1
+    data = []
+    for row in sorted(results, key=lambda x: priority.get(x['id'],3)):
+        branch = row['primary']
+        terms = ' '.join((catalogue['aliases'].get(row['id'],''), row['title'],
+                          reference(row)[1], row['kind'], branch, *row['secondary']))
+        caption = f"{topics[branch][1]} · {row['authors']} · {row['year']}"
+        data.append([destination(row),row['heading'],caption,terms,row['arxiv']])
+    return json.dumps(data, ensure_ascii=False, separators=(',',':')).replace('<',r'\u003c')
+
+
+(SITE/'lookup.js').write_text('ftqcLookup('+search_payload()+')',encoding='utf-8')
 
 
 def page(slug, title, description, body):
     home = slug == 'index'
-    menu = [(s['id'], s['name']) for s in sections] + [('about', 'About')]
     links = []
-    for key, name in menu:
+    for layer in sections:
+        key, name = layer['id'], h(layer['name'])
         current = ' aria-current="page"' if key == slug else ''
-        links.append(f'<a href="{key}.html"{current}>{h(name)}</a>')
+        items = ''.join(f'<a href="{topics[t][0]}">{h(label)}</a>' for t, label, _ in layer['topics'])
+        links.append(f'<details><summary{current}>{name}</summary><div class="dropdown">'
+                     f'<a href="{key}.html">All {name.lower()}</a>{items}</div></details>')
+    footer = ('<nav aria-label="Footer"><a href="explore.html">Research areas</a>'
+              '<a href="papers.html">Papers</a><a href="about.html">About</a></nav>')
     html = layout.substitute(
         title=h(title if home else title+' · FTQC Atlas'), description=h(description),
         layout='cover' if home else 'inside', navigation=''.join(links), body=body,
+        footer='' if home else footer,
         index=json.dumps(index, ensure_ascii=False).replace('<', r'\u003c'))
     (SITE / (slug+'.html')).write_text(html, encoding='utf-8')
 
@@ -72,36 +102,48 @@ def column(section):
     url = section['id'] + '.html'
     links = ''.join(f'<li><a href="{topics[t][0]}">{h(name)}</a></li>'
                     for t, name, _ in section['topics'])
-    return f'''<section><h3><a href="{url}">{section["name"]}</a></h3>
+    return f'''<section><h2><a href="{url}">{section["name"]}</a></h2>
         <p>{h(section["summary"])}</p><ul>{links}</ul></section>'''
 
 
 page('index', 'FTQC Atlas', 'Fault-tolerant quantum computing research across codes, protocols and systems.', f'''
   <section class="hero" aria-labelledby="heading">
-    <img class="vista" alt="" fetchpriority="high" src="valley-1672.webp"
-      srcset="valley-1672.webp 1672w, valley-3840.webp 3840w"
-      sizes="(max-aspect-ratio: 1/1) 145vw, (max-aspect-ratio: 16/9) 178vh, 100vw">
+    <picture>
+      <source media="(max-aspect-ratio: 6/5)" type="image/avif" srcset="morning-portrait.avif">
+      <source media="(max-aspect-ratio: 6/5)" srcset="morning-portrait.webp">
+      <source type="image/avif" media="(min-resolution: 1.25dppx), (min-width: 1540px), (min-height: 864px)" srcset="morning-4k.avif">
+      <img class="vista" alt="" fetchpriority="high" src="valley-1672.webp?v=2"
+        srcset="valley-1672.webp?v=2 1672w, valley-3840.webp?v=2 3840w"
+        sizes="(max-aspect-ratio: 16/9) 178vh, 100vw">
+    </picture>
     <div class="hero-copy">
       <h1 id="heading">FTQC <i>Atlas</i></h1>
       <p>Fault-tolerant quantum computing</p>
-      <a class="enter" href="#atlas">Explore the atlas</a>
+      <a class="enter" href="explore.html">Explore the atlas</a>
     </div>
-  </section>
-  <div class="wrap contents" id="atlas" tabindex="-1">
-    <div class="section-title"><h2>Research areas</h2><a class="text-link" href="papers.html">Paper index</a></div>
+  </section>''')
+
+
+page('explore', 'Research areas', 'Browse the three layers of FTQC Atlas.',
+     mast('Research areas', 'Codes, protocols and systems in fault-tolerant quantum computing.') + f'''
+  <div class="wrap contents">
     <div class="columns">{''.join(map(column, sections))}</div>
-    <aside><span>Connections</span><a href="connections.html">{feature}</a></aside>
+    <aside><a href="papers.html">Paper index</a><a href="connections.html">{feature}</a></aside>
   </div>''')
 
 
 def result(row):
-    return f'''<article id="result-{row['id']}">
-       <span>{row['year']} · {h(row['kind'].capitalize())}</span>
-       <h3>{h(row['heading'])}</h3>
+    aid = row['arxiv']
+    version, _ = reference(row)
+    same = [result_link(other) for other in papers[aid] if other['id'] != row['id']]
+    links = '<p>Same paper</p><ul>'+''.join(same)+'</ul>' if same else ''
+    return f'''<article class="finding" id="result-{row['id']}">
+      <details><summary><strong>{h(row["heading"])}</strong> · {row["year"]}</summary>
+       <span>{h(row['kind'])}</span>
        <p>{h(row['statement'])}</p><p>{h(row['scope'])}</p>
-       <a href="papers.html#{h(row['arxiv'])}">{h(row['authors'])}, {h(row['title'])}</a>
-       <small>{h(row['locator'])}</small>
-    </article>'''
+       <a href="https://arxiv.org/abs/{h(aid+version)}">{h(row['authors'])}, {h(row['title'])}</a>
+       <small>{h(row['locator'])}</small>{links}
+      </details></article>'''
 
 
 def result_link(row):
@@ -109,10 +151,15 @@ def result_link(row):
 
 
 def topic_row(key, title, text):
-    entries = ''.join(map(result, by_topic[key]))
+    group = {r['id']:r for r in by_topic[key]}
+    selected = [group.pop(rid) for rid in leads.get(key,[]) if rid in group]
+    entries = ''.join(map(result, selected))
+    if group:
+        entries += (f'<details class="more"><summary>{len(group)} more {"result" if len(group) == 1 else "results"}</summary>'
+                    + ''.join(map(result,group.values())) + '</details>')
     if related[key]:
-        links = ''.join(map(result_link, related[key]))
-        entries += f'<div class="related"><h3>Related results</h3><ul>{links}</ul></div>'
+        entries += ('<details class="related"><summary>Related results</summary><ul>'
+                    + ''.join(map(result_link,related[key])) + '</ul></details>')
     return f'''<section id="{key}" class="topic">
       <h2><a href="#{key}">{h(title)}</a></h2>
       <div><p>{h(text)}</p>{entries}</div></section>'''
@@ -135,11 +182,16 @@ def publication(aid, rows):
 
 
 note = 'The first set of references is under review. Papers will appear here with links to their research areas.'
-catalogue = ''.join(publication(aid, rows) for aid, rows in papers.items())
+annual = defaultdict(list)
+for aid, rows in papers.items():
+    annual[rows[0]['year']].append(publication(aid, rows))
+bibliography = ''.join(f'<details class="year"><summary>{year} · {len(items)} '
+                       f'{"paper" if len(items)==1 else "papers"}</summary>{"".join(items)}</details>'
+                       for year,items in sorted(annual.items(),reverse=True))
 page('papers', 'Papers', 'A bibliography of fault-tolerant quantum computing research from 1996 onwards.',
-     mast('Papers', 'Literature from 1996 onwards.') +
-     '<div class="wrap papers">' + (catalogue or f'<p>{note}</p>') +
-     '<a class="text-link" href="index.html#atlas">Browse research areas</a></div>')
+     mast('Papers', f'{len(papers)} papers from 1996 onwards.' if papers else 'Literature from 1996 onwards.') +
+     '<div class="wrap papers">' + (bibliography or f'<p>{note}</p>') +
+     '<a class="text-link" href="explore.html">Browse research areas</a></div>')
 
 page('connections', feature, 'How the role of time links codes and circuits.',
      mast(feature, 'Three perspectives on the same error-correction experiment.') + '''

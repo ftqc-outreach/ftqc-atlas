@@ -2,15 +2,18 @@
 
 [Open FTQC Atlas](https://ftqc-outreach.github.io/ftqc-atlas/)
 
-FTQC Atlas organises research in fault-tolerant quantum computing by the role of time in **Codes**, the tasks performed by **Protocols**, and the objects studied in **Systems**. Its bibliography covers work from 1996 onwards. The first collection of papers is under review.
+FTQC Atlas organises research in fault-tolerant quantum computing by the role of time in **Codes**, the tasks performed by **Protocols**, and the objects studied in **Systems**. Its bibliography covers work from 1996 onwards. The first edition contains 306 results from 289 papers.
+
+Curated by [Sarah Meng Li](https://sarahmengli.com/) and ChatGPT Astra 6.3.
 
 ## Website
 
 GitHub Pages serves the static files in `docs/` on `main`. Open `docs/index.html` to browse the site locally. The pages have no external runtime dependencies.
 
 - Edit `layout.html` for the shared navigation and `build.py` for the individual pages.
-- Edit `docs/atlas.css` and `docs/search.js` for styles and search.
-- The two WebP sizes share an original AI-generated mountain landscape. The large version is an upscale of the 1672 × 941 image.
+- Edit `docs/atlas.css`, `docs/navigation.js` and `docs/search.js` for styles, menus and search. `docs/lookup.js` is generated and loads on the first search.
+- The cover uses separate AI-generated landscape and portrait compositions. The 3840 × 2160 and 1440 × 2560 AVIFs are scaled exports of the 1672 × 941 and 941 × 1672 originals. WebP provides fallbacks.
+- `content/catalogue.json` holds the featured results, aliases and version references. The search tests use the current edition as a baseline.
 - Edit `content/taxonomy.json` to revise categories. Keep branch IDs stable so bookmarks still work.
 
 ## Build and check
@@ -20,6 +23,7 @@ Run with Python 3.10 or later, using only the standard library. The single-file 
 ```sh
 python3 build.py
 python3 check.py
+node test-search.cjs  # optional ranking tests
 python3 standalone.py FTQC-Atlas.html
 python3 check.py FTQC-Atlas.html
 ```
@@ -43,4 +47,5 @@ Import a complete, reviewed export into `content/results.json` before rebuilding
 python3 import_review.py --approved path/to/review-export
 python3 build.py
 python3 check.py
+node test-search.cjs  # optional ranking tests
 ```

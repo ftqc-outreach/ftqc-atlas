@@ -24,9 +24,9 @@ class Audit(HTMLParser):
             if field in attrs:
                 self.urls.append(attrs[field])
         for option in attrs.get("srcset", "").split(","):
-            if option:
+            if option and not attrs.get("srcset", "").startswith("data:"):
                 self.urls.append(option.strip().split()[0])
-        self.catalogue = key == "catalogue"
+        self.catalogue = key in ('catalogue', 'offline-data')
 
     def handle_data(self, data):
         if self.catalogue:
@@ -36,10 +36,16 @@ class Audit(HTMLParser):
 
 def check(files):
     pages = {file: Audit(file) for file in files}
+    for file, page in pages.items():
+        if file.name == 'index.html' and len(pages)>1:
+            raw = (file.parent/'lookup.js').read_text(encoding='utf-8')
+            page.urls.extend(r[0] for r in json.loads(raw.removeprefix('ftqcLookup(').removesuffix(')')))
     count = 0
     for path, doc in pages.items():
         for url in doc.urls:
             if url.startswith(("data:", "https://arxiv.org/abs/")):
+                continue
+            if url in ('https://github.com/ftqc-outreach/ftqc-atlas', 'https://sarahmengli.com/'):
                 continue
             link = urlsplit(url)
             assert not link.scheme and not link.netloc, url

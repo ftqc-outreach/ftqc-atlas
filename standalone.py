@@ -14,13 +14,16 @@ for path in pages:
 
 # Every topic and citation already has its own unique anchor across the atlas.
 home = home.split('<main id="main">', 1)[0] + '<main id="main">' + ''.join(views) + '</main>' + home.split('</main>', 1)[1]
+lookup = (dist / 'lookup.js').read_text(encoding='utf-8').removeprefix('ftqcLookup(').removesuffix(')')
+home = home.replace('</body>', '<script type="application/json" id="offline-data">'+lookup+'</script></body>')
 home = re.sub(r'"([a-z]+)\.html(?:#([^"]+))?"', lambda m: '"#' + (m[2] or m[1]) + '"', home)
 styles = (dist / 'atlas.css').read_text(encoding='utf-8') + """
 .view {display:none}
 .view:target, .view:has(:target), main:not(:has(.view:target,.view :target)) #index {display:block}
 @supports not selector(:has(*)) { .view {display:block} }
 """
-script = (dist / 'search.js').read_text(encoding='utf-8') + """
+home = home.replace('<script defer src="navigation.js"></script>', '')
+script = (dist / 'navigation.js').read_text(encoding='utf-8') + '\n' + (dist / 'search.js').read_text(encoding='utf-8') + """
 function markPage() {
   const view = document.querySelector('.view:target,.view:has(:target)') || document.querySelector('#index')
   const home = view.id === 'index'
@@ -34,12 +37,13 @@ function markPage() {
 addEventListener('hashchange', markPage)
 markPage()
 """
-home = home.replace('<link rel="stylesheet" href="atlas.css">', '<style>' + styles + '</style>')
-home = home.replace('<script defer src="search.js"></script>', '').replace('</body>', '<script>'+script+'</script></body>')
-home = re.sub(r'<img class="vista".+?>', '<img class="vista" alt="" src="valley-3840.webp">', home, flags=re.S)
+home = home.replace('<link rel="stylesheet" href="atlas.css?v=2">', '<style>' + styles + '</style>')
+home = home.replace('<script defer src="search.js?v=2"></script>', '').replace('</body>', '<script>'+script+'</script></body>')
+home = re.sub(r'<picture>.+?</picture>', '<picture><source media="(max-aspect-ratio: 6/5)" srcset="morning-portrait.webp">'
+              '<img class="vista" alt="" src="valley-1672.webp"></picture>', home, flags=re.S)
 for file in dist.iterdir():
     if file.suffix not in ('.svg', '.webp'):
         continue
     mime = 'svg+xml' if file.suffix == '.svg' else 'webp'
-    home = home.replace(''+file.name, f'data:image/{mime};base64,'+b64encode(file.read_bytes()).decode())
+    home = home.replace(file.name + '?v=2', file.name).replace(file.name, f'data:image/{mime};base64,'+b64encode(file.read_bytes()).decode())
 Path(sys.argv[1]).write_text(home, encoding='utf-8')
