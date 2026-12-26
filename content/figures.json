@@ -1,4 +1,19 @@
 {
+  "static": {
+    "result": "toric-code",
+    "label": "Toric-code checks",
+    "caption": "Qubits sit on edges. Each X star meets a neighbouring Z plaquette on two qubits, so the two checks commute."
+  },
+  "dynamical": {
+    "result": "honeycomb-floquet-memory",
+    "label": "One honeycomb cycle",
+    "caption": "The six vertices of one face pair outwards, then along alternating edges. The three rounds repeat. Edge direction sets the Pauli basis."
+  },
+  "spacetime": {
+    "result": "outcome-constraints",
+    "label": "A check across time",
+    "caption": "Two consecutive ideal measurements of the same four-qubit Z check agree. Their parity tests the record across the intervening time slice."
+  },
   "prepare": {
     "result": "magic-state-distillation",
     "label": "Five-to-one distillation",
@@ -28,5 +43,20 @@
     "result": "sparse-blossom-throughput",
     "label": "Minimum-weight matching",
     "caption": "Four detection events admit several pairings. The highlighted paths give a minimum-weight match on this unit-weight grid."
+  },
+  "schemes": {
+    "result": "extended-rectangle-composition",
+    "label": "An extended rectangle",
+    "caption": "The dashed box groups a logical CNOT with error correction on both blocks before and after the gate. Adjacent rectangles can share a correction step."
+  },
+  "architectures": {
+    "result": "fusion-based-photonic-computation",
+    "label": "Fusion of two rings",
+    "caption": "An ideal Bell measurement consumes one qubit from each six-qubit ring and returns two parities. The reported loss threshold uses encoded rings and boosted fusion."
+  },
+  "programs": {
+    "result": "patch-based-time-trade-offs",
+    "label": "One circuit, two layouts",
+    "caption": "For one circuit on 100 logical qubits, the fast layout uses eleven distillation blocks instead of one. The bars show rounded estimates from Litinski’s Fig. 3."
   }
 }

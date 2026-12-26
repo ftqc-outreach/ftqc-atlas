@@ -347,5 +347,321 @@
     "addressable-logical-cliffords",
     "batched-logical-operations",
     "clifford-depth-with-ancillas"
+  ],
+  "Correcting one arbitrary error": [
+    "five-qubit-code",
+    "seven-qubit-css-code",
+    "gottesman-distance-three-family"
+  ],
+  "Three logical qubits in eight": [
+    "gottesman-distance-three-family",
+    "orthogonal-geometry",
+    "css-and-signed-constructions"
+  ],
+  "CSS constructions": [
+    "css-rate-bound",
+    "seven-qubit-css-code",
+    "css-and-signed-constructions"
+  ],
+  "Entanglement distillation": [
+    "purification-and-channel-coding",
+    "topological-colour-codes"
+  ],
+  "Conditions for recovery": [
+    "distance-for-general-noise",
+    "exact-correctability",
+    "operator-error-correction"
+  ],
+  "Emission and damping": [
+    "conditional-emission-dynamics",
+    "approximate-amplitude-damping-correction"
+  ],
+  "Oscillator encodings": [
+    "gkp-oscillator-codes",
+    "binomial-bosonic-codes"
+  ],
+  "Stabilisers over finite fields": [
+    "additive-code-correspondence",
+    "nonbinary-stabiliser-codes"
+  ],
+  "Beyond additive codes": [
+    "additive-code-correspondence",
+    "nonadditive-erasure-code",
+    "nonadditive-codes"
+  ],
+  "Transversal gates": [
+    "normaliser-and-logical-operations",
+    "topological-colour-codes",
+    "gauge-color-codes"
+  ],
+  "Topology and boundaries": [
+    "toric-code",
+    "planar-codes-with-boundaries",
+    "planar-topological-codes"
+  ],
+  "Surface-code checks": [
+    "subsystem-surface-code",
+    "planar-codes-with-boundaries",
+    "xzzx-surface-code"
+  ],
+  "Gauge degrees of freedom": [
+    "operator-error-correction",
+    "gauge-subsystems",
+    "subsystem-memories",
+    "floquet-bacon-shor-codes"
+  ],
+  "Locality in two dimensions": [
+    "toric-code",
+    "two-dimensional-locality-bound",
+    "local-subsystem-code-tradeoff",
+    "subsystem-surface-code"
+  ],
+  "Distance and sparse checks": [
+    "bicycle-quantum-ldpc-codes",
+    "hypergraph-product-codes",
+    "asymptotically-good-quantum-ldpc-codes",
+    "quantum-tanner-codes"
+  ],
+  "Products of codes": [
+    "hypergraph-product-codes",
+    "homological-product-codes",
+    "asymptotically-good-quantum-ldpc-codes"
+  ],
+  "Honeycomb boundaries": [
+    "honeycomb-floquet-memory",
+    "planar-honeycomb-memory",
+    "planar-boundary-obstruction"
+  ],
+  "Honeycomb schedules": [
+    "honeycomb-floquet-memory",
+    "aperiodic-measurement-schedules",
+    "css-honeycomb-code"
+  ],
+  "Toric codes under measurement": [
+    "css-honeycomb-code",
+    "toric-code",
+    "three-dimensional-floquet-toric-code"
+  ],
+  "Floquet codes on different lattices": [
+    "qudit-floquet-codes",
+    "honeycomb-floquet-memory",
+    "three-dimensional-floquet-toric-code"
+  ],
+  "Colour codes under measurement": [
+    "dynamic-automorphism-codes",
+    "colour-code-floquet-construction",
+    "zx-equivalences"
+  ],
+  "Distance across rounds": [
+    "dynamical-distance",
+    "floquet-code-distance",
+    "single-time-representatives"
+  ],
+  "Computing Floquet distance": [
+    "floquet-code-distance",
+    "floquet-distance-reduction"
+  ],
+  "Masked stabilisers": [
+    "dynamical-distance",
+    "subsystem-spacetime-code"
+  ],
+  "Circuit faults and outcomes": [
+    "outcome-constraints",
+    "circuit-to-code-construction",
+    "circuit-fault-decoding",
+    "spacetime-chain-complexes"
+  ],
+  "Circuits as subsystem codes": [
+    "circuit-to-code-construction",
+    "subsystem-spacetime-code",
+    "floquet-distance-reduction"
+  ],
+  "Preserving fault distance": [
+    "circuit-to-code-construction",
+    "spacetime-concatenation",
+    "fault-tolerant-chain-maps"
+  ],
+  "Chain complexes and maps": [
+    "fault-tolerant-chain-maps",
+    "spacetime-chain-complexes"
+  ],
+  "Measuring cubic codes": [
+    "string-free-cubic-stabilizer-codes",
+    "spacetime-concatenation"
+  ],
+  "Foliated codes and decoding": [
+    "foliated-code-decoding",
+    "foliated-css-codes",
+    "beyond-stabiliser-foliation"
+  ],
+  "Extending foliation": [
+    "foliated-css-codes",
+    "generalised-foliation",
+    "qudit-foliation",
+    "css-honeycomb-code"
+  ],
+  "Accuracy requirements for simulation": [
+    "polynomial-size-reliable-simulation",
+    "concatenated-accuracy-threshold",
+    "resilient-simulation"
+  ],
+  "Concatenated recovery": [
+    "hierarchical-recovery",
+    "resilient-simulation",
+    "extended-rectangle-composition"
+  ],
+  "Counting faults in gadgets": [
+    "extended-rectangle-composition",
+    "golay-threshold-bound"
+  ],
+  "Thresholds with restricted connectivity": [
+    "one-dimensional-fault-tolerance",
+    "local-concatenated-layouts",
+    "locality-and-transport-cost"
+  ],
+  "System–bath coupling": [
+    "local-non-markovian-threshold",
+    "spatially-correlated-noise"
+  ],
+  "Tailoring protection to noise": [
+    "collective-noise-and-concatenation",
+    "dephasing-biased-threshold",
+    "bosonic-ldpc-memory"
+  ],
+  "Ancillas and threshold bounds": [
+    "postselected-fault-tolerance",
+    "golay-threshold-bound"
+  ],
+  "Topological memory and matching": [
+    "topological-memory-threshold",
+    "toric-and-planar-matching",
+    "matching-threshold-bound"
+  ],
+  "Faults and loss in cluster states": [
+    "cluster-state-threshold",
+    "loss-in-topological-clusters",
+    "photonic-cluster-assembly"
+  ],
+  "Constant space overhead with qLDPC codes": [
+    "expander-code-space-overhead",
+    "constant-qubit-overhead",
+    "general-circuit-noise"
+  ],
+  "Runtime with constant space overhead": [
+    "growing-hamming-concatenation",
+    "partial-circuit-reduction",
+    "near-logarithmic-time-overhead",
+    "logarithmic-time-overhead"
+  ],
+  "Logical output distributions": [
+    "algorithmic-fault-tolerance",
+    "logarithmic-time-overhead"
+  ],
+  "Transversal operations": [
+    "algorithmic-fault-tolerance",
+    "three-dimensional-surface-stacks"
+  ],
+  "Planar layouts": [
+    "floquet-hardware-layout",
+    "local-planar-architecture"
+  ],
+  "Photonic resource states": [
+    "photonic-cluster-modules",
+    "photonic-cluster-assembly",
+    "fusion-based-photonic-computation"
+  ],
+  "Linking ion traps": [
+    "distributed-ion-traps",
+    "modular-atomic-registers"
+  ],
+  "Imperfect network links": [
+    "lossy-photonic-networking",
+    "noisy-interconnects",
+    "hierarchical-modular-memory"
+  ],
+  "Supplying magic states": [
+    "variable-distance-magic-factories",
+    "distributed-distillation-factories",
+    "distillation-routing-and-scheduling"
+  ],
+  "Parallel decoding": [
+    "parallel-lattice-surgery-decoding",
+    "modular-decoder-composition",
+    "speculative-decoder-scheduling"
+  ],
+  "Decoder latency and feedback": [
+    "streaming-decoder-latency",
+    "closed-loop-feedback"
+  ],
+  "Logical entanglement on ions": [
+    "trapped-ion-bell-correlations",
+    "nonlocal-logical-ghz-states",
+    "heterogeneous-ion-trap-interface"
+  ],
+  "Computing with qLDPC memories": [
+    "heterogeneous-code-architecture",
+    "extractor-based-qldpc-processing"
+  ],
+  "Interfaces between different codes": [
+    "heterogeneous-code-architecture",
+    "heterogeneous-ion-trap-interface"
+  ],
+  "Reconfigurable atom processors": [
+    "encoded-sampling-circuits",
+    "reconfigurable-atom-arrays",
+    "neutral-atom-loss-budget",
+    "loss-aware-neutral-atom-correction"
+  ],
+  "T-depth and T-count": [
+    "toffoli-depth-trade-off",
+    "matroid-t-depth-optimisation",
+    "zx-phase-teleportation",
+    "rotation-synthesis"
+  ],
+  "Molecular simulation costs": [
+    "chemistry-resource-accounting",
+    "molecular-energy-estimation",
+    "electrolyte-chemistry-resource-budgets"
+  ],
+  "Benchmarks for small circuits": [
+    "small-fault-tolerance-benchmarks",
+    "algorithmic-break-even"
+  ],
+  "Routing logical operations": [
+    "parallel-long-range-routing",
+    "patch-placement-and-routing",
+    "code-dependent-surgery-routing"
+  ],
+  "Trading qubits for time": [
+    "hubbard-simulation-schedules",
+    "patch-based-time-trade-offs",
+    "patch-placement-and-routing"
+  ],
+  "Compiling lattice surgery": [
+    "streaming-lattice-surgery-compilation",
+    "hierarchical-patch-allocation",
+    "retargetable-compilation"
+  ],
+  "Scheduling on surface-code patches": [
+    "graph-state-scheduling",
+    "hierarchical-patch-allocation",
+    "patch-based-time-trade-offs"
+  ],
+  "From checks to readout": [
+    "toric-code",
+    "verified-cat-state-checks",
+    "outcome-constraints"
+  ],
+  "Planar boundaries and surgery": [
+    "planar-codes-with-boundaries",
+    "patch-parity-by-surgery"
+  ],
+  "Measuring honeycomb codes": [
+    "honeycomb-floquet-memory",
+    "floquet-hardware-layout"
+  ],
+  "Surface-code resources": [
+    "patch-based-time-trade-offs",
+    "variable-distance-magic-factories"
   ]
 }
