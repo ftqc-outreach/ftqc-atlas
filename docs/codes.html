@@ -30,390 +30,493 @@
   </header>
   <main id="main"><div class="pagehead"><div class="wrap">
       <a class="wordmark" href="index.html">FTQC <i>Atlas</i></a>
-      <h1>Codes</h1><p>What mathematical structure carries the logical information?</p></div></div><div class="wrap topics"><section id="static" class="topic">
-      <h2><a href="#static">Static codes</a></h2>
+      <h1>Codes</h1><p>What mathematical structure carries the logical information?</p><a class="feature-link" href="connections.html">From Codes to Circuits and Back →</a></div></div><div class="wrap topics"><section id="static" class="topic">
+      <div class="illustrated"><h2><a href="#static">Static codes</a></h2><figure class="example"><a href="#result-toric-code"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 158" role="img" aria-label="Two local checks of the toric code. X acts on four edges incident to one vertex. Z acts on the four edges around a face." fill="#163851" text-anchor="middle" font-family="DM Sans, Helvetica Neue, Arial, sans-serif" font-size="16">
+  <text x="84" y="19" fill="#086b70" font-size="16">X star</text>
+  <text x="276" y="19" fill="#965112" font-size="16">Z plaquette</text>
+  <path d="M180 11V147" fill="none" stroke="#d8dfe7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M24 33v116M12 31h144M84 33v116M12 91h144M144 33v116M12 151h144" fill="none" stroke="#b8cbd3" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M24 91h120M84 31v120" fill="none" stroke="#086b70" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="84" cy="61" r="11.3" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <text x="84" y="66.25" fill="#086b70" font-size="15">X</text>
+  <circle cx="114" cy="91" r="11.3" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <text x="114" y="96.25" fill="#086b70" font-size="15">X</text>
+  <circle cx="84" cy="121" r="11.3" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <text x="84" y="126.25" fill="#086b70" font-size="15">X</text>
+  <circle cx="54" cy="91" r="11.3" fill="#e5f4f1" stroke="#086b70" stroke-width="1.7"/>
+  <text x="54" y="96.25" fill="#086b70" font-size="15">X</text>
+  <path d="M246 31v120M306 31v120M204 61h144M204 121h144" fill="none" stroke="#b8cbd3" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M246 61h60v60h-60Z" fill="none" stroke="#965112" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="276" cy="61" r="11.3" fill="#fff2da" stroke="#965112" stroke-width="1.7"/>
+  <text x="276" y="66.25" fill="#965112" font-size="15">Z</text>
+  <circle cx="306" cy="91" r="11.3" fill="#fff2da" stroke="#965112" stroke-width="1.7"/>
+  <text x="306" y="96.25" fill="#965112" font-size="15">Z</text>
+  <circle cx="276" cy="121" r="11.3" fill="#fff2da" stroke="#965112" stroke-width="1.7"/>
+  <text x="276" y="126.25" fill="#965112" font-size="15">Z</text>
+  <circle cx="246" cy="91" r="11.3" fill="#fff2da" stroke="#965112" stroke-width="1.7"/>
+  <text x="246" y="96.25" fill="#965112" font-size="15">Z</text>
+</svg>
+<span>Toric-code checks <i aria-hidden="true">→</i></span></a><figcaption>Qubits sit on edges. Each X star meets a neighbouring Z plaquette on two qubits, so the two checks commute.</figcaption></figure></div>
       <div><p>A subspace, subsystem or algebra is defined at one time slice. Repeated recovery alone does not make this a dynamical code.</p><article class="finding" id="result-toric-code">
       <details><summary><strong>Toric code</strong> · 1997</summary>
        <span>construction</span>
        <p>Commuting star and plaquette checks on a square torus define a four-dimensional code space, encoding two qubits.</p><p>The count uses periodic boundaries and the two global relations among the checks.</p>
        <a href="https://arxiv.org/abs/quant-ph/9707021v1">Kitaev, Fault-tolerant quantum computation by anyons</a>
-       <small>Equations (1)–(2) and the dimension count following them</small><p>Same paper</p><ul><li><a href="protocols.html#result-anyon-braiding">Anyon braiding</a></li></ul>
+       <small>Equations (1)–(2) and the dimension count following them</small><p>Same paper</p><ul><li><a href="protocols.html#result-anyon-braiding">Anyon braiding</a></li></ul><div class="continue"><div><b>Topology and boundaries</b> <a href="codes.html#result-planar-codes-with-boundaries">Planar codes with boundaries</a></div><div><b>Locality in two dimensions</b> <a href="codes.html#result-two-dimensional-locality-bound">Two-dimensional locality bound</a></div><div><b>Toric codes under measurement</b> <a href="codes.html#result-css-honeycomb-code">CSS honeycomb code</a> · <a href="codes.html#result-three-dimensional-floquet-toric-code">Three-dimensional Floquet toric code</a></div><div><b>From checks to readout</b> <a href="protocols.html#result-verified-cat-state-checks">Verified cat-state checks</a></div><a href="connections.html">From Codes to Circuits and Back →</a></div>
       </details></article><article class="finding" id="result-seven-qubit-css-code">
       <details><summary><strong>Seven-qubit CSS code</strong> · 1996</summary>
        <span>construction</span>
        <p>An encoder and corrector protect one qubit against arbitrary noise on any one of seven physical qubits.</p><p>The single-qubit error may include coupling to the environment. The correction circuit is ideal.</p>
        <a href="https://arxiv.org/abs/quant-ph/9601029v3">Steane, Multiple Particle Interference and Quantum Error Correction</a>
-       <small>Figure 3 and arXiv PDF pp. 18–19</small>
+       <small>Figure 3 and arXiv PDF pp. 18–19</small><div class="continue"><div><b>Correcting one arbitrary error</b> <a href="codes.html#result-five-qubit-code">Five-qubit code</a> · <a href="codes.html#result-gottesman-distance-three-family">Gottesman distance-three family</a></div><div><b>CSS constructions</b> <a href="codes.html#result-css-rate-bound">CSS rate bound</a> · <a href="codes.html#result-css-and-signed-constructions">CSS and signed constructions</a></div></div>
       </details></article><article class="finding" id="result-asymptotically-good-quantum-ldpc-codes">
       <details><summary><strong>Asymptotically good quantum LDPC codes</strong> · 2021</summary>
        <span>theorem</span>
        <p>Lifted products over non-Abelian groups yield quantum LDPC families with both constant positive rate and linear distance.</p><p>Sparse checks alone place no requirement on geometric locality in a planar device.</p>
        <a href="https://arxiv.org/abs/2111.03654v2">Panteleev &amp; Kalachev, Asymptotically Good Quantum and Locally Testable Classical LDPC Codes</a>
-       <small>Theorem 2</small>
+       <small>Theorem 2</small><div class="continue"><div><b>Distance and sparse checks</b> <a href="codes.html#result-hypergraph-product-codes">Hypergraph product codes</a> · <a href="codes.html#result-quantum-tanner-codes">Quantum Tanner codes</a></div><div><b>Products of codes</b> <a href="codes.html#result-homological-product-codes">Homological product codes</a></div></div>
       </details></article><details class="more"><summary>33 more results</summary><article class="finding" id="result-quantum-tanner-codes">
       <details><summary><strong>Quantum Tanner codes</strong> · 2022</summary>
        <span>construction</span>
        <p>Two Tanner codes defined on a shared Cayley complex give a quantum LDPC construction with linear distance and positive asymptotic rate.</p><p>The distance argument uses the specific graph expansion and local code properties.</p>
        <a href="https://arxiv.org/abs/2202.13641v3">Leverrier &amp; Zémor, Quantum Tanner codes</a>
-       <small>Theorem 2</small>
+       <small>Theorem 2</small><div class="continue"><div><b>Distance and sparse checks</b> <a href="codes.html#result-asymptotically-good-quantum-ldpc-codes">Asymptotically good quantum LDPC codes</a></div></div>
       </details></article><article class="finding" id="result-xzzx-surface-code">
       <details><summary><strong>XZZX surface code</strong> · 2020</summary>
        <span>simulation</span>
        <p>Estimated XZZX surface-code thresholds closely follow the zero-rate hashing bound across the tested single-qubit Pauli channels.</p><p>The code-capacity comparison assumes ideal syndromes and uses finite distances from 13 to 25 in Figure 2.</p>
        <a href="https://arxiv.org/abs/2009.07851v3">Bonilla Ataides et al., The XZZX Surface Code</a>
-       <small>Figures 2–3</small>
+       <small>Figures 2–3</small><div class="continue"><div><b>Surface-code checks</b> <a href="codes.html#result-planar-codes-with-boundaries">Planar codes with boundaries</a></div></div>
       </details></article><article class="finding" id="result-binomial-bosonic-codes">
       <details><summary><strong>Binomial bosonic codes</strong> · 2016</summary>
        <span>construction</span>
        <p>Finite Fock-state superpositions correct polynomial errors up to a chosen degree in the creation and annihilation operators.</p><p>For continuous dissipative noise, the recovery guarantee is approximate to a chosen order in the time step.</p>
        <a href="https://arxiv.org/abs/1602.00008v3">Michael et al., New class of quantum error-correcting codes for a bosonic mode</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Oscillator encodings</b> <a href="codes.html#result-gkp-oscillator-codes">GKP oscillator codes</a></div></div>
       </details></article><article class="finding" id="result-gauge-color-codes">
       <details><summary><strong>Gauge color codes</strong> · 2013</summary>
        <span>construction</span>
        <p>Three-dimensional gauge color codes support a universal gate set by switching between gauges with complementary transversal gates, using weight-four or weight-six measurements for error detection.</p><p>The transversal Hadamard and controlled-NOT gates use a different gauge from the transversal R₃ gate.</p>
        <a href="https://arxiv.org/abs/1311.0879v6">Bombin, Gauge Color Codes: Optimal Transversal Gates and Gauge Fixing in Topological Stabilizer Codes</a>
-       <small>Abstract and PDF p. 5, Gauge fixing</small>
+       <small>Abstract and PDF p. 5, Gauge fixing</small><div class="continue"><div><b>Transversal gates</b> <a href="codes.html#result-topological-colour-codes">Topological colour codes</a></div></div>
       </details></article><article class="finding" id="result-homological-product-codes">
       <details><summary><strong>Homological product codes</strong> · 2013</summary>
        <span>construction</span>
        <p>Random homological products achieve constant rate and linear distance with stabiliser weights of order at most √n.</p><p>The check weight bound grows with block length, so this construction alone does not establish bounded-weight quantum LDPC codes.</p>
        <a href="https://arxiv.org/abs/1311.0885v1">Bravyi &amp; Hastings, Homological Product Codes</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Products of codes</b> <a href="codes.html#result-hypergraph-product-codes">Hypergraph product codes</a> · <a href="codes.html#result-asymptotically-good-quantum-ldpc-codes">Asymptotically good quantum LDPC codes</a></div></div>
       </details></article><article class="finding" id="result-subsystem-surface-code">
       <details><summary><strong>Subsystem surface code</strong> · 2012</summary>
        <span>construction</span>
        <p>A subsystem surface code extracts its syndrome from weight-three XXX and ZZZ parity measurements.</p><p>The three-body operators act on gauge degrees of freedom, with stabilizer syndromes inferred from combinations of their outcomes.</p>
        <a href="https://arxiv.org/abs/1207.1443v2">Bravyi et al., Subsystem surface codes with three-qubit check operators</a>
-       <small>Abstract and Section I</small>
+       <small>Abstract and Section I</small><div class="continue"><div><b>Surface-code checks</b> <a href="codes.html#result-planar-codes-with-boundaries">Planar codes with boundaries</a></div><div><b>Locality in two dimensions</b> <a href="codes.html#result-local-subsystem-code-tradeoff">Local subsystem code tradeoff</a></div></div>
       </details></article><article class="finding" id="result-string-free-cubic-stabilizer-codes">
       <details><summary><strong>String-free cubic stabilizer codes</strong> · 2011</summary>
        <span>construction</span>
        <p>Four three-dimensional local stabilizer codes exclude nontrivial string logical operators.</p><p>The result concerns string geometry and gives no finite-temperature memory lifetime by itself.</p>
        <a href="https://arxiv.org/abs/1101.1962v2">Haah, Local stabilizer codes in three dimensions without string logical operators</a>
-       <small>Theorem 2</small>
+       <small>Theorem 2</small><div class="continue"><div><b>Measuring cubic codes</b> <a href="codes.html#result-spacetime-concatenation">Spacetime concatenation</a></div></div>
       </details></article><article class="finding" id="result-local-subsystem-code-tradeoff">
       <details><summary><strong>Local subsystem code tradeoff</strong> · 2010</summary>
        <span>theorem</span>
        <p>Two-dimensional subsystem codes with local gauge generators satisfy kd = O(n), and a family on L × L lattices attains k and d both proportional to L.</p><p>The existence proof uses a classical coding bound and requires locality of the gauge generators.</p>
        <a href="https://arxiv.org/abs/1008.1029v1">Bravyi, Subsystem codes with spatially local generators</a>
-       <small>Theorem 1 and Eq. (3)</small>
+       <small>Theorem 1 and Eq. (3)</small><div class="continue"><div><b>Locality in two dimensions</b> <a href="codes.html#result-two-dimensional-locality-bound">Two-dimensional locality bound</a> · <a href="codes.html#result-subsystem-surface-code">Subsystem surface code</a></div></div>
       </details></article><article class="finding" id="result-hypergraph-product-codes">
       <details><summary><strong>Hypergraph product codes</strong> · 2009</summary>
        <span>construction</span>
        <p>A quantum LDPC family attains constant positive rate and distance proportional to the square root of the block length.</p><p>The asymptotic guarantee concerns code distance with sparse checks.</p>
        <a href="https://arxiv.org/abs/0903.0566v2">Tillich &amp; Zémor, Quantum LDPC codes with positive rate and minimum distance proportional to n^{1/2}</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Distance and sparse checks</b> <a href="codes.html#result-bicycle-quantum-ldpc-codes">Bicycle quantum LDPC codes</a> · <a href="codes.html#result-asymptotically-good-quantum-ldpc-codes">Asymptotically good quantum LDPC codes</a></div><div><b>Products of codes</b> <a href="codes.html#result-homological-product-codes">Homological product codes</a></div></div>
       </details></article><article class="finding" id="result-two-dimensional-locality-bound">
       <details><summary><strong>Two-dimensional locality bound</strong> · 2009</summary>
        <span>theorem</span>
        <p>For two-dimensional codes with geometrically local commuting constraints, the number k of encoded qubits and distance d satisfy kd² = O(n).</p><p>The constant depends on interaction locality and the dimension of each particle.</p>
        <a href="https://arxiv.org/abs/0909.5200v1">Bravyi et al., Tradeoffs for reliable quantum information storage in 2D systems</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Locality in two dimensions</b> <a href="codes.html#result-toric-code">Toric code</a> · <a href="codes.html#result-local-subsystem-code-tradeoff">Local subsystem code tradeoff</a></div></div>
       </details></article><article class="finding" id="result-topological-colour-codes">
       <details><summary><strong>Topological colour codes</strong> · 2006</summary>
        <span>construction</span>
        <p>A family of topological codes supports the full Clifford group without addressing individual qubits and enables entanglement distillation.</p><p>Universal computation in this setting requires additional non-Clifford resources.</p>
        <a href="https://arxiv.org/abs/quant-ph/0605138v3">Bombin &amp; Martin-Delgado, Topological Quantum Distillation</a>
-       <small>Abstract</small><div class="continue"><div><b>Colour codes</b> <a href="protocols.html#result-colour-code-memory-circuits">Colour-code memory circuits</a> · <a href="protocols.html#result-single-shot-recovery">Single-shot recovery</a></div></div>
+       <small>Abstract</small><div class="continue"><div><b>Colour codes</b> <a href="protocols.html#result-colour-code-memory-circuits">Colour-code memory circuits</a> · <a href="protocols.html#result-single-shot-recovery">Single-shot recovery</a></div><div><b>Entanglement distillation</b> <a href="codes.html#result-purification-and-channel-coding">Purification and channel coding</a></div><div><b>Transversal gates</b> <a href="codes.html#result-normaliser-and-logical-operations">Normaliser and logical operations</a> · <a href="codes.html#result-gauge-color-codes">Gauge color codes</a></div></div>
       </details></article><article class="finding" id="result-nonbinary-stabiliser-codes">
       <details><summary><strong>Nonbinary stabiliser codes</strong> · 2005</summary>
        <span>theorem</span>
        <p>The authors characterise stabiliser codes over GF(q) using classical codes over GF(q²) and derive distance bounds and code families.</p><p>The finite-field formulation requires q to be a prime power.</p>
        <a href="https://arxiv.org/abs/quant-ph/0508070v2">Ketkar et al., Nonbinary stabilizer codes over finite fields</a>
-       <small>Abstract</small><div class="continue"><div><b>Stabiliser codes and gates</b> <a href="protocols.html#result-prime-dimensional-logical-gates">Prime-dimensional logical gates</a></div></div>
+       <small>Abstract</small><div class="continue"><div><b>Stabiliser codes and gates</b> <a href="protocols.html#result-prime-dimensional-logical-gates">Prime-dimensional logical gates</a></div><div><b>Stabilisers over finite fields</b> <a href="codes.html#result-additive-code-correspondence">Additive code correspondence</a></div></div>
       </details></article><article class="finding" id="result-subsystem-memories">
       <details><summary><strong>Subsystem memories</strong> · 2005</summary>
        <span>construction</span>
        <p>Square- and cubic-lattice Hamiltonians yield subsystem encodings whose recovery can ignore the state of the gauge degrees of freedom.</p><p>The evidence for self-correction in three dimensions is a mean-field argument.</p>
        <a href="https://arxiv.org/abs/quant-ph/0506023v4">Bacon, Operator Quantum Error Correcting Subsystems for Self-Correcting Quantum Memories</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Gauge degrees of freedom</b> <a href="codes.html#result-gauge-subsystems">Gauge subsystems</a> · <a href="codes.html#result-floquet-bacon-shor-codes">Floquet Bacon–Shor codes</a></div></div>
       </details></article><article class="finding" id="result-gauge-subsystems">
       <details><summary><strong>Gauge subsystems</strong> · 2005</summary>
        <span>construction</span>
        <p>Recasting the nine-qubit Shor code with gauge qubits removes four of its eight stabiliser generators while preserving the protected information.</p><p>Gauge operators may change the state of the auxiliary subsystem.</p>
        <a href="https://arxiv.org/abs/quant-ph/0508131v4">Poulin, Stabilizer Formalism for Operator Quantum Error Correction</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Gauge degrees of freedom</b> <a href="codes.html#result-operator-error-correction">Operator error correction</a> · <a href="codes.html#result-subsystem-memories">Subsystem memories</a></div></div>
       </details></article><article class="finding" id="result-operator-error-correction">
       <details><summary><strong>Operator error correction</strong> · 2004</summary>
        <span>theorem</span>
        <p>A subsystem formulation combines active error correction, decoherence-free subspaces and noiseless subsystems in one framework.</p><p>The protected subsystem carries the information. Other degrees of freedom can change during recovery.</p>
        <a href="https://arxiv.org/abs/quant-ph/0412076v2">Kribs et al., A Unified and Generalized Approach to Quantum Error Correction</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Conditions for recovery</b> <a href="codes.html#result-exact-correctability">Exact correctability</a></div><div><b>Gauge degrees of freedom</b> <a href="codes.html#result-gauge-subsystems">Gauge subsystems</a></div></div>
       </details></article><article class="finding" id="result-bicycle-quantum-ldpc-codes">
       <details><summary><strong>Bicycle quantum LDPC codes</strong> · 2003</summary>
        <span>construction</span>
        <p>Pairing a sparse binary circulant matrix with its transpose produces a self-orthogonal parity-check matrix whose rows can be selectively removed to vary the code rate.</p><p>At fixed row weight the deleted rows introduce low-weight codewords that limit distance growth.</p>
        <a href="https://arxiv.org/abs/quant-ph/0304161v3">MacKay et al., Sparse Graph Codes for Quantum Error-Correction</a>
-       <small>Construction B, Eq. (53) and Figure 9</small>
+       <small>Construction B, Eq. (53) and Figure 9</small><div class="continue"><div><b>Distance and sparse checks</b> <a href="codes.html#result-hypergraph-product-codes">Hypergraph product codes</a></div></div>
       </details></article><article class="finding" id="result-gkp-oscillator-codes">
       <details><summary><strong>GKP oscillator codes</strong> · 2000</summary>
        <span>construction</span>
        <p>A phase-space lattice protects finite-dimensional quantum information in an oscillator against sufficiently small displacements of position and momentum.</p><p>The optical scheme requires additional resources to prepare the encoded states.</p>
        <a href="https://arxiv.org/abs/quant-ph/0008040v3">Gottesman et al., Encoding a qubit in an oscillator</a>
-       <small>Abstract</small><div class="continue"><div><b>Decoding continuous shifts</b> <a href="protocols.html#result-analog-gkp-decoding">Analog GKP decoding</a></div></div>
+       <small>Abstract</small><div class="continue"><div><b>Decoding continuous shifts</b> <a href="protocols.html#result-analog-gkp-decoding">Analog GKP decoding</a></div><div><b>Oscillator encodings</b> <a href="codes.html#result-binomial-bosonic-codes">Binomial bosonic codes</a></div></div>
       </details></article><article class="finding" id="result-distance-for-general-noise">
       <details><summary><strong>Distance for general noise</strong> · 1999</summary>
        <span>theorem</span>
        <p>Distance 2e + 1 in the algebra generated by system–environment interactions suffices to correct errors through order e, bounding error amplitude by (λt)^(e+1)/(e+1)!.</p><p>The bound uses interaction strength λ and elapsed time t, with error order defined by products of interaction operators.</p>
        <a href="https://arxiv.org/abs/quant-ph/9908066v1">Knill et al., Theory of Quantum Error Correction for General Noise</a>
-       <small>Theorems 1–2</small>
+       <small>Theorems 1–2</small><div class="continue"><div><b>Conditions for recovery</b> <a href="codes.html#result-exact-correctability">Exact correctability</a></div></div>
       </details></article><article class="finding" id="result-planar-topological-codes">
       <details><summary><strong>Planar topological codes</strong> · 1998</summary>
        <span>construction</span>
        <p>Cellulations of the projective plane give one-qubit codes, including a realisation of Shor’s nine-qubit code.</p><p>The single logical qubit follows from first homology with binary coefficients on this surface.</p>
        <a href="https://arxiv.org/abs/quant-ph/9810055v1">Freedman &amp; Meyer, Projective plane and planar quantum codes</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Topology and boundaries</b> <a href="codes.html#result-planar-codes-with-boundaries">Planar codes with boundaries</a></div></div>
       </details></article><article class="finding" id="result-planar-codes-with-boundaries">
       <details><summary><strong>Planar codes with boundaries</strong> · 1998</summary>
        <span>construction</span>
        <p>A planar lattice with alternating X and Z boundaries supports logical operators described by relative homology.</p><p>The rectangular example places qubits on edges and uses two boundary segments of each type.</p>
        <a href="https://arxiv.org/abs/quant-ph/9811052v1">Bravyi &amp; Kitaev, Quantum codes on a lattice with boundary</a>
-       <small>Abstract and Figures 1–2</small>
+       <small>Abstract and Figures 1–2</small><div class="continue"><div><b>Topology and boundaries</b> <a href="codes.html#result-toric-code">Toric code</a> · <a href="codes.html#result-planar-topological-codes">Planar topological codes</a></div><div><b>Surface-code checks</b> <a href="codes.html#result-subsystem-surface-code">Subsystem surface code</a> · <a href="codes.html#result-xzzx-surface-code">XZZX surface code</a></div><div><b>Planar boundaries and surgery</b> <a href="protocols.html#result-patch-parity-by-surgery">Patch parity by surgery</a></div></div>
       </details></article><article class="finding" id="result-nonadditive-erasure-code">
       <details><summary><strong>Nonadditive erasure code</strong> · 1997</summary>
        <span>construction</span>
        <p>A five-qubit nonadditive code protects a six-dimensional subspace against any single erasure, exceeding the dimension four attainable by additive codes of the same length and distance.</p><p>The decoder knows which qubit was erased.</p>
        <a href="https://arxiv.org/abs/quant-ph/9703002v2">Rains et al., A nonadditive quantum code</a>
-       <small>PDF pp. 1–2, projector construction and dimension comparison</small>
+       <small>PDF pp. 1–2, projector construction and dimension comparison</small><div class="continue"><div><b>Beyond additive codes</b> <a href="codes.html#result-additive-code-correspondence">Additive code correspondence</a> · <a href="codes.html#result-nonadditive-codes">Nonadditive codes</a></div></div>
       </details></article><article class="finding" id="result-approximate-amplitude-damping-correction">
       <details><summary><strong>Approximate amplitude damping correction</strong> · 1997</summary>
        <span>construction</span>
        <p>A four-qubit encoding and recovery for one logical qubit achieve fidelity at least 1 − 3γ² for amplitude damping of strength γ in the small-noise expansion.</p><p>The recovery targets a known damping channel and corrects its leading error contribution.</p>
        <a href="https://arxiv.org/abs/quant-ph/9704002v1">Leung et al., Approximate quantum error correction can lead to better codes</a>
-       <small>Figures 1–2 and PDF p. 6 following Eq. (46)</small>
+       <small>Figures 1–2 and PDF p. 6 following Eq. (46)</small><div class="continue"><div><b>Emission and damping</b> <a href="codes.html#result-conditional-emission-dynamics">Conditional emission dynamics</a></div></div>
       </details></article><article class="finding" id="result-nonadditive-codes">
       <details><summary><strong>Nonadditive codes</strong> · 1997</summary>
        <span>theorem</span>
        <p>For distance two, optimal nonadditive quantum codes exist for every even block length greater than four.</p><p>This result concerns exact distance-two codes and does not extend the construction to higher distance.</p>
        <a href="https://arxiv.org/abs/quant-ph/9704043v1">Rains, Quantum codes of minimum distance two</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Beyond additive codes</b> <a href="codes.html#result-nonadditive-erasure-code">Nonadditive erasure code</a></div></div>
       </details></article><article class="finding" id="result-normaliser-and-logical-operations">
       <details><summary><strong>Normaliser and logical operations</strong> · 1997</summary>
        <span>theorem</span>
        <p>A transversal Clifford unitary that normalises the stabiliser implements a fault-tolerant logical operation.</p><p>This is a sufficient condition for the stabiliser setting and need not yield universality.</p>
        <a href="https://arxiv.org/abs/quant-ph/9705052v1">Gottesman, Stabilizer Codes and Quantum Error Correction</a>
-       <small>Chapter 5, discussion following equation (5.5)</small>
+       <small>Chapter 5, discussion following equation (5.5)</small><div class="continue"><div><b>Transversal gates</b> <a href="codes.html#result-topological-colour-codes">Topological colour codes</a></div></div>
       </details></article><article class="finding" id="result-gottesman-distance-three-family">
       <details><summary><strong>Gottesman distance-three family</strong> · 1996</summary>
        <span>construction</span>
        <p>Gottesman constructs an infinite family with j ≥ 3, n = 2ʲ and k = n − j − 2 that corrects one arbitrary error.</p><p>This is a fixed-error family. The construction alone gives no scalable noisy recovery circuit.</p>
        <a href="https://arxiv.org/abs/quant-ph/9604038v2">Gottesman, A Class of Quantum Error-Correcting Codes Saturating the Quantum Hamming Bound</a>
-       <small>Abstract and p. 10</small>
+       <small>Abstract and p. 10</small><div class="continue"><div><b>Correcting one arbitrary error</b> <a href="codes.html#result-seven-qubit-css-code">Seven-qubit CSS code</a></div><div><b>Three logical qubits in eight</b> <a href="codes.html#result-orthogonal-geometry">Orthogonal geometry</a></div></div>
       </details></article><article class="finding" id="result-exact-correctability">
       <details><summary><strong>Exact correctability</strong> · 1996</summary>
        <span>theorem</span>
        <p>A code projector P admits perfect recovery for errors Eᵢ precisely when every compression P Eᵢ† Eⱼ P is proportional to P.</p><p>The test applies to a specified error set on a subspace and does not specify a noisy recovery circuit.</p>
        <a href="https://arxiv.org/abs/quant-ph/9604034v1">Knill &amp; Laflamme, A Theory of Quantum Error-Correcting Codes</a>
-       <small>Theorem 3.2, equations (19)–(20)</small>
+       <small>Theorem 3.2, equations (19)–(20)</small><div class="continue"><div><b>Conditions for recovery</b> <a href="codes.html#result-distance-for-general-noise">Distance for general noise</a> · <a href="codes.html#result-operator-error-correction">Operator error correction</a></div></div>
       </details></article><article class="finding" id="result-css-rate-bound">
       <details><summary><strong>CSS rate bound</strong> · 1996</summary>
        <span>theorem</span>
        <p>An asymptotic construction achieves rate 1 − 2H₂(2t/n) while correcting arbitrary errors on up to t of n qubits.</p><p>This is an existence result in the positive-rate regime with ideal recovery.</p>
        <a href="https://arxiv.org/abs/quant-ph/9512032v2">Calderbank &amp; Shor, Good Quantum Error-Correcting Codes Exist</a>
-       <small>Abstract and journal reference (1996 publication, v1 in 1995)</small>
+       <small>Abstract and journal reference (1996 publication, v1 in 1995)</small><div class="continue"><div><b>CSS constructions</b> <a href="codes.html#result-seven-qubit-css-code">Seven-qubit CSS code</a></div></div>
       </details></article><article class="finding" id="result-purification-and-channel-coding">
       <details><summary><strong>Purification and channel coding</strong> · 1996</summary>
        <span>theorem</span>
        <p>One-way distillable entanglement equals the associated quantum channel capacity when the channel–state mappings are mutual inverses, as for Bell-diagonal states and the associated generalised depolarising channels.</p><p>For an arbitrary channel or mixed state the corresponding constructions give inequalities. They do not generally imply equality.</p>
        <a href="https://arxiv.org/abs/quant-ph/9604024v2">Bennett et al., Mixed State Entanglement and Quantum Error Correction</a>
-       <small>Section 5, equations (52)–(54), p. 45</small>
+       <small>Section 5, equations (52)–(54), p. 45</small><div class="continue"><div><b>Entanglement distillation</b> <a href="codes.html#result-topological-colour-codes">Topological colour codes</a></div></div>
       </details></article><article class="finding" id="result-five-qubit-code">
       <details><summary><strong>Five-qubit code</strong> · 1996</summary>
        <span>construction</span>
        <p>Five physical qubits suffice to correct arbitrary single-qubit errors and are the minimum for that task.</p><p>The code carries one logical qubit and assumes ideal encoding and recovery.</p>
        <a href="https://arxiv.org/abs/quant-ph/9602019v1">Laflamme et al., Perfect Quantum Error Correction Code</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Correcting one arbitrary error</b> <a href="codes.html#result-seven-qubit-css-code">Seven-qubit CSS code</a></div></div>
       </details></article><article class="finding" id="result-orthogonal-geometry">
       <details><summary><strong>Orthogonal geometry</strong> · 1996</summary>
        <span>construction</span>
        <p>A group-theoretic construction gives codes including a three-qubit encoding into eight qubits that corrects one error.</p><p>These are finite block-code parameters with no hardware assumptions.</p>
        <a href="https://arxiv.org/abs/quant-ph/9605005v3">Calderbank et al., Quantum Error Correction and Orthogonal Geometry</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Three logical qubits in eight</b> <a href="codes.html#result-gottesman-distance-three-family">Gottesman distance-three family</a> · <a href="codes.html#result-css-and-signed-constructions">CSS and signed constructions</a></div></div>
       </details></article><article class="finding" id="result-conditional-emission-dynamics">
       <details><summary><strong>Conditional emission dynamics</strong> · 1996</summary>
        <span>construction</span>
        <p>A code invariant under conditional evolution between spontaneous emissions also corrects one general error.</p><p>The invariance concerns the specified conditional evolution. Distinct errors may share a syndrome.</p>
        <a href="https://arxiv.org/abs/quant-ph/9603022v2">Plenio et al., Quantum error correction in the presence of spontaneous emission</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Emission and damping</b> <a href="codes.html#result-approximate-amplitude-damping-correction">Approximate amplitude damping correction</a></div></div>
       </details></article><article class="finding" id="result-additive-code-correspondence">
       <details><summary><strong>Additive code correspondence</strong> · 1996</summary>
        <span>theorem</span>
        <p>The authors relate binary stabiliser codes to additive GF(4) codes that are self-orthogonal for a trace form and tabulate bounds through length 30.</p><p>The additive construction covers a subclass of quantum codes.</p>
        <a href="https://arxiv.org/abs/quant-ph/9608006v5">Calderbank et al., Quantum Error Correction via Codes over GF(4)</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Stabilisers over finite fields</b> <a href="codes.html#result-nonbinary-stabiliser-codes">Nonbinary stabiliser codes</a></div><div><b>Beyond additive codes</b> <a href="codes.html#result-nonadditive-erasure-code">Nonadditive erasure code</a></div></div>
       </details></article><article class="finding" id="result-css-and-signed-constructions">
       <details><summary><strong>CSS and signed constructions</strong> · 1996</summary>
        <span>construction</span>
        <p>Dual containment supplies quantum codes from classical pairs. A signed variant gives one-error-correcting encodings of three, four and five qubits into eight, ten and eleven qubits.</p><p>The finite examples rely on the specific classical codes and phase choices.</p>
        <a href="https://arxiv.org/abs/quant-ph/9605021v1">Steane, Simple Quantum Error Correcting Codes</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Three logical qubits in eight</b> <a href="codes.html#result-orthogonal-geometry">Orthogonal geometry</a></div><div><b>CSS constructions</b> <a href="codes.html#result-seven-qubit-css-code">Seven-qubit CSS code</a></div></div>
       </details></article></details><details class="related"><summary>Related results</summary><ul><li><a href="protocols.html#result-addressable-logical-cliffords">Addressable logical Cliffords</a></li><li><a href="protocols.html#result-logical-qutrit-magic-states">Logical qutrit magic states</a></li><li><a href="protocols.html#result-qutrit-clifford-sequences">Qutrit Clifford sequences</a></li><li><a href="protocols.html#result-bivariate-bicycle-operations">Bivariate bicycle operations</a></li><li><a href="protocols.html#result-quantum-ldpc-interfaces">Quantum LDPC interfaces</a></li><li><a href="codes.html#result-qudit-foliation">Qudit foliation</a></li><li><a href="protocols.html#result-distance-preserving-destructive-readout">Distance-preserving destructive readout</a></li><li><a href="protocols.html#result-selective-bicycle-code-measurement">Selective bicycle-code measurement</a></li><li><a href="protocols.html#result-adaptive-optical-readout">Adaptive optical readout</a></li><li><a href="protocols.html#result-parallel-magic-state-transfer">Parallel magic-state transfer</a></li><li><a href="systems.html#result-logarithmic-time-overhead">Logarithmic time overhead</a></li><li><a href="protocols.html#result-distillation-input-bounds">Distillation input bounds</a></li><li><a href="protocols.html#result-cubic-t-state-suppression">Cubic T-state suppression</a></li><li><a href="codes.html#result-floquet-distance-reduction">Floquet distance reduction</a></li><li><a href="systems.html#result-extractor-based-qldpc-processing">Extractor-based qLDPC processing</a></li><li><a href="systems.html#result-general-circuit-noise">General circuit noise</a></li><li><a href="systems.html#result-code-dependent-surgery-routing">Code-dependent surgery routing</a></li><li><a href="protocols.html#result-dynamic-surface-code-circuits">Dynamic surface-code circuits</a></li><li><a href="codes.html#result-floquet-bacon-shor-codes">Floquet Bacon–Shor codes</a></li><li><a href="protocols.html#result-one-way-transversal-switching">One-way transversal switching</a></li><li><a href="systems.html#result-nonlocal-logical-ghz-states">Nonlocal logical GHZ states</a></li><li><a href="codes.html#result-dynamical-distance">Dynamical distance</a></li><li><a href="protocols.html#result-logical-magic-distillation">Logical magic distillation</a></li><li><a href="protocols.html#result-experimental-code-switching">Experimental code switching</a></li><li><a href="protocols.html#result-homological-measurement">Homological measurement</a></li><li><a href="systems.html#result-bosonic-ldpc-memory">Bosonic LDPC memory</a></li><li><a href="protocols.html#result-gauging-logical-symmetries">Gauging logical symmetries</a></li><li><a href="protocols.html#result-single-shot-encoded-ghz-states">Single-shot encoded GHZ states</a></li><li><a href="systems.html#result-partial-circuit-reduction">Partial circuit reduction</a></li><li><a href="protocols.html#result-oscillator-qudit-memories">Oscillator qudit memories</a></li><li><a href="systems.html#result-near-logarithmic-time-overhead">Near-logarithmic time overhead</a></li><li><a href="systems.html#result-reconfigurable-atom-arrays">Reconfigurable atom arrays</a></li><li><a href="codes.html#result-colour-code-floquet-construction">Colour-code Floquet construction</a></li><li><a href="protocols.html#result-graphical-code-conversion">Graphical code conversion</a></li><li><a href="protocols.html#result-bivariate-bicycle-memory">Bivariate bicycle memory</a></li><li><a href="protocols.html#result-single-shot-tanner-code-recovery">Single-shot Tanner-code recovery</a></li><li><a href="codes.html#result-circuit-fault-decoding">Circuit fault decoding</a></li><li><a href="codes.html#result-zx-equivalences">ZX equivalences</a></li><li><a href="codes.html#result-css-honeycomb-code">CSS honeycomb code</a></li><li><a href="protocols.html#result-homomorphic-measurement">Homomorphic measurement</a></li><li><a href="systems.html#result-growing-hamming-concatenation">Growing Hamming concatenation</a></li><li><a href="protocols.html#result-autonomous-correction-criteria">Autonomous correction criteria</a></li><li><a href="protocols.html#result-shor-code-logical-readout">Shor-code logical readout</a></li><li><a href="codes.html#result-honeycomb-floquet-memory">Honeycomb Floquet memory</a></li><li><a href="protocols.html#result-partial-optical-bell-outcomes">Partial optical Bell outcomes</a></li><li><a href="protocols.html#result-two-dimensional-tensor-decoding">Two-dimensional tensor decoding</a></li><li><a href="protocols.html#result-repeated-surface-code-cycles">Repeated surface-code cycles</a></li><li><a href="protocols.html#result-union-find-beyond-surfaces">Union–find beyond surfaces</a></li><li><a href="protocols.html#result-autonomous-photon-loss-correction">Autonomous photon-loss correction</a></li><li><a href="protocols.html#result-selective-readout-during-correction">Selective readout during correction</a></li><li><a href="protocols.html#result-approximate-covariance-bounds">Approximate covariance bounds</a></li><li><a href="protocols.html#result-belief-propagation-with-osd">Belief propagation with OSD</a></li><li><a href="protocols.html#result-soundness-for-single-shot-recovery">Soundness for single-shot recovery</a></li><li><a href="systems.html#result-expander-code-space-overhead">Expander-code space overhead</a></li><li><a href="protocols.html#result-static-optical-bell-limit">Static optical Bell limit</a></li><li><a href="systems.html#result-three-dimensional-surface-stacks">Three-dimensional surface stacks</a></li><li><a href="protocols.html#result-analog-gkp-decoding">Analog GKP decoding</a></li><li><a href="protocols.html#result-random-errors-on-expanders">Random errors on expanders</a></li><li><a href="protocols.html#result-superconducting-codeword-preparation">Superconducting codeword preparation</a></li><li><a href="protocols.html#result-addressable-hamming-gates">Addressable Hamming gates</a></li><li><a href="protocols.html#result-known-erasures">Known erasures</a></li><li><a href="protocols.html#result-stabiliser-rewiring">Stabiliser rewiring</a></li><li><a href="protocols.html#result-distance-preserving-rewiring">Distance-preserving rewiring</a></li><li><a href="protocols.html#result-bosonic-break-even-memory">Bosonic break-even memory</a></li><li><a href="codes.html#result-foliated-css-codes">Foliated CSS codes</a></li><li><a href="protocols.html#result-planar-clifford-deformation">Planar Clifford deformation</a></li><li><a href="protocols.html#result-pieceable-fault-tolerance">Pieceable fault tolerance</a></li><li><a href="protocols.html#result-clifford-code-conversion">Clifford code conversion</a></li><li><a href="systems.html#result-hierarchical-modular-memory">Hierarchical modular memory</a></li><li><a href="protocols.html#result-quantum-expander-codes">Quantum expander codes</a></li><li><a href="protocols.html#result-approximate-tensor-contraction">Approximate tensor contraction</a></li><li><a href="protocols.html#result-exact-surface-code-inference">Exact surface-code inference</a></li><li><a href="protocols.html#result-reed-muller-code-switching">Reed–Muller code switching</a></li><li><a href="protocols.html#result-unknown-state-encoding">Unknown-state encoding</a></li><li><a href="protocols.html#result-single-shot-recovery">Single-shot recovery</a></li><li><a href="codes.html#result-circuit-to-code-construction">Circuit-to-code construction</a></li><li><a href="systems.html#result-constant-qubit-overhead">Constant qubit overhead</a></li><li><a href="protocols.html#result-transversality-with-correction">Transversality with correction</a></li><li><a href="protocols.html#result-geometric-gate-restrictions">Geometric gate restrictions</a></li><li><a href="protocols.html#result-optical-lattice-graph-states">Optical lattice graph states</a></li><li><a href="protocols.html#result-triorthogonal-distillation">Triorthogonal distillation</a></li><li><a href="protocols.html#result-four-qubit-distillation">Four-qubit distillation</a></li><li><a href="protocols.html#result-multilevel-magic-distillation">Multilevel magic distillation</a></li><li><a href="protocols.html#result-finite-size-cubic-code-lifetime">Finite-size cubic code lifetime</a></li><li><a href="protocols.html#result-five-to-seven-qubit-conversion">Five-to-seven-qubit conversion</a></li><li><a href="protocols.html#result-logarithmic-logical-energy-barrier">Logarithmic logical energy barrier</a></li><li><a href="protocols.html#result-patch-parity-by-surgery">Patch parity by surgery</a></li><li><a href="protocols.html#result-renormalisation-group-inference">Renormalisation-group inference</a></li><li><a href="protocols.html#result-five-squares-subsystem-decoding">Five-squares subsystem decoding</a></li><li><a href="protocols.html#result-detected-loss-on-the-square-lattice">Detected loss on the square lattice</a></li><li><a href="protocols.html#result-two-dimensional-energy-barrier-limit">Two-dimensional energy barrier limit</a></li><li><a href="protocols.html#result-belief-propagation-under-degeneracy">Belief propagation under degeneracy</a></li><li><a href="protocols.html#result-thermal-stability-in-four-dimensions">Thermal stability in four dimensions</a></li><li><a href="protocols.html#result-transversality-obstruction">Transversality obstruction</a></li><li><a href="systems.html#result-dephasing-biased-threshold">Dephasing-biased threshold</a></li><li><a href="protocols.html#result-bacon-shor-threshold-bound">Bacon–Shor threshold bound</a></li><li><a href="protocols.html#result-indirect-cluster-readout">Indirect cluster readout</a></li><li><a href="systems.html#result-extended-rectangle-composition">Extended-rectangle composition</a></li><li><a href="systems.html#result-rigorous-threshold-bound">Rigorous threshold bound</a></li><li><a href="systems.html#result-topological-memory-threshold">Topological memory threshold</a></li><li><a href="systems.html#result-collective-noise-and-concatenation">Collective noise and concatenation</a></li><li><a href="protocols.html#result-nmr-phase-correction">NMR phase correction</a></li><li><a href="protocols.html#result-prime-dimensional-logical-gates">Prime-dimensional logical gates</a></li><li><a href="protocols.html#result-stabiliser-symmetries-and-universality">Stabiliser symmetries and universality</a></li><li><a href="protocols.html#result-anyon-braiding">Anyon braiding</a></li><li><a href="systems.html#result-hierarchical-recovery">Hierarchical recovery</a></li><li><a href="systems.html#result-concatenated-accuracy-threshold">Concatenated accuracy threshold</a></li></ul></details></div></section><section id="dynamical" class="topic">
-      <h2><a href="#dynamical">Dynamical codes</a></h2>
+      <div class="illustrated"><h2><a href="#dynamical">Dynamical codes</a></h2><figure class="example"><a href="#result-honeycomb-floquet-memory"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 158" role="img" aria-label="One honeycomb face across three rounds. In round zero all six vertices pair outwards. In rounds one and two, alternate sets of three edges around the face are measured." fill="#163851" text-anchor="middle" font-family="DM Sans, Helvetica Neue, Arial, sans-serif" font-size="16">
+  <text x="55" y="18" fill="#163851" font-size="16">Round 0</text>
+  <path d="M55 54L55 33M83.58 70.5L101.77 60M83.58 103.5L101.77 114M55 120L55 141M26.42 103.5L8.23 114M26.42 70.5L8.23 60M55 54L83.58 70.5M83.58 70.5L83.58 103.5M83.58 103.5L55 120M55 120L26.42 103.5M26.42 103.5L26.42 70.5M26.42 70.5L55 54" fill="none" stroke="#b8cbd3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M55 54L55 33M83.58 70.5L101.77 60M83.58 103.5L101.77 114M55 120L55 141M26.42 103.5L8.23 114M26.42 70.5L8.23 60" fill="none" stroke="#086b70" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="55" cy="33" r="3.8" fill="#086b70"/>
+  <circle cx="101.77000000000001" cy="60" r="3.8" fill="#086b70"/>
+  <circle cx="101.77000000000001" cy="114" r="3.8" fill="#086b70"/>
+  <circle cx="55" cy="141" r="3.8" fill="#086b70"/>
+  <circle cx="8.229999999999997" cy="114" r="3.8" fill="#086b70"/>
+  <circle cx="8.229999999999997" cy="60" r="3.8" fill="#086b70"/>
+  <circle cx="55" cy="54" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="83.58" cy="70.5" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="83.58" cy="103.5" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="55" cy="120" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="26.42" cy="103.5" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="26.42" cy="70.5" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <path d="M107 87h20l-5 -5m5 5-5 5" fill="none" stroke="#965112" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="180" y="18" fill="#163851" font-size="16">Round 1</text>
+  <path d="M180 54L180 33M208.58 70.5L226.77 60M208.58 103.5L226.77 114M180 120L180 141M151.42 103.5L133.23 114M151.42 70.5L133.23 60M180 54L208.58 70.5M208.58 70.5L208.58 103.5M208.58 103.5L180 120M180 120L151.42 103.5M151.42 103.5L151.42 70.5M151.42 70.5L180 54" fill="none" stroke="#b8cbd3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M180 54L208.58 70.5M208.58 103.5L180 120M151.42 103.5L151.42 70.5" fill="none" stroke="#086b70" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="180" cy="33" r="3.8" fill="#b8cbd3"/>
+  <circle cx="226.77" cy="60" r="3.8" fill="#b8cbd3"/>
+  <circle cx="226.77" cy="114" r="3.8" fill="#b8cbd3"/>
+  <circle cx="180" cy="141" r="3.8" fill="#b8cbd3"/>
+  <circle cx="133.23" cy="114" r="3.8" fill="#b8cbd3"/>
+  <circle cx="133.23" cy="60" r="3.8" fill="#b8cbd3"/>
+  <circle cx="180" cy="54" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="208.57999999999998" cy="70.5" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="208.57999999999998" cy="103.5" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="180" cy="120" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="151.42000000000002" cy="103.5" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="151.42000000000002" cy="70.5" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <path d="M232 87h20l-5 -5m5 5-5 5" fill="none" stroke="#965112" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="305" y="18" fill="#163851" font-size="16">Round 2</text>
+  <path d="M305 54L305 33M333.58 70.5L351.77 60M333.58 103.5L351.77 114M305 120L305 141M276.42 103.5L258.23 114M276.42 70.5L258.23 60M305 54L333.58 70.5M333.58 70.5L333.58 103.5M333.58 103.5L305 120M305 120L276.42 103.5M276.42 103.5L276.42 70.5M276.42 70.5L305 54" fill="none" stroke="#b8cbd3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M333.58 70.5L333.58 103.5M305 120L276.42 103.5M276.42 70.5L305 54" fill="none" stroke="#086b70" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="305" cy="33" r="3.8" fill="#b8cbd3"/>
+  <circle cx="351.77" cy="60" r="3.8" fill="#b8cbd3"/>
+  <circle cx="351.77" cy="114" r="3.8" fill="#b8cbd3"/>
+  <circle cx="305" cy="141" r="3.8" fill="#b8cbd3"/>
+  <circle cx="258.23" cy="114" r="3.8" fill="#b8cbd3"/>
+  <circle cx="258.23" cy="60" r="3.8" fill="#b8cbd3"/>
+  <circle cx="305" cy="54" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="333.58" cy="70.5" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="333.58" cy="103.5" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="305" cy="120" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="276.42" cy="103.5" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+  <circle cx="276.42" cy="70.5" r="4.6" fill="white" stroke="#163851" stroke-width="1.7"/>
+</svg>
+<span>One honeycomb cycle <i aria-hidden="true">→</i></span></a><figcaption>The six vertices of one face pair outwards, then along alternating edges. The three rounds repeat. Edge direction sets the Pauli basis.</figcaption></figure></div>
       <div><p>An ordered schedule helps define the protected information or its evolution. Periodicity is optional.</p><article class="finding" id="result-honeycomb-floquet-memory">
       <details><summary><strong>Honeycomb Floquet memory</strong> · 2021</summary>
        <span>construction</span>
        <p>A periodic order of two-qubit Pauli measurements protects two logical qubits on a torus, even though the associated static subsystem code has none.</p><p>Distance scales with lattice linear size for the toroidal construction. Other orders can destroy the logical qubits.</p>
        <a href="https://arxiv.org/abs/2107.02194v2">Hastings &amp; Haah, Dynamically Generated Logical Qubits</a>
-       <small>Abstract and introduction, arXiv PDF p. 1</small>
+       <small>Abstract and introduction, arXiv PDF p. 1</small><div class="continue"><div><b>Honeycomb boundaries</b> <a href="codes.html#result-planar-honeycomb-memory">Planar honeycomb memory</a></div><div><b>Honeycomb schedules</b> <a href="codes.html#result-aperiodic-measurement-schedules">Aperiodic measurement schedules</a></div><div><b>Floquet codes on different lattices</b> <a href="codes.html#result-qudit-floquet-codes">Qudit Floquet codes</a> · <a href="codes.html#result-three-dimensional-floquet-toric-code">Three-dimensional Floquet toric code</a></div><div><b>Measuring honeycomb codes</b> <a href="systems.html#result-floquet-hardware-layout">Floquet hardware layout</a></div></div>
       </details></article><article class="finding" id="result-aperiodic-measurement-schedules">
       <details><summary><strong>Aperiodic measurement schedules</strong> · 2022</summary>
        <span>construction</span>
        <p>Compatible switches between two honeycomb protocols preserve logical data while still collecting syndrome information.</p><p>The switching rule is specific to compatible schedules.</p>
        <a href="https://arxiv.org/abs/2210.02468v4">Davydova et al., Floquet codes without parent subsystem codes</a>
-       <small>Abstract</small><p>Same paper</p><ul><li><a href="codes.html#result-css-honeycomb-code">CSS honeycomb code</a></li></ul>
+       <small>Abstract</small><div class="continue"><div><b>Honeycomb schedules</b> <a href="codes.html#result-honeycomb-floquet-memory">Honeycomb Floquet memory</a> · <a href="codes.html#result-css-honeycomb-code">CSS honeycomb code</a></div></div>
       </details></article><article class="finding" id="result-dynamic-automorphism-codes">
       <details><summary><strong>Dynamic automorphism codes</strong> · 2023</summary>
        <span>construction</span>
        <p>Measurement sequences realise all 72 automorphisms of the two-dimensional colour code. Stacked triangular patches support the logical Clifford group.</p><p>The stacked construction uses two-qubit and occasional three-qubit Pauli measurements.</p>
        <a href="https://arxiv.org/abs/2307.10353v3">Davydova et al., Quantum computation from dynamic automorphism codes</a>
-       <small>Appendix A</small><div class="continue"><div><b>Colour-code operations</b> <a href="protocols.html#result-three-dimensional-colour-code-gates">Three-dimensional colour-code gates</a> · <a href="protocols.html#result-dimensional-code-switching">Dimensional code switching</a></div></div>
+       <small>Appendix A</small><div class="continue"><div><b>Colour-code operations</b> <a href="protocols.html#result-three-dimensional-colour-code-gates">Three-dimensional colour-code gates</a> · <a href="protocols.html#result-dimensional-code-switching">Dimensional code switching</a></div><div><b>Colour codes under measurement</b> <a href="codes.html#result-colour-code-floquet-construction">Colour-code Floquet construction</a></div></div>
       </details></article><details class="more"><summary>10 more results</summary><article class="finding" id="result-three-dimensional-floquet-toric-code">
       <details><summary><strong>Three-dimensional Floquet toric code</strong> · 2026</summary>
        <span>construction</span>
        <p>A three-dimensional lattice schedule preserves all three logical qubits of a fermionic toric code through the measurement cycle.</p><p>An extra measurement sequence is required to reveal syndromes missed by a simple three-round cycle.</p>
        <a href="https://arxiv.org/abs/2602.12685v2">Watanabe et al., Floquet implementation of a 3d fermionic toric code with full logical code space</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Toric codes under measurement</b> <a href="codes.html#result-toric-code">Toric code</a></div><div><b>Floquet codes on different lattices</b> <a href="codes.html#result-honeycomb-floquet-memory">Honeycomb Floquet memory</a></div></div>
       </details></article><article class="finding" id="result-floquet-code-distance">
       <details><summary><strong>Floquet code distance</strong> · 2025</summary>
        <span>theorem</span>
        <p>The minimum weight of an undetectable spacetime Pauli error outside the benign subspace gives the Floquet distance.</p><p>The characterisation concerns steady operation of periodic Pauli memories and extends to dynamical families with bounded inference windows.</p>
        <a href="https://arxiv.org/abs/2510.05549v1">Blackwell &amp; Haah, The code distance of Floquet codes</a>
-       <small>Abstract and Section 5</small><p>Same paper</p><ul><li><a href="codes.html#result-single-time-representatives">Single-time representatives</a></li></ul>
+       <small>Abstract and Section 5</small><div class="continue"><div><b>Distance across rounds</b> <a href="codes.html#result-dynamical-distance">Dynamical distance</a> · <a href="codes.html#result-single-time-representatives">Single-time representatives</a></div><div><b>Computing Floquet distance</b> <a href="codes.html#result-floquet-distance-reduction">Floquet distance reduction</a></div></div>
       </details></article><article class="finding" id="result-single-time-representatives">
       <details><summary><strong>Single-time representatives</strong> · 2025</summary>
        <span>theorem</span>
        <p>A steady-stage undetectable error has an equivalent representative on one time step that commutes with the instantaneous stabiliser group.</p><p>This requires bounded inference. The representative need not have the same weight as the original error.</p>
        <a href="https://arxiv.org/abs/2510.05549v1">Blackwell &amp; Haah, The code distance of Floquet codes</a>
-       <small>Theorem 5.4</small><p>Same paper</p><ul><li><a href="codes.html#result-floquet-code-distance">Floquet code distance</a></li></ul>
+       <small>Theorem 5.4</small><div class="continue"><div><b>Distance across rounds</b> <a href="codes.html#result-floquet-code-distance">Floquet code distance</a></div></div>
       </details></article><article class="finding" id="result-floquet-bacon-shor-codes">
       <details><summary><strong>Floquet Bacon–Shor codes</strong> · 2024</summary>
        <span>construction</span>
        <p>A period-four schedule on an L × L Bacon–Shor lattice retains the original logical qubit and adds k dynamical ones with distance scaling as Θ(L/√k).</p><p>The scaling is for this family and its specified measurement schedule.</p>
        <a href="https://arxiv.org/abs/2403.03291v3">Alam &amp; Rieffel, Dynamical Logical Qubits in the Bacon-Shor Code</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Gauge degrees of freedom</b> <a href="codes.html#result-subsystem-memories">Subsystem memories</a></div></div>
       </details></article><article class="finding" id="result-dynamical-distance">
       <details><summary><strong>Dynamical distance</strong> · 2024</summary>
        <span>theorem</span>
        <p>Tracking which stabilisers become masked gives a distance bound that accounts for how much syndrome information the schedule can actually reveal.</p><p>Their unmasked distance concerns errors in a non-fault-tolerant setting. Instantaneous distance alone can overstate the available protection.</p>
        <a href="https://arxiv.org/abs/2403.04163v3">Fu &amp; Gottesman, Error Correction in Dynamical Codes</a>
-       <small>Abstract, introduction and Definition 22</small>
+       <small>Abstract, introduction and Definition 22</small><div class="continue"><div><b>Distance across rounds</b> <a href="codes.html#result-floquet-code-distance">Floquet code distance</a></div><div><b>Masked stabilisers</b> <a href="codes.html#result-subsystem-spacetime-code">Subsystem spacetime code</a></div></div>
       </details></article><article class="finding" id="result-qudit-floquet-codes">
       <details><summary><strong>Qudit Floquet codes</strong> · 2024</summary>
        <span>construction</span>
        <p>A family of periodic two-body measurement schedules on three-colourable lattices gives qudit codes whose encoding rate can approach one half.</p><p>The limit requires growth both in the total number of qudits and in the number per face.</p>
        <a href="https://arxiv.org/abs/2410.02022v2">Tanggara et al., Simple Construction of Qudit Floquet Codes on a Family of Lattices</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Floquet codes on different lattices</b> <a href="codes.html#result-honeycomb-floquet-memory">Honeycomb Floquet memory</a></div></div>
       </details></article><article class="finding" id="result-colour-code-floquet-construction">
       <details><summary><strong>Colour-code Floquet construction</strong> · 2023</summary>
        <span>construction</span>
        <p>ZX transformations give a Floquet realisation of the colour code with only weight-one and weight-two measurements and a square-lattice layout.</p><p>The equivalence is the one defined for this construction. Hardware error rates must be assessed separately.</p>
        <a href="https://arxiv.org/abs/2307.11136v2">Townsend-Teague et al., Floquetifying the Colour Code</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Colour codes under measurement</b> <a href="codes.html#result-dynamic-automorphism-codes">Dynamic automorphism codes</a> · <a href="codes.html#result-zx-equivalences">ZX equivalences</a></div></div>
       </details></article><article class="finding" id="result-planar-honeycomb-memory">
       <details><summary><strong>Planar honeycomb memory</strong> · 2022</summary>
        <span>simulation</span>
        <p>Modified boundaries require no extra connectivity. The authors estimate about 7,000 physical qubits for a logical error rate of 10⁻¹² at a 0.1% gate-level error rate.</p><p>This estimate extrapolates Monte Carlo data under the paper’s circuit model.</p>
        <a href="https://arxiv.org/abs/2202.11845v3">Gidney et al., Benchmarking the Planar Honeycomb Code</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Honeycomb boundaries</b> <a href="codes.html#result-honeycomb-floquet-memory">Honeycomb Floquet memory</a> · <a href="codes.html#result-planar-boundary-obstruction">Planar boundary obstruction</a></div></div>
       </details></article><article class="finding" id="result-css-honeycomb-code">
       <details><summary><strong>CSS honeycomb code</strong> · 2022</summary>
        <span>construction</span>
        <p>The CSS honeycomb schedule stores logical information with a decoding threshold even though the measured gauge checks do not define a parent subsystem code.</p><p>The construction concerns an instantaneous toric code generated by a particular two-dimensional schedule.</p>
        <a href="https://arxiv.org/abs/2210.02468v4">Davydova et al., Floquet codes without parent subsystem codes</a>
-       <small>Abstract</small><p>Same paper</p><ul><li><a href="codes.html#result-aperiodic-measurement-schedules">Aperiodic measurement schedules</a></li></ul>
+       <small>Abstract</small><div class="continue"><div><b>Honeycomb schedules</b> <a href="codes.html#result-aperiodic-measurement-schedules">Aperiodic measurement schedules</a></div><div><b>Toric codes under measurement</b> <a href="codes.html#result-toric-code">Toric code</a></div><div><b>Extending foliation</b> <a href="codes.html#result-qudit-foliation">Qudit foliation</a></div></div>
       </details></article><article class="finding" id="result-planar-boundary-obstruction">
       <details><summary><strong>Planar boundary obstruction</strong> · 2021</summary>
        <span>construction</span>
        <p>A proposed way of cutting the honeycomb code into a planar patch creates a rotating boundary dynamics with constant distance.</p><p>The obstruction applies to this boundary choice. It does not exclude other planar Floquet constructions.</p>
        <a href="https://arxiv.org/abs/2110.05348v2">Vuillot, Planar Floquet Codes</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Honeycomb boundaries</b> <a href="codes.html#result-planar-honeycomb-memory">Planar honeycomb memory</a></div></div>
       </details></article></details><details class="related"><summary>Related results</summary><ul><li><a href="codes.html#result-qudit-foliation">Qudit foliation</a></li><li><a href="codes.html#result-subsystem-spacetime-code">Subsystem spacetime code</a></li><li><a href="codes.html#result-floquet-distance-reduction">Floquet distance reduction</a></li><li><a href="codes.html#result-spacetime-concatenation">Spacetime concatenation</a></li><li><a href="codes.html#result-fault-tolerant-chain-maps">Fault-tolerant chain maps</a></li><li><a href="codes.html#result-generalised-foliation">Generalised foliation</a></li><li><a href="protocols.html#result-dynamic-surface-code-circuits">Dynamic surface-code circuits</a></li><li><a href="protocols.html#result-three-dimensional-colour-code-gates">Three-dimensional colour-code gates</a></li><li><a href="protocols.html#result-moving-surface-code-patches">Moving surface-code patches</a></li><li><a href="codes.html#result-zx-equivalences">ZX equivalences</a></li><li><a href="systems.html#result-floquet-hardware-layout">Floquet hardware layout</a></li></ul></details></div></section><section id="spacetime" class="topic">
-      <h2><a href="#spacetime">Spacetime codes</a></h2>
+      <div class="illustrated"><h2><a href="#spacetime">Spacetime codes</a></h2><figure class="example"><a href="#result-outcome-constraints"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 207" role="img" aria-label="Two consecutive ideal measurements of ZZZZ on the same four wires. Their outcome bits have even parity. The highlighted time slice lies between measurements." fill="#163851" text-anchor="middle" font-family="DM Sans, Helvetica Neue, Arial, sans-serif" font-size="16">
+  <text x="97" y="19" fill="#163851" font-size="16">Round 1</text>
+  <text x="263" y="19" fill="#163851" font-size="16">Round 2</text>
+  <text x="180" y="19" fill="#086b70" font-size="15">Slice</text>
+  <rect x="163" y="32" width="34" height="101" rx="5" fill="#e5f4f1" stroke="#aacfc8" stroke-width="1.6"/>
+  <text x="16" y="50" fill="#163851" font-size="17" font-family="Times New Roman, serif" font-style="italic">d₁</text>
+  <path d="M34 45H338" fill="none" stroke="#163851" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="180" cy="45" r="4.6" fill="white" stroke="#086b70" stroke-width="1.7"/>
+  <text x="16" y="75" fill="#163851" font-size="17" font-family="Times New Roman, serif" font-style="italic">d₂</text>
+  <path d="M34 70H338" fill="none" stroke="#163851" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="180" cy="70" r="4.6" fill="white" stroke="#086b70" stroke-width="1.7"/>
+  <text x="16" y="100" fill="#163851" font-size="17" font-family="Times New Roman, serif" font-style="italic">d₃</text>
+  <path d="M34 95H338" fill="none" stroke="#163851" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="180" cy="95" r="4.6" fill="white" stroke="#086b70" stroke-width="1.7"/>
+  <text x="16" y="125" fill="#163851" font-size="17" font-family="Times New Roman, serif" font-style="italic">d₄</text>
+  <path d="M34 120H338" fill="none" stroke="#163851" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="180" cy="120" r="4.6" fill="white" stroke="#086b70" stroke-width="1.7"/>
+  <rect x="62" y="31" width="70" height="103" rx="4" fill="#edf4f8" stroke="#163851" stroke-width="1.6"/>
+  <text x="97" y="88" fill="#163851" font-size="18">ZZZZ</text>
+  <path d="M97 134V169H169" fill="none" stroke="#965112" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+  <text x="119" y="159" fill="#965112" font-size="20" font-family="Times New Roman, serif" font-style="italic">m₁</text>
+  <rect x="228" y="31" width="70" height="103" rx="4" fill="#edf4f8" stroke="#163851" stroke-width="1.6"/>
+  <text x="263" y="88" fill="#163851" font-size="18">ZZZZ</text>
+  <path d="M263 134V169H191" fill="none" stroke="#965112" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+  <text x="241" y="159" fill="#965112" font-size="20" font-family="Times New Roman, serif" font-style="italic">m₂</text>
+  <circle cx="180" cy="169" r="11" fill="#fff2da" stroke="#965112" stroke-width="1.7"/>
+  <path d="M173 169h14m-7 -7v14" fill="none" stroke="#965112" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="180" y="201" fill="#965112" font-size="16">0 in the ideal circuit</text>
+</svg>
+<span>A check across time <i aria-hidden="true">→</i></span></a><figcaption>Two consecutive ideal measurements of the same four-qubit Z check agree. Their parity tests the record across the intervening time slice.</figcaption></figure></div>
       <div><p>Constraints relate fault locations, outcomes or degrees of freedom across a history. A static code can represent this history.</p><article class="finding" id="result-circuit-fault-decoding">
       <details><summary><strong>Circuit fault decoding</strong> · 2023</summary>
        <span>theorem</span>
        <p>A most-likely error decoder for the associated spacetime stabiliser code yields a most-likely fault decoder for the Clifford circuit.</p><p>The reduction requires the corresponding error model. It does not imply that maximum-likelihood decoding is efficient.</p>
        <a href="https://arxiv.org/abs/2304.05943v2">Delfosse &amp; Paetznick, Spacetime codes of Clifford circuits</a>
-       <small>Theorems 2–3</small><p>Same paper</p><ul><li><a href="codes.html#result-outcome-constraints">Outcome constraints</a></li></ul>
+       <small>Theorems 2–3</small><p>Same paper</p><ul><li><a href="codes.html#result-outcome-constraints">Outcome constraints</a></li></ul><div class="continue"><div><b>Circuit faults and outcomes</b> <a href="codes.html#result-circuit-to-code-construction">Circuit-to-code construction</a> · <a href="codes.html#result-spacetime-chain-complexes">Spacetime chain complexes</a></div></div>
       </details></article><article class="finding" id="result-circuit-to-code-construction">
       <details><summary><strong>Circuit-to-code construction</strong> · 2014</summary>
        <span>theorem</span>
        <p>Mapping gates of a fault-tolerant error-detection circuit to gauge constraints yields a subsystem code preserving the encoded qubit count and distance.</p><p>For bounded gate arity, gauge weights are bounded and the number of qubits scales linearly with circuit size.</p>
        <a href="https://arxiv.org/abs/1411.3334v5">Bacon et al., Sparse Quantum Codes from Quantum Circuits</a>
-       <small>Theorems 1 and 18</small>
+       <small>Theorems 1 and 18</small><div class="continue"><div><b>Circuit faults and outcomes</b> <a href="codes.html#result-outcome-constraints">Outcome constraints</a> · <a href="codes.html#result-circuit-fault-decoding">Circuit fault decoding</a></div><div><b>Circuits as subsystem codes</b> <a href="codes.html#result-subsystem-spacetime-code">Subsystem spacetime code</a></div><div><b>Preserving fault distance</b> <a href="codes.html#result-spacetime-concatenation">Spacetime concatenation</a></div></div>
       </details></article><article class="finding" id="result-foliated-css-codes">
       <details><summary><strong>Foliated CSS codes</strong> · 2016</summary>
        <span>construction</span>
        <p>Stacking and entangling cluster-state layers turns CSS checks into a foliated error-correction construction.</p><p>The general construction concerns CSS codes. Numerical tests cover finite-rate turbo codes at moderate foliation depths.</p>
        <a href="https://arxiv.org/abs/1607.02579v1">Bolt et al., Foliated Quantum Codes</a>
-       <small>Abstract</small><div class="continue"><div><b>Cluster computation</b> <a href="systems.html#result-cluster-state-threshold">Cluster-state threshold</a></div></div>
+       <small>Abstract</small><div class="continue"><div><b>Cluster computation</b> <a href="systems.html#result-cluster-state-threshold">Cluster-state threshold</a></div><div><b>Foliated codes and decoding</b> <a href="codes.html#result-foliated-code-decoding">Foliated code decoding</a> · <a href="codes.html#result-beyond-stabiliser-foliation">Beyond stabiliser foliation</a></div><div><b>Extending foliation</b> <a href="codes.html#result-generalised-foliation">Generalised foliation</a></div></div>
       </details></article><details class="more"><summary>11 more results</summary><article class="finding" id="result-qudit-foliation">
       <details><summary><strong>Qudit foliation</strong> · 2026</summary>
        <span>construction</span>
        <p>A graph-state foliation extends to Pauli-based quantum codes on prime-dimensional qudits, including a CSS honeycomb example.</p><p>Threshold simulations cover the foliated qudit toric code under a simple error model.</p>
        <a href="https://arxiv.org/abs/2607.13784">Üstün et al., Foliated Quantum Error Correction for Qudits</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Extending foliation</b> <a href="codes.html#result-generalised-foliation">Generalised foliation</a> · <a href="codes.html#result-css-honeycomb-code">CSS honeycomb code</a></div></div>
       </details></article><article class="finding" id="result-subsystem-spacetime-code">
       <details><summary><strong>Subsystem spacetime code</strong> · 2026</summary>
        <span>theorem</span>
        <p>The gauge group of the proposed spacetime subsystem code identifies precisely the harmless faults and helps locate losses of fault distance.</p><p>The characterisation uses instantaneous stabiliser masking in Clifford circuits.</p>
        <a href="https://arxiv.org/abs/2610.40357">Fu et al., Subsystem Spacetime Code</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Masked stabilisers</b> <a href="codes.html#result-dynamical-distance">Dynamical distance</a></div><div><b>Circuits as subsystem codes</b> <a href="codes.html#result-circuit-to-code-construction">Circuit-to-code construction</a> · <a href="codes.html#result-floquet-distance-reduction">Floquet distance reduction</a></div></div>
       </details></article><article class="finding" id="result-spacetime-chain-complexes">
       <details><summary><strong>Spacetime chain complexes</strong> · 2026</summary>
        <span>construction</span>
        <p>A tensor-network construction encodes propagation, detector syndromes and logical effects in a common chain complex.</p><p>The construction concerns Clifford circuits. Phenomenological and circuit-level models require distinct fault assignments.</p>
        <a href="https://arxiv.org/abs/2609.39758">Xu et al., Theory of spacetime quantum fault tolerance</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Circuit faults and outcomes</b> <a href="codes.html#result-circuit-fault-decoding">Circuit fault decoding</a></div><div><b>Chain complexes and maps</b> <a href="codes.html#result-fault-tolerant-chain-maps">Fault-tolerant chain maps</a></div></div>
       </details></article><article class="finding" id="result-floquet-distance-reduction">
       <details><summary><strong>Floquet distance reduction</strong> · 2026</summary>
        <span>theorem</span>
        <p>A distance-preserving map reduces Floquet distance calculation to a static spacetime subsystem-code problem.</p><p>The distance guarantee is specific to the authors’ mapping and does not follow from an arbitrary circuit-to-code construction.</p>
        <a href="https://arxiv.org/abs/2611.33337">Egger &amp; Marvian, Using a static spacetime subsystem code to calculate Floquet code distance</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Computing Floquet distance</b> <a href="codes.html#result-floquet-code-distance">Floquet code distance</a></div><div><b>Circuits as subsystem codes</b> <a href="codes.html#result-subsystem-spacetime-code">Subsystem spacetime code</a></div></div>
       </details></article><article class="finding" id="result-spacetime-concatenation">
       <details><summary><strong>Spacetime concatenation</strong> · 2025</summary>
        <span>construction</span>
        <p>Structured measurement gadgets convert stabiliser syndrome-extraction circuits into dynamical codes, including bivariate bicycle and Haah examples.</p><p>Sufficient conditions include preserving spacetime distance and avoiding measurement of logical operators.</p>
        <a href="https://arxiv.org/abs/2504.08918v4">Xu &amp; Dua, Fault-tolerant protocols through spacetime concatenation</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Preserving fault distance</b> <a href="codes.html#result-circuit-to-code-construction">Circuit-to-code construction</a> · <a href="codes.html#result-fault-tolerant-chain-maps">Fault-tolerant chain maps</a></div><div><b>Measuring cubic codes</b> <a href="codes.html#result-string-free-cubic-stabilizer-codes">String-free cubic stabilizer codes</a></div></div>
       </details></article><article class="finding" id="result-fault-tolerant-chain-maps">
       <details><summary><strong>Fault-tolerant chain maps</strong> · 2025</summary>
        <span>theorem</span>
        <p>Specific chain maps characterise spacetime code equivalence while preserving encoded qubit count, fault distance and the minimum-weight decoding problem.</p><p>These guarantees require the defined fault-tolerant maps. Generic chain maps need not suffice.</p>
        <a href="https://arxiv.org/abs/2509.09603v2">Pesah et al., Fault-tolerant transformations of spacetime codes</a>
-       <small>Abstract</small><p>Same paper</p><ul><li><a href="codes.html#result-generalised-foliation">Generalised foliation</a></li></ul>
+       <small>Abstract</small><p>Same paper</p><ul><li><a href="codes.html#result-generalised-foliation">Generalised foliation</a></li></ul><div class="continue"><div><b>Preserving fault distance</b> <a href="codes.html#result-spacetime-concatenation">Spacetime concatenation</a></div><div><b>Chain complexes and maps</b> <a href="codes.html#result-spacetime-chain-complexes">Spacetime chain complexes</a></div></div>
       </details></article><article class="finding" id="result-generalised-foliation">
       <details><summary><strong>Generalised foliation</strong> · 2025</summary>
        <span>construction</span>
        <p>The authors transform Clifford circuits into measurement-based protocols and extend cluster-state constructions to non-CSS, subsystem and Floquet codes.</p><p>The preserved quantities concern the defined fault model. The translation changes the physical implementation.</p>
        <a href="https://arxiv.org/abs/2509.09603v2">Pesah et al., Fault-tolerant transformations of spacetime codes</a>
-       <small>Abstract</small><p>Same paper</p><ul><li><a href="codes.html#result-fault-tolerant-chain-maps">Fault-tolerant chain maps</a></li></ul>
+       <small>Abstract</small><p>Same paper</p><ul><li><a href="codes.html#result-fault-tolerant-chain-maps">Fault-tolerant chain maps</a></li></ul><div class="continue"><div><b>Extending foliation</b> <a href="codes.html#result-foliated-css-codes">Foliated CSS codes</a> · <a href="codes.html#result-qudit-foliation">Qudit foliation</a></div></div>
       </details></article><article class="finding" id="result-outcome-constraints">
       <details><summary><strong>Outcome constraints</strong> · 2023</summary>
        <span>theorem</span>
        <p>An algorithm computes affine parity equations defining the possible measurement records of a Clifford circuit.</p><p>The result covers Pauli measurements. The affine offset need not vanish.</p>
        <a href="https://arxiv.org/abs/2304.05943v2">Delfosse &amp; Paetznick, Spacetime codes of Clifford circuits</a>
-       <small>Theorem 1 and Algorithm 1</small><p>Same paper</p><ul><li><a href="codes.html#result-circuit-fault-decoding">Circuit fault decoding</a></li></ul>
+       <small>Theorem 1 and Algorithm 1</small><p>Same paper</p><ul><li><a href="codes.html#result-circuit-fault-decoding">Circuit fault decoding</a></li></ul><div class="continue"><div><b>Circuit faults and outcomes</b> <a href="codes.html#result-circuit-to-code-construction">Circuit-to-code construction</a></div><div><b>From checks to readout</b> <a href="protocols.html#result-verified-cat-state-checks">Verified cat-state checks</a></div><a href="connections.html">From Codes to Circuits and Back →</a></div>
       </details></article><article class="finding" id="result-zx-equivalences">
       <details><summary><strong>ZX equivalences</strong> · 2023</summary>
        <span>construction</span>
        <p>Local ZX transformations relate circuit, measurement, fusion and Floquet realisations of shared topological fault-tolerance structures.</p><p>The paper focuses on surface-code examples. The transformations do not imply identical hardware costs.</p>
        <a href="https://arxiv.org/abs/2303.08829v3">Bombin et al., Unifying flavors of fault tolerance with the ZX calculus</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Colour codes under measurement</b> <a href="codes.html#result-colour-code-floquet-construction">Colour-code Floquet construction</a></div></div>
       </details></article><article class="finding" id="result-foliated-code-decoding">
       <details><summary><strong>Foliated code decoding</strong> · 2018</summary>
        <span>simulation</span>
        <p>Message passing between primal and dual layers provides a decoder tested on foliated turbo and bicycle codes.</p><p>The numerical thresholds pertain to a heuristic and the two tested families.</p>
        <a href="https://arxiv.org/abs/1810.11572v1">Bolt et al., Decoding Schemes for Foliated Sparse Quantum Error Correcting Codes</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Foliated codes and decoding</b> <a href="codes.html#result-foliated-css-codes">Foliated CSS codes</a></div></div>
       </details></article><article class="finding" id="result-beyond-stabiliser-foliation">
       <details><summary><strong>Beyond stabiliser foliation</strong> · 2018</summary>
        <span>construction</span>
        <p>The authors construct fault-tolerant cluster states outside the family generated by foliation of a stabiliser code.</p><p>The comparison concerns stabiliser foliation in the specified measurement-based setting.</p>
        <a href="https://arxiv.org/abs/1810.09621v1">Nickerson &amp; Bombín, Measurement based fault tolerance beyond foliation</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Foliated codes and decoding</b> <a href="codes.html#result-foliated-css-codes">Foliated CSS codes</a></div></div>
       </details></article></details><details class="related"><summary>Related results</summary><ul><li><a href="codes.html#result-floquet-code-distance">Floquet code distance</a></li><li><a href="codes.html#result-single-time-representatives">Single-time representatives</a></li><li><a href="protocols.html#result-ordered-tanner-forests">Ordered Tanner forests</a></li><li><a href="systems.html#result-modular-decoder-composition">Modular decoder composition</a></li><li><a href="systems.html#result-photonic-cluster-assembly">Photonic cluster assembly</a></li><li><a href="systems.html#result-loss-in-topological-clusters">Loss in topological clusters</a></li></ul></details></div></section></div></main>
   <footer>
     <div class="wrap">
@@ -430,6 +533,6 @@
       <p role="status"></p><ul></ul>
     </div>
   </dialog>
-  <script type="application/json" id="catalogue">[["codes.html", "Codes", "Research areas", "What mathematical structure carries the logical information?", "codes"], ["protocols.html", "Protocols", "Research areas", "What task does the implementation accomplish under faults?", "protocols"], ["systems.html", "Systems", "Research areas", "Which larger object does the result characterise?", "systems"], ["codes.html#static", "Static codes", "Codes", " A subspace, subsystem or algebra is defined at one time slice. Repeated recovery alone does not make this a dynamical code.", "static"], ["codes.html#dynamical", "Dynamical codes", "Codes", " An ordered schedule helps define the protected information or its evolution. Periodicity is optional.", "dynamical"], ["codes.html#spacetime", "Spacetime codes", "Codes", " Constraints relate fault locations, outcomes or degrees of freedom across a history. A static code can represent this history.", "spacetime"], ["protocols.html#prepare", "Prepare", "Protocols", "state preparation Produce a specified encoded state, ancilla or non-Clifford resource, including conditional preparation.", "prepare"], ["protocols.html#preserve", "Preserve", "Protocols", "quantum error correction QEC memory Maintain recoverable information during storage or correction. Includes syndrome extraction for recovery.", "preserve"], ["protocols.html#transform", "Transform", "Protocols", "logical gates Change the logical content by a specified gate or operation.", "transform"], ["protocols.html#transfer", "Transfer", "Protocols", "teleportation Carry an unknown logical state into another block, location or representation.", "transfer"], ["protocols.html#measure", "Measure", "Protocols", "logical measurement Return an intended logical observable or a joint outcome. A syndrome alone has a different purpose.", "measure"], ["protocols.html#decode", "Decode", "Protocols", "decoding decoder Infer a recovery, frame, logical value or error class from observed data.", "decode"], ["systems.html#schemes", "Schemes", "Systems", " Composition rules, reliability theorems and overhead for families of computations.", "schemes"], ["systems.html#architectures", "Architectures", "Systems", " Machines, layouts, links and classical control needed to run operations together.", "architectures"], ["systems.html#programs", "Programs", "Systems", "compilation resource estimation Compiled workloads, synthesis, scheduling and end-to-end resource accounting.", "programs"], ["explore.html", "Research areas", "Atlas", "Overview", "explore"], ["connections.html", "From Codes to Circuits and Back", "Connections", "", "connections"], ["teleportation.html", "Teleportation, three ways", "Connections", "Bell measurements, Knill correction and teleported gates", "teleportation"], ["papers.html", "Papers", "Index", "Bibliography", "papers"]]</script>
+  <script type="application/json" id="catalogue">[["codes.html", "Codes", "Research areas", "What mathematical structure carries the logical information?", "codes"], ["protocols.html", "Protocols", "Research areas", "What task does the implementation accomplish under faults?", "protocols"], ["systems.html", "Systems", "Research areas", "Which larger object does the result characterise?", "systems"], ["codes.html#static", "Static codes", "Codes", " A subspace, subsystem or algebra is defined at one time slice. Repeated recovery alone does not make this a dynamical code.", "static"], ["codes.html#dynamical", "Dynamical codes", "Codes", " An ordered schedule helps define the protected information or its evolution. Periodicity is optional.", "dynamical"], ["codes.html#spacetime", "Spacetime codes", "Codes", " Constraints relate fault locations, outcomes or degrees of freedom across a history. A static code can represent this history.", "spacetime"], ["protocols.html#prepare", "Prepare", "Protocols", "state preparation Produce a specified encoded state, ancilla or non-Clifford resource, including conditional preparation.", "prepare"], ["protocols.html#preserve", "Preserve", "Protocols", "quantum error correction QEC memory Maintain recoverable information during storage or correction. Includes syndrome extraction for recovery.", "preserve"], ["protocols.html#transform", "Transform", "Protocols", "logical gates Change the logical content by a specified gate or operation.", "transform"], ["protocols.html#transfer", "Transfer", "Protocols", "teleportation Carry an unknown logical state into another block, location or representation.", "transfer"], ["protocols.html#measure", "Measure", "Protocols", "logical measurement Return an intended logical observable or a joint outcome. A syndrome alone has a different purpose.", "measure"], ["protocols.html#decode", "Decode", "Protocols", "decoding decoder Infer a recovery, frame, logical value or error class from observed data.", "decode"], ["systems.html#schemes", "Schemes", "Systems", " Composition rules, reliability theorems and overhead for families of computations.", "schemes"], ["systems.html#architectures", "Architectures", "Systems", " Machines, layouts, links and classical control needed to run operations together.", "architectures"], ["systems.html#programs", "Programs", "Systems", "compilation resource estimation Compiled workloads, synthesis, scheduling and end-to-end resource accounting.", "programs"], ["explore.html", "Research areas", "Atlas", "Overview", "explore"], ["connections.html", "From Codes to Circuits and Back", "Connections", "Plaquette checks and measurement records", "connections"], ["teleportation.html", "Teleportation, three ways", "Connections", "Bell measurements, Knill correction and teleported gates", "teleportation"], ["scale.html", "Surface codes at scale", "Connections", "Code distance, decoder windows and resource estimates", "scale"], ["papers.html", "Papers", "Index", "Bibliography", "papers"]]</script>
 </body>
 </html>
