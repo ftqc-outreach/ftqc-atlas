@@ -177,3 +177,21 @@ dialog p:not(:empty) {padding:1.5rem}
 @supports not selector(:has(*)) {
   .masthead #find {display:none}
 }
+/* A short side panel still needs a view of the valley below the title. */
+@media(max-width:760px) and (max-height:640px) and (max-aspect-ratio:13/10) {
+  :root {--head:3.35rem}
+  .hero {min-height:24.5rem;height:100svh;max-height:145vw;background:linear-gradient(#041638,#183e6a 52%,#6184ac)}
+  .hero-copy {top:max(4.5rem,16%)}
+  .hero h1 {font-size:clamp(2.4rem,min(13vw,11.8svh),4.4rem)}
+  .hero p {font-size:clamp(1rem,3.8vw,1.25rem);margin-top:.21em}
+  .enter {font-size:1rem;margin-top:.85rem;padding:.54em 1.15em}
+  .vista {top:auto;min-height:0;height:min(60%,70vw);mask-image:linear-gradient(transparent,#000 22%)}
+  .hero:after {background:linear-gradient(130deg,#00143555,transparent 58%)}
+}
+@media(max-width:340px) {
+  .masthead nav {gap:1.75vw}
+  .masthead {gap:1vw}
+  .hero p {max-width:92vw}
+  .columns ul {column-gap:1rem}
+  footer nav {flex-wrap:wrap}
+}
