@@ -1,0 +1,32 @@
+{
+  "prepare": {
+    "result": "magic-state-distillation",
+    "label": "Five-to-one distillation",
+    "caption": "Four stabiliser checks select the all-positive syndrome. Decoding the accepted block yields one output state."
+  },
+  "preserve": {
+    "result": "verified-cat-state-checks",
+    "label": "A Shor-style parity check",
+    "caption": "Each qubit of a verified cat ancilla interacts with just one data qubit. The four readouts give one parity bit."
+  },
+  "transform": {
+    "result": "gate-teleportation",
+    "label": "Gate teleportation",
+    "caption": "The resource carries the gate U. The Bell outcome determines which correction recovers U|ψ⟩."
+  },
+  "transfer": {
+    "result": "reed-muller-code-switching",
+    "label": "One qubit, two encodings",
+    "caption": "Switching between the seven-qubit Steane code and the 15-qubit Reed–Muller code gives access to complementary gates."
+  },
+  "measure": {
+    "result": "patch-parity-by-surgery",
+    "label": "A smooth merge",
+    "caption": "Joining two surface-code patches measures their joint logical Z parity without reading out either logical Z separately."
+  },
+  "decode": {
+    "result": "sparse-blossom-throughput",
+    "label": "Minimum-weight matching",
+    "caption": "Four detection events admit several pairings. The highlighted paths give a minimum-weight match on this unit-weight grid."
+  }
+}

@@ -1,0 +1,351 @@
+{
+  "Distillation in the lab": [
+    "magic-state-distillation",
+    "logical-magic-distillation"
+  ],
+  "Distillation overhead": [
+    "magic-state-distillation",
+    "triorthogonal-distillation",
+    "variable-distance-magic-factories",
+    "distillation-routing-and-scheduling"
+  ],
+  "Hadamard eigenstates": [
+    "four-qubit-distillation",
+    "multilevel-magic-distillation"
+  ],
+  "Magic-state input counts": [
+    "toffoli-resource-distillation",
+    "distillation-input-bounds",
+    "cubic-t-state-suppression"
+  ],
+  "Postselection for injection": [
+    "surface-code-magic-state-injection",
+    "logical-gap-postselection",
+    "magic-state-cultivation"
+  ],
+  "Cultivation and transfer": [
+    "magic-state-cultivation",
+    "superconducting-magic-cultivation",
+    "parallel-magic-state-transfer"
+  ],
+  "Direct magic-state preparation": [
+    "flagged-magic-preparation",
+    "surface-code-magic-state-injection"
+  ],
+  "Qutrit resources and gates": [
+    "logical-qutrit-magic-states",
+    "qutrit-clifford-sequences",
+    "prime-dimensional-logical-gates"
+  ],
+  "Verifying ancillas": [
+    "ancilla-filtering",
+    "css-ancilla-distillation",
+    "large-block-ancilla-verification",
+    "steane-type-ancilla-synthesis",
+    "css-recovery-costs"
+  ],
+  "Preparing CSS states": [
+    "multi-logical-css-preparation",
+    "automated-css-preparation",
+    "css-preparation-by-rewriting",
+    "fault-equivalent-circuit-synthesis"
+  ],
+  "Flag placement": [
+    "flag-synthesis-by-integer-programming",
+    "flag-at-origin",
+    "css-preparation-benchmarks"
+  ],
+  "Golay ancillas": [
+    "golay-ancilla-circuits",
+    "golay-state-preparation",
+    "golay-threshold-bound"
+  ],
+  "Preparing codewords on hardware": [
+    "four-ion-fault-detection",
+    "superconducting-codeword-preparation",
+    "shor-code-logical-readout"
+  ],
+  "Graph states": [
+    "optical-lattice-graph-states",
+    "graph-state-scheduling"
+  ],
+  "Encoded entanglement": [
+    "logical-bell-preparation-by-splitting",
+    "single-shot-encoded-ghz-states",
+    "distributed-logical-ghz-states",
+    "nonlocal-logical-ghz-states"
+  ],
+  "Cat ancillas": [
+    "cat-state-flag-overhead",
+    "cat-state-cnot-lower-bounds",
+    "verified-cat-state-checks",
+    "two-copy-cat-verification",
+    "constant-depth-cat-preparation"
+  ],
+  "Fault containment with flags": [
+    "two-ancilla-flag-correction",
+    "flags-beyond-distance-three",
+    "flagged-parity-readout",
+    "cat-state-flag-overhead"
+  ],
+  "Steane recovery": [
+    "ancilla-based-recovery",
+    "experimental-steane-correction",
+    "steane-type-ancilla-synthesis"
+  ],
+  "Recovery cost": [
+    "ancilla-filtering",
+    "css-recovery-costs",
+    "parity-check-count"
+  ],
+  "Early spin experiments": [
+    "nmr-phase-correction",
+    "nmr-correction-with-control-pulses",
+    "continuous-encoding-with-feedback"
+  ],
+  "Error-correcting teleportation": [
+    "error-correcting-teleportation",
+    "logical-teleportation-fidelity"
+  ],
+  "Leakage and erasures": [
+    "local-leakage-reduction",
+    "leakage-removal",
+    "leakage-to-erasure-conversion",
+    "selective-conversion-to-loss"
+  ],
+  "Threshold bounds": [
+    "bacon-shor-threshold-bound",
+    "rigorous-threshold-bound"
+  ],
+  "Passive memories": [
+    "thermal-stability-in-four-dimensions",
+    "two-dimensional-energy-barrier-limit",
+    "logarithmic-logical-energy-barrier",
+    "finite-size-cubic-code-lifetime"
+  ],
+  "Loss and erasures": [
+    "detected-loss-on-the-square-lattice",
+    "known-erasures",
+    "union-find-decoding"
+  ],
+  "Colour codes": [
+    "colour-code-memory-circuits",
+    "topological-colour-codes",
+    "single-shot-recovery"
+  ],
+  "Single-shot correction": [
+    "single-shot-recovery",
+    "soundness-for-single-shot-recovery",
+    "single-shot-tanner-code-recovery",
+    "single-shot-circuit-noise"
+  ],
+  "Bosonic memories": [
+    "oscillator-qudit-memories",
+    "bosonic-break-even-memory",
+    "autonomous-photon-loss-correction",
+    "autonomous-correction-criteria"
+  ],
+  "Feedback in recovery": [
+    "continuous-encoding-with-feedback",
+    "live-ion-trap-recovery",
+    "coherent-feedback-without-measurements",
+    "autonomous-correction-criteria"
+  ],
+  "Classical feedback": [
+    "delayed-frame-updates",
+    "closed-loop-feedback",
+    "controller-and-decoder-orchestration"
+  ],
+  "Surface-code scaling": [
+    "repeated-surface-code-cycles",
+    "early-surface-code-scaling",
+    "distance-seven-surface-memory",
+    "dynamic-surface-code-circuits"
+  ],
+  "Memory and decoder timing": [
+    "distance-seven-surface-memory",
+    "streaming-decoder-latency",
+    "sparse-blossom-throughput"
+  ],
+  "Coherence gains": [
+    "real-time-coherence-gain",
+    "bosonic-break-even-memory"
+  ],
+  "Bicycle codes": [
+    "bivariate-bicycle-memory",
+    "bridging-qldpc-blocks",
+    "selective-bicycle-code-measurement",
+    "bivariate-bicycle-operations"
+  ],
+  "Passing messages": [
+    "belief-propagation-under-degeneracy",
+    "renormalisation-group-inference",
+    "belief-propagation-with-osd",
+    "ordered-tanner-forests"
+  ],
+  "Sparse decoding": [
+    "belief-propagation-with-osd",
+    "localised-statistics-decoding",
+    "ordered-tanner-forests"
+  ],
+  "Expander decoding": [
+    "quantum-expander-codes",
+    "random-errors-on-expanders",
+    "expander-code-space-overhead"
+  ],
+  "Union–find variants": [
+    "union-find-decoding",
+    "union-find-beyond-surfaces"
+  ],
+  "Subsystem decoding": [
+    "five-squares-subsystem-decoding",
+    "two-dimensional-tensor-decoding"
+  ],
+  "Decoding continuous shifts": [
+    "analog-gkp-decoding",
+    "gkp-oscillator-codes"
+  ],
+  "Surface-code inference": [
+    "exact-surface-code-inference",
+    "two-dimensional-tensor-decoding",
+    "approximate-tensor-contraction"
+  ],
+  "Matching algorithms": [
+    "parallel-matching-time",
+    "pymatching",
+    "sparse-blossom-throughput",
+    "toric-and-planar-matching"
+  ],
+  "Correlated decoding": [
+    "correlated-surface-code-matching",
+    "correlated-block-decoding"
+  ],
+  "Neural decoders": [
+    "graph-neural-inference",
+    "transformer-decoding",
+    "neural-decoder-throughput"
+  ],
+  "Loss-tolerant trees": [
+    "indirect-cluster-readout",
+    "adaptive-tree-measurement",
+    "partial-optical-bell-outcomes"
+  ],
+  "Optical Bell measurements": [
+    "static-optical-bell-limit",
+    "loss-tolerant-bell-measurement",
+    "adaptive-optical-readout",
+    "encoded-photonic-bell-readout"
+  ],
+  "Photonic fusion": [
+    "fusion-loss-trade-offs",
+    "fusion-based-photonic-computation",
+    "partial-optical-bell-outcomes"
+  ],
+  "Measuring joint parity": [
+    "patch-parity-by-surgery",
+    "joint-ion-trap-parity",
+    "logical-teleportation-fidelity"
+  ],
+  "Decoding a merge": [
+    "patch-parity-by-surgery",
+    "parallel-lattice-surgery-decoding",
+    "twist-based-lattice-surgery"
+  ],
+  "Reading a logical observable": [
+    "selective-readout-during-correction",
+    "selective-bicycle-code-measurement",
+    "dissection-based-logical-readout"
+  ],
+  "Ancillas for logical measurements": [
+    "homomorphic-measurement",
+    "homological-measurement",
+    "gauging-logical-symmetries",
+    "bridging-qldpc-blocks",
+    "parallel-code-surgery"
+  ],
+  "Final readout": [
+    "shor-code-logical-readout",
+    "distance-preserving-destructive-readout",
+    "scheduling-final-readout"
+  ],
+  "Changing codes": [
+    "five-to-seven-qubit-conversion",
+    "clifford-code-conversion",
+    "graphical-code-conversion",
+    "stabiliser-rewiring",
+    "distance-preserving-rewiring"
+  ],
+  "Switching for logical gates": [
+    "reed-muller-code-switching",
+    "experimental-code-switching",
+    "one-way-transversal-switching"
+  ],
+  "Gauge fixing and dimension": [
+    "reed-muller-code-switching",
+    "dimensional-code-switching",
+    "single-shot-code-switching"
+  ],
+  "Encoding an unknown state": [
+    "unknown-state-encoding",
+    "teleportation-into-a-code",
+    "constant-overhead-injection-and-ejection",
+    "quantum-ldpc-interfaces"
+  ],
+  "Teleporting between blocks": [
+    "large-block-logical-teleportation",
+    "inter-module-logical-transfer",
+    "erasure-aware-teleportation",
+    "non-css-logical-teleportation"
+  ],
+  "Code interfaces and movement": [
+    "subsystem-lattice-surgery",
+    "moving-surface-code-patches",
+    "planar-code-deformation"
+  ],
+  "Stabiliser codes and gates": [
+    "stabiliser-symmetries-and-universality",
+    "prime-dimensional-logical-gates",
+    "nonbinary-stabiliser-codes"
+  ],
+  "Topological gates": [
+    "anyon-braiding",
+    "planar-code-deformation",
+    "double-defect-logical-hadamard",
+    "planar-clifford-deformation"
+  ],
+  "Cluster computation": [
+    "cluster-state-logical-gates",
+    "cluster-state-threshold",
+    "foliated-css-codes"
+  ],
+  "Constraints on protected gates": [
+    "approximate-covariance-bounds",
+    "transversality-obstruction",
+    "geometric-gate-restrictions"
+  ],
+  "Universal gates with correction": [
+    "transversality-with-correction",
+    "pieceable-fault-tolerance",
+    "transversality-obstruction"
+  ],
+  "Teleporting a gate": [
+    "gate-teleportation",
+    "teleportation-based-gate-synthesis",
+    "teleported-logical-rotations"
+  ],
+  "Logical gates on ions": [
+    "trapped-ion-logical-t-gates",
+    "experimental-code-switching"
+  ],
+  "Colour-code operations": [
+    "three-dimensional-colour-code-gates",
+    "dynamic-automorphism-codes",
+    "dimensional-code-switching"
+  ],
+  "Addressable gates": [
+    "addressable-hamming-gates",
+    "addressable-logical-cliffords",
+    "batched-logical-operations",
+    "clifford-depth-with-ancillas"
+  ]
+}
