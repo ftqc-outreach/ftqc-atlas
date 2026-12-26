@@ -13,7 +13,7 @@ function clean(value) {
 function prepare(rows) {
   return rows.map(([url, label, caption, keys, id]) => ({
     url, label, caption, id,
-    title: clean(label), keywords: clean(keys),
+    title: clean(label), keywords: clean(keys), paper: clean(keys.split('\t')[1] || ''),
     text: clean([label, caption, keys, id].join(' '))
   }))
 }
@@ -25,7 +25,7 @@ function find(rows, input) {
   const hits = []
   for (const row of rows) {
     if (!terms.every(t => t.length < 3 ? (' '+row.text+' ').includes(' '+t+' ') : row.text.includes(t))) continue
-    const rank = row.title === q ? 8 : row.title.startsWith(q) && !/\d/.test(row.id) ? 7 :
+    const rank = row.paper === q ? 9 : row.title === q ? 8 : row.title.startsWith(q) && !/\d/.test(row.id) ? 7 :
       row.keywords.startsWith(q+' ') ? 6 : row.title.startsWith(q) ? 5 :
       row.title.includes(q) ? 4 : row.keywords.includes(q) ? 3 :
       terms.every(t => row.title.includes(t)) ? 2 : 1
@@ -102,7 +102,7 @@ function start() {
     if (offline) return ready(JSON.parse(offline.textContent))
     loading = true
     const script = document.createElement('script')
-    script.src = dialog.dataset.lookup || 'lookup.js'
+    script.src = dialog.dataset.lookup || 'lookup.js?v=3'
     window.ftqcLookup = ready
     script.onerror = () => { loading = false; update(); script.remove() }
     document.head.append(script)
@@ -128,8 +128,9 @@ function start() {
     }
   })
   function reveal() {
-    const entry = document.querySelector('article:target, details:target')
-    if (entry) {
+    // On first load the browser may assign :target only after deferred scripts run.
+    const entry = document.getElementById(location.hash.slice(1))
+    if (entry?.matches('article, details')) {
       for (let node = entry; node; node = node.parentElement) {
         if (node.tagName === 'DETAILS') node.open = true
       }
