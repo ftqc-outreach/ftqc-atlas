@@ -113,8 +113,12 @@ function start() {
   dialog.onclick = e => {
     const link = e.target.closest('a')
     if (e.target === dialog || link) dialog.close()
-    if (link && link.href === location.href) reveal()
   }
+  // Following the same fragment again does not fire hashchange.
+  document.addEventListener('click', event => {
+    if (event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+    if (event.target.closest('a')?.href === location.href) reveal()
+  })
   field.oninput = () => { batch = 6; list.scrollTop = 0; update() }
   field.onkeydown = e => {
     if (e.isComposing) return

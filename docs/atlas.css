@@ -262,3 +262,66 @@ dialog li button {color:var(--copper);width:100%;padding:.9rem}
   .enter {margin-top:.55rem;min-height:35px}
   .cover .credit {font-size:.76rem}
 }
+
+/* Home credits */
+.cover .origin {order:-1;margin-right:auto}
+.inside .origin {display:none}
+@media (max-width:900px),(max-aspect-ratio:6/5) {
+  .cover footer .wrap {flex-direction:column;gap:.22rem;text-align:center;align-items:center}
+  .cover .origin {order:1;margin:0}
+  .cover footer {padding-top:2rem;background:linear-gradient(transparent,#05152999)}
+  .cover .palette {bottom:max(13%,5.5rem)}
+}
+
+/* The illustrated examples share the existing topic grid. */
+.example {margin:1.55rem 0 0;max-width:25rem}
+.example a {display:block}
+.example svg,.roles svg {width:100%;height:auto;display:block;margin:0 auto 1.12rem}
+.example span {display:inline;color:var(--ink);font-weight:600;line-height:1.38;font-size:1.08rem}
+.example i {font-style:normal;color:var(--copper)}
+.example a:hover span,.comparison a:hover {color:var(--copper)}
+.example figcaption {color:var(--muted);font-size:1rem;line-height:1.47;margin-top:.32rem;text-wrap:pretty}
+.feature-link,.role,.source {color:var(--copper);font-size:1.05rem;font-weight:550}
+.pagehead:has(.feature-link) {padding-block:calc(var(--head) + 2rem) 1.65rem}
+.feature-link {display:inline-flex;align-items:center;min-height:44px;margin-top:.62rem;color:var(--gold)}
+.topics:has(.illustrated) {padding-top:0}
+.continue {margin:1rem 0 0;font-size:1rem;color:var(--ink);border-left:2px solid #c69b58;padding-left:1rem}
+.continue div+div,.continue div+a {display:block;margin-top:.45rem}
+.continue b {font-weight:550;color:var(--muted);display:block}
+.topic .finding:target {scroll-margin-top:clamp(2rem,14vh,8rem)}
+.contents .essays {justify-content:space-between;margin-bottom:1.5rem}
+.essays a {font-size:clamp(1.45rem,2.1vw,2.15rem)}
+.comparison {padding-block:clamp(2rem,4vw,4rem)}
+.roles {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4vw}
+.roles section {display:flex;flex-direction:column;align-items:flex-start}
+.roles h2 {font-size:clamp(1.85rem,2.6vw,2.7rem);margin:.35rem 0 0}
+.roles svg {margin:1.7rem 0;max-width:26rem}
+.roles p,.bridge {color:var(--muted);font-size:clamp(1.03rem,1.22vw,1.22rem);text-wrap:pretty}
+.roles sub,.roles sup {line-height:0}
+.roles p {margin-bottom:1rem}
+.roles .source {margin-top:auto}
+.comparison-note {margin:2rem 0 1.5rem;padding-block:1.1rem;border-block:1px solid var(--rule);color:var(--muted)}
+.bridge {max-width:70ch;margin-bottom:2rem}
+.bridge a {text-decoration:underline;text-decoration-color:#b48948}
+@media (max-width:1099px) {
+  .roles {grid-template-columns:1fr;gap:0}
+  .roles section {display:grid;grid-template-columns:40% 1fr;column-gap:4%;padding:1.7rem 0}
+  .roles section+section {border-top:1px solid var(--rule)}
+  .roles svg {grid-column:1;grid-row:1/5;align-self:center}
+  .roles p {margin-top:1rem}
+  .roles a {justify-self:start}
+}
+@media (min-width:851px) and (max-width:1099px) {
+  .topic:has(.illustrated) {grid-template-columns:36% minmax(0,1fr)}
+}
+@media (max-width:850px) {
+  .feature-link {font-size:1rem}
+  .example {margin:1.2rem 0 .75rem;max-width:none}
+  .example svg {max-width:22rem;margin:0 0 1rem}
+  .topic:has(.illustrated)>div>p {font-size:1rem}
+}
+@media (max-width:660px) {
+  .roles section {display:flex}
+  .roles svg {margin:1.5rem 0 .5rem;align-self:start}
+  .comparison {padding-top:.25rem}
+}

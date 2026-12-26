@@ -7,9 +7,9 @@
   <meta name="description" content="What mathematical structure carries the logical information?">
   <title>Codes · FTQC Atlas</title>
   <link rel="icon" href="compass.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="atlas.css?v=2">
+  <link rel="stylesheet" href="atlas.css?v=3">
   <script defer src="navigation.js"></script>
-  <script defer src="search.js?v=3"></script>
+  <script defer src="search.js?v=4"></script>
 </head>
 <body class="inside">
   <a class="skip" href="#main">Skip to content</a>
@@ -114,13 +114,13 @@
        <span>construction</span>
        <p>A family of topological codes supports the full Clifford group without addressing individual qubits and enables entanglement distillation.</p><p>Universal computation in this setting requires additional non-Clifford resources.</p>
        <a href="https://arxiv.org/abs/quant-ph/0605138v3">Bombin &amp; Martin-Delgado, Topological Quantum Distillation</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Colour codes</b> <a href="protocols.html#result-colour-code-memory-circuits">Colour-code memory circuits</a> · <a href="protocols.html#result-single-shot-recovery">Single-shot recovery</a></div></div>
       </details></article><article class="finding" id="result-nonbinary-stabiliser-codes">
       <details><summary><strong>Nonbinary stabiliser codes</strong> · 2005</summary>
        <span>theorem</span>
        <p>The authors characterise stabiliser codes over GF(q) using classical codes over GF(q²) and derive distance bounds and code families.</p><p>The finite-field formulation requires q to be a prime power.</p>
        <a href="https://arxiv.org/abs/quant-ph/0508070v2">Ketkar et al., Nonbinary stabilizer codes over finite fields</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Stabiliser codes and gates</b> <a href="protocols.html#result-prime-dimensional-logical-gates">Prime-dimensional logical gates</a></div></div>
       </details></article><article class="finding" id="result-subsystem-memories">
       <details><summary><strong>Subsystem memories</strong> · 2005</summary>
        <span>construction</span>
@@ -150,7 +150,7 @@
        <span>construction</span>
        <p>A phase-space lattice protects finite-dimensional quantum information in an oscillator against sufficiently small displacements of position and momentum.</p><p>The optical scheme requires additional resources to prepare the encoded states.</p>
        <a href="https://arxiv.org/abs/quant-ph/0008040v3">Gottesman et al., Encoding a qubit in an oscillator</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Decoding continuous shifts</b> <a href="protocols.html#result-analog-gkp-decoding">Analog GKP decoding</a></div></div>
       </details></article><article class="finding" id="result-distance-for-general-noise">
       <details><summary><strong>Distance for general noise</strong> · 1999</summary>
        <span>theorem</span>
@@ -266,7 +266,7 @@
        <span>construction</span>
        <p>Measurement sequences realise all 72 automorphisms of the two-dimensional colour code. Stacked triangular patches support the logical Clifford group.</p><p>The stacked construction uses two-qubit and occasional three-qubit Pauli measurements.</p>
        <a href="https://arxiv.org/abs/2307.10353v3">Davydova et al., Quantum computation from dynamic automorphism codes</a>
-       <small>Appendix A</small><p>Same paper</p><ul><li><a href="protocols.html#result-three-dimensional-colour-code-gates">Three-dimensional colour-code gates</a></li></ul>
+       <small>Appendix A</small><div class="continue"><div><b>Colour-code operations</b> <a href="protocols.html#result-three-dimensional-colour-code-gates">Three-dimensional colour-code gates</a> · <a href="protocols.html#result-dimensional-code-switching">Dimensional code switching</a></div></div>
       </details></article><details class="more"><summary>10 more results</summary><article class="finding" id="result-three-dimensional-floquet-toric-code">
       <details><summary><strong>Three-dimensional Floquet toric code</strong> · 2026</summary>
        <span>construction</span>
@@ -346,7 +346,7 @@
        <span>construction</span>
        <p>Stacking and entangling cluster-state layers turns CSS checks into a foliated error-correction construction.</p><p>The general construction concerns CSS codes. Numerical tests cover finite-rate turbo codes at moderate foliation depths.</p>
        <a href="https://arxiv.org/abs/1607.02579v1">Bolt et al., Foliated Quantum Codes</a>
-       <small>Abstract</small>
+       <small>Abstract</small><div class="continue"><div><b>Cluster computation</b> <a href="systems.html#result-cluster-state-threshold">Cluster-state threshold</a></div></div>
       </details></article><details class="more"><summary>11 more results</summary><article class="finding" id="result-qudit-foliation">
       <details><summary><strong>Qudit foliation</strong> · 2026</summary>
        <span>construction</span>
@@ -429,6 +429,6 @@
       <p role="status"></p><ul></ul>
     </div>
   </dialog>
-  <script type="application/json" id="catalogue">[["codes.html", "Codes", "Research areas", "What mathematical structure carries the logical information?", "codes"], ["protocols.html", "Protocols", "Research areas", "What task does the implementation accomplish under faults?", "protocols"], ["systems.html", "Systems", "Research areas", "Which larger object does the result characterise?", "systems"], ["codes.html#static", "Static codes", "Codes", " A subspace, subsystem or algebra is defined at one time slice. Repeated recovery alone does not make this a dynamical code.", "static"], ["codes.html#dynamical", "Dynamical codes", "Codes", " An ordered schedule helps define the protected information or its evolution. Periodicity is optional.", "dynamical"], ["codes.html#spacetime", "Spacetime codes", "Codes", " Constraints relate fault locations, outcomes or degrees of freedom across a history. A static code can represent this history.", "spacetime"], ["protocols.html#prepare", "Prepare", "Protocols", "state preparation Produce a specified encoded state, ancilla or non-Clifford resource, including conditional preparation.", "prepare"], ["protocols.html#preserve", "Preserve", "Protocols", "quantum error correction QEC memory Maintain recoverable information during storage or correction. Includes syndrome extraction for recovery.", "preserve"], ["protocols.html#transform", "Transform", "Protocols", "logical gates Change the logical content by a specified gate or operation.", "transform"], ["protocols.html#transfer", "Transfer", "Protocols", "teleportation Carry an unknown logical state into another block, location or representation.", "transfer"], ["protocols.html#measure", "Measure", "Protocols", "logical measurement Return an intended logical observable or a joint outcome. A syndrome alone has a different purpose.", "measure"], ["protocols.html#decode", "Decode", "Protocols", "decoding decoder Infer a recovery, frame, logical value or error class from observed data.", "decode"], ["systems.html#schemes", "Schemes", "Systems", " Composition rules, reliability theorems and overhead for families of computations.", "schemes"], ["systems.html#architectures", "Architectures", "Systems", " Machines, layouts, links and classical control needed to run operations together.", "architectures"], ["systems.html#programs", "Programs", "Systems", "compilation resource estimation Compiled workloads, synthesis, scheduling and end-to-end resource accounting.", "programs"], ["explore.html", "Research areas", "Atlas", "Overview", "explore"], ["connections.html", "From Codes to Circuits and Back", "Connections", "", "connections"], ["papers.html", "Papers", "Index", "Bibliography", "papers"]]</script>
+  <script type="application/json" id="catalogue">[["codes.html", "Codes", "Research areas", "What mathematical structure carries the logical information?", "codes"], ["protocols.html", "Protocols", "Research areas", "What task does the implementation accomplish under faults?", "protocols"], ["systems.html", "Systems", "Research areas", "Which larger object does the result characterise?", "systems"], ["codes.html#static", "Static codes", "Codes", " A subspace, subsystem or algebra is defined at one time slice. Repeated recovery alone does not make this a dynamical code.", "static"], ["codes.html#dynamical", "Dynamical codes", "Codes", " An ordered schedule helps define the protected information or its evolution. Periodicity is optional.", "dynamical"], ["codes.html#spacetime", "Spacetime codes", "Codes", " Constraints relate fault locations, outcomes or degrees of freedom across a history. A static code can represent this history.", "spacetime"], ["protocols.html#prepare", "Prepare", "Protocols", "state preparation Produce a specified encoded state, ancilla or non-Clifford resource, including conditional preparation.", "prepare"], ["protocols.html#preserve", "Preserve", "Protocols", "quantum error correction QEC memory Maintain recoverable information during storage or correction. Includes syndrome extraction for recovery.", "preserve"], ["protocols.html#transform", "Transform", "Protocols", "logical gates Change the logical content by a specified gate or operation.", "transform"], ["protocols.html#transfer", "Transfer", "Protocols", "teleportation Carry an unknown logical state into another block, location or representation.", "transfer"], ["protocols.html#measure", "Measure", "Protocols", "logical measurement Return an intended logical observable or a joint outcome. A syndrome alone has a different purpose.", "measure"], ["protocols.html#decode", "Decode", "Protocols", "decoding decoder Infer a recovery, frame, logical value or error class from observed data.", "decode"], ["systems.html#schemes", "Schemes", "Systems", " Composition rules, reliability theorems and overhead for families of computations.", "schemes"], ["systems.html#architectures", "Architectures", "Systems", " Machines, layouts, links and classical control needed to run operations together.", "architectures"], ["systems.html#programs", "Programs", "Systems", "compilation resource estimation Compiled workloads, synthesis, scheduling and end-to-end resource accounting.", "programs"], ["explore.html", "Research areas", "Atlas", "Overview", "explore"], ["connections.html", "From Codes to Circuits and Back", "Connections", "", "connections"], ["teleportation.html", "Teleportation, three ways", "Connections", "Bell measurements, Knill correction and teleported gates", "teleportation"], ["papers.html", "Papers", "Index", "Bibliography", "papers"]]</script>
 </body>
 </html>

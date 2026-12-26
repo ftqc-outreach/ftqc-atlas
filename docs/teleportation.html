@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10263e">
+  <meta name="description" content="Logical transfer, Knill error correction and gate teleportation.">
+  <title>Teleportation, three ways · FTQC Atlas</title>
+  <link rel="icon" href="compass.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="atlas.css?v=3">
+  <script defer src="navigation.js"></script>
+  <script defer src="search.js?v=4"></script>
+</head>
+<body class="inside">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <a class="brand" href="index.html" aria-label="FTQC Atlas home"><img src="compass.svg" alt="" width="58" height="66"></a>
+    <nav aria-label="Main">
+      <details><summary>Codes</summary><div class="dropdown"><a href="codes.html">All codes</a><a href="codes.html#static">Static codes</a><a href="codes.html#dynamical">Dynamical codes</a><a href="codes.html#spacetime">Spacetime codes</a></div></details><details><summary>Protocols</summary><div class="dropdown"><a href="protocols.html">All protocols</a><a href="protocols.html#prepare">Prepare</a><a href="protocols.html#preserve">Preserve</a><a href="protocols.html#transform">Transform</a><a href="protocols.html#transfer">Transfer</a><a href="protocols.html#measure">Measure</a><a href="protocols.html#decode">Decode</a></div></details><details><summary>Systems</summary><div class="dropdown"><a href="systems.html">All systems</a><a href="systems.html#schemes">Schemes</a><a href="systems.html#architectures">Architectures</a><a href="systems.html#programs">Programs</a></div></details>
+      <a class="about" href="about.html">About</a>
+      <a class="repo" href="https://github.com/ftqc-outreach/ftqc-atlas" target="_blank" rel="noopener noreferrer" aria-label="FTQC Atlas on GitHub (opens in a new tab)" title="GitHub · ftqc-outreach/ftqc-atlas">
+        <svg width="22" height="22" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.23.41-2.81-.54-2.99-1.03-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 3.77c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        <span>GitHub ↗</span>
+      </a>
+      <button id="find" aria-label="Search the atlas" aria-keyshortcuts="/" title="Search the atlas (/)">
+        <svg width="23" height="23" viewBox="0 0 28 28" stroke="currentColor" fill="none" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><circle cx="11.5" cy="11.5" r="9.5"/><path d="m18.7 18.7 7 7"/></svg>
+      </button>
+    </nav>
+  </header>
+  <main id="main"><div class="pagehead"><div class="wrap">
+      <a class="wordmark" href="index.html">FTQC <i>Atlas</i></a>
+      <h1>Teleportation, three ways</h1><p>What changes when the same Bell measurement serves three different tasks?</p></div></div><div class="wrap comparison"><div class="roles"><section><a class="role" href="protocols.html#transfer">Transfer</a><h2>Move the state</h2><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 158" role="img" aria-label="The input and one half of a Bell pair are measured. Outcome bits determine the inverse Pauli acting on the other half." fill="#163851" text-anchor="middle" font-family="Avenir Next, Segoe UI, sans-serif" font-size="16">
+  <text x="33" y="34" fill="#163851" font-size="16">Input</text>
+  <rect x="6" y="61" width="72" height="86" rx="3" fill="#e5f4f1" stroke="#086b70" stroke-width="1.6"/>
+  <text x="42" y="95" fill="#086b70" font-size="16">Bell</text>
+  <text x="42" y="117" fill="#086b70" font-size="16">pair</text>
+  <path d="M60 28H109M78 77H109M78 132H208M290 132H344" fill="none" stroke="#163851" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="109" y="9" width="92" height="86" rx="3" fill="white" stroke="#163851" stroke-width="1.6"/>
+  <text x="155" y="43" fill="#163851" font-size="16">Bell</text>
+  <text x="155" y="65" fill="#163851" font-size="16">basis</text>
+  <path d="M201 52H249V112" fill="none" stroke="#965112" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+  <text x="223" y="40" fill="#965112" font-size="19" font-family="Times New Roman, serif" font-style="italic">m</text>
+  <rect x="208" y="113" width="82" height="38" rx="3" fill="#fff2da" stroke="#965112" stroke-width="1.6"/>
+  <text x="249" y="138" fill="#965112" font-size="22" font-family="Times New Roman, serif" font-style="italic">P<tspan dy="5" font-size="15">m</tspan><tspan dy="-10" font-size="17">†</tspan></text>
+  <text x="317" y="115" fill="#163851" font-size="15">Out</text>
+</svg>
+<p>A Bell measurement consumes the input and half of a Bell pair. The two logical outcome bits <i>m</i> identify a Pauli byproduct <i>P</i><sub>m</sub> on the other half. Undoing it, or tracking it in software, recovers the logical state.</p><a class="source" href="protocols.html#result-logical-teleportation-fidelity">Ryan-Anderson et al. · 2024 →</a></section><section><a class="role" href="protocols.html#preserve">Preserve</a><h2>Read the syndrome</h2><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 158" role="img" aria-label="An encoded Bell pair supplies the output. Decoding transversal Bell outcomes yields syndrome information and a Pauli frame." fill="#163851" text-anchor="middle" font-family="Avenir Next, Segoe UI, sans-serif" font-size="16">
+  <text x="33" y="34" fill="#163851" font-size="16">Input</text>
+  <rect x="6" y="61" width="72" height="86" rx="3" fill="#e5f4f1" stroke="#086b70" stroke-width="1.6"/>
+  <text x="42" y="95" fill="#086b70" font-size="16">Logical</text>
+  <text x="42" y="117" fill="#086b70" font-size="16">Bell pair</text>
+  <path d="M60 28H109M78 77H109M78 132H208M290 132H344" fill="none" stroke="#163851" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="109" y="9" width="92" height="86" rx="3" fill="white" stroke="#163851" stroke-width="1.6"/>
+  <text x="155" y="43" fill="#163851" font-size="16">Pairwise</text>
+  <text x="155" y="65" fill="#163851" font-size="16">Bell basis</text>
+  <path d="M201 52H249V112" fill="none" stroke="#965112" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+  <text x="223" y="40" fill="#965112" font-size="19" font-family="Times New Roman, serif" font-style="italic">r</text>
+  <rect x="208" y="113" width="82" height="38" rx="3" fill="#fff2da" stroke="#965112" stroke-width="1.6"/>
+  <rect x="214" y="63" width="70" height="30" rx="3" fill="white" stroke="#965112" stroke-width="1.6"/>
+  <text x="249" y="83" fill="#965112" font-size="15">Decode</text>
+  <path d="M284 78H300" fill="none" stroke="#965112" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+  <text x="325" y="83" fill="#965112" font-size="18" font-family="Times New Roman, serif" font-style="italic">m, s</text>
+  <text x="249" y="138" fill="#965112" font-size="16">Frame</text>
+  <text x="317" y="115" fill="#163851" font-size="15">Out</text>
+</svg>
+<p>With an encoded Bell pair, the physical record <i>r</i> reveals both the logical outcomes <i>m</i> and a syndrome <i>s</i>. For correctable errors on the measured blocks, the decoder can update the Pauli frame. Errors on the output block may remain.</p><a class="source" href="protocols.html#result-error-correcting-teleportation">Knill · 2004 →</a></section><section><a class="role" href="protocols.html#transform">Transform</a><h2>Apply a gate</h2><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 158" role="img" aria-label="The input and one half of a Bell pair are measured together. U acts on the other half as part of resource preparation. The outcome m selects correction C(m)." fill="#163851" text-anchor="middle" font-family="Avenir Next, Segoe UI, sans-serif" font-size="16">
+  <text x="30" y="34" fill="#163851" font-size="22" font-family="Times New Roman, serif" font-style="italic">|ψ⟩</text>
+  <path d="M55 27H103M60 76H103M60 132H88M128 132H212M268 132H301" fill="none" stroke="#163851" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="18" y="58" width="43" height="92" rx="3" fill="#e5f4f1" stroke="#086b70" stroke-width="1.6"/>
+  <text x="39" y="112" fill="#086b70" font-size="21" font-family="Times New Roman, serif" font-style="italic">Φ⁺</text>
+  <rect x="103" y="9" width="83" height="83" rx="3" fill="white" stroke="#163851" stroke-width="1.6"/>
+  <text x="144" y="46" fill="#163851" font-size="16">Bell</text>
+  <text x="144" y="65" fill="#163851" font-size="16">basis</text>
+  <path d="M186 51H240V112" fill="none" stroke="#965112" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+  <text x="214" y="40" fill="#965112" font-size="19" font-family="Times New Roman, serif" font-style="italic">m</text>
+  <rect x="88" y="113" width="40" height="38" rx="3" fill="#e5f4f1" stroke="#086b70" stroke-width="1.6"/>
+  <text x="108" y="139" fill="#086b70" font-size="22" font-family="Times New Roman, serif" font-style="italic">U</text>
+  <rect x="212" y="113" width="56" height="38" rx="3" fill="#fff2da" stroke="#965112" stroke-width="1.6"/>
+  <text x="240" y="139" fill="#965112" font-size="22" font-family="Times New Roman, serif" font-style="italic">C<tspan dy="5" font-size="15">m</tspan></text>
+  <text x="329" y="139" fill="#163851" font-size="22" font-family="Times New Roman, serif" font-style="italic">U|ψ⟩</text>
+</svg>
+<p>Preparing the pair with <i>U</i> on its output half gives <i>UP</i><sub>m</sub>|ψ⟩ before correction. The correction <i>C</i><sub>m</sub> = <i>UP</i><sub>m</sub><sup>†</sup><i>U</i><sup>†</sup> can be a Clifford operation even when <i>U</i> is non-Clifford.</p><a class="source" href="protocols.html#result-gate-teleportation">Gottesman &amp; Chuang · 1999 →</a></section></div><div class="comparison-note">Solid lines carry quantum states. Dashed lines carry classical outcomes. Each diagram shows the logical operation or block structure, omitting resource verification.</div><p class="bridge">In their trapped-ion experiment, Ryan-Anderson et al. showed how these roles overlap. Their <a href="https://arxiv.org/pdf/2404.16728#page=6">0QEC variant</a> transfers the state and performs Knill error correction in the same teleportation step.</p><a class="text-link" href="protocols.html">All protocols</a></div></main>
+  <footer>
+    <div class="wrap">
+      <p class="credit">Curated by <a href="https://sarahmengli.com/" target="_blank" rel="noopener noreferrer">Sarah Meng Li</a> and <span>ChatGPT Astra 6.3</span></p>
+      <nav aria-label="Footer"><a href="explore.html">Research areas</a><a href="papers.html">Papers</a><a href="about.html">About</a></nav>
+    </div>
+  </footer>
+  <dialog id="search" aria-label="Search the atlas">
+    <div class="panel">
+      <div class="search-bar">
+        <input type="search" autocomplete="off" aria-label="Search topics and papers" placeholder="Search the atlas" autofocus>
+        <button aria-label="Close search"><svg width="21" height="21" viewBox="0 0 21 21" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 3 18 18M3 18 18 3"/></svg></button>
+      </div>
+      <p role="status"></p><ul></ul>
+    </div>
+  </dialog>
+  <script type="application/json" id="catalogue">[["codes.html", "Codes", "Research areas", "What mathematical structure carries the logical information?", "codes"], ["protocols.html", "Protocols", "Research areas", "What task does the implementation accomplish under faults?", "protocols"], ["systems.html", "Systems", "Research areas", "Which larger object does the result characterise?", "systems"], ["codes.html#static", "Static codes", "Codes", " A subspace, subsystem or algebra is defined at one time slice. Repeated recovery alone does not make this a dynamical code.", "static"], ["codes.html#dynamical", "Dynamical codes", "Codes", " An ordered schedule helps define the protected information or its evolution. Periodicity is optional.", "dynamical"], ["codes.html#spacetime", "Spacetime codes", "Codes", " Constraints relate fault locations, outcomes or degrees of freedom across a history. A static code can represent this history.", "spacetime"], ["protocols.html#prepare", "Prepare", "Protocols", "state preparation Produce a specified encoded state, ancilla or non-Clifford resource, including conditional preparation.", "prepare"], ["protocols.html#preserve", "Preserve", "Protocols", "quantum error correction QEC memory Maintain recoverable information during storage or correction. Includes syndrome extraction for recovery.", "preserve"], ["protocols.html#transform", "Transform", "Protocols", "logical gates Change the logical content by a specified gate or operation.", "transform"], ["protocols.html#transfer", "Transfer", "Protocols", "teleportation Carry an unknown logical state into another block, location or representation.", "transfer"], ["protocols.html#measure", "Measure", "Protocols", "logical measurement Return an intended logical observable or a joint outcome. A syndrome alone has a different purpose.", "measure"], ["protocols.html#decode", "Decode", "Protocols", "decoding decoder Infer a recovery, frame, logical value or error class from observed data.", "decode"], ["systems.html#schemes", "Schemes", "Systems", " Composition rules, reliability theorems and overhead for families of computations.", "schemes"], ["systems.html#architectures", "Architectures", "Systems", " Machines, layouts, links and classical control needed to run operations together.", "architectures"], ["systems.html#programs", "Programs", "Systems", "compilation resource estimation Compiled workloads, synthesis, scheduling and end-to-end resource accounting.", "programs"], ["explore.html", "Research areas", "Atlas", "Overview", "explore"], ["connections.html", "From Codes to Circuits and Back", "Connections", "", "connections"], ["teleportation.html", "Teleportation, three ways", "Connections", "Bell measurements, Knill correction and teleported gates", "teleportation"], ["papers.html", "Papers", "Index", "Bibliography", "papers"]]</script>
+</body>
+</html>
